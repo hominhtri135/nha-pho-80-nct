@@ -16,7 +16,7 @@ Bộ thư mục này tách bạch **2 phương án mặt bằng cơ sở** thàn
 
 Mở **[https://hominhtri135.github.io/nha-pho-80-nct/](https://hominhtri135.github.io/nha-pho-80-nct/)**:
 - **Chỉnh cỡ chữ to/nhỏ:** Thanh công cụ ghim sẵn bộ nút **`Cỡ chữ: A- | A | A+`** (`16px` / `19px` / `23px`, tự động lưu theo thiết bị). Mọi nút bấm đều tối thiểu `48×48px`, độ tương phản cao.
-- **Phóng to từng góc ảnh & bản vẽ (`100%` – `400%`):** Chạm vào bất kỳ phối cảnh, ảnh hiện trạng, hoặc bản vẽ mặt bằng CAD nào để mở khung xem lớn, sau đó **chụm/tách 2 ngón tay**, **chạm 2 lần** (`100% ↔ 225%`), **kéo ngón tay để di chuyển**, hoặc bấm các nút **`+ Phóng to` / `− Thu nhỏ` / `100%`**. Vuốt trái/phải khi ở `100%` để chuyển góc kế tiếp.
+- **Phóng to từng góc ảnh & bản vẽ (`100%` – `500%` độ phân giải gốc):** Chạm vào bất kỳ phối cảnh, ảnh hiện trạng, hoặc bản vẽ mặt bằng CAD nào để mở khung xem lớn, sau đó **chụm/tách 2 ngón tay**, **chạm 2 lần** (`100% ↔ 225%`), **kéo ngón tay để di chuyển**, hoặc bấm các nút **`+ Phóng to` / `− Thu nhỏ` / `100%`**. Ảnh tự tái kết xuất trực tiếp ở độ phân giải gốc (`3200px` thẻ chú thích & `5220×1660` bản đồ CAD) nên chữ và số luôn sắc nét khi zoom. Vuốt trái/phải khi ở `100%` để chuyển góc kế tiếp.
 - **Chuyển chế độ `Có chú thích` ↔ `Ảnh gốc sạch`:** Xem thẻ trình chiếu kèm mini-map định vị + thuyết minh tiếng Việt, hoặc xem ảnh 3D gốc không chữ.
 - **So sánh Hiện trạng vs Hoàn thiện:** Chuyển giữa **`Song song`** và **`Thanh kéo so sánh`** để đối chiếu ảnh đường phố `03/2025` với mặt tiền hoàn thiện `PA1-S01` (đã tôn nền bằng nhà màu đỏ).
 - **Sơ đồ mặt bằng camera CAD 3 tầng:** Chạm vào bản vẽ `Tầng Trệt`, `Lầu 1`, `Tầng Mái` để phóng to đọc kích thước `mm`, hoặc bấm trực tiếp mã góc (`S01`–`S19`, `B01`, `B02`) để nhảy tới phối cảnh tương ứng.
@@ -38,8 +38,8 @@ nha-pho-80-nct/
 │   ├── index.html                           # Lookbook di động tương tác đầy đủ 21/21 góc PA1
 │   └── assets/
 │       ├── raw/*.webp                       # 21 ảnh phối cảnh gốc nén WebP (quality=90)
-│       ├── annotated/*.webp                 # 21 thẻ trình chiếu tiếng Việt nén WebP (quality=90)
-│       ├── maps/camera_map_*.webp           # 3 bản đồ vị trí camera CAD (<=2600px, WebP)
+│       ├── annotated/*.webp                 # 21 thẻ trình chiếu Ultra-HD 3200px nén WebP (quality=97)
+│       ├── maps/camera_map_*.webp           # 3 bản đồ vị trí camera CAD gốc 5220×1660 (WebP lossless)
 │       └── site_{streetview,satellite}_80nct.jpg
 ├── phuong-an-1/                             # Dữ liệu & bộ ảnh đầy đủ Phương án 1 (nhà 15,0m — Gian Thờ Lầu 1)
 │   ├── PA1_TRINH_CHIEU_CHU_NHA.html         # Trình chiếu ngoại tuyến dùng ảnh PNG full-res
@@ -60,7 +60,7 @@ nha-pho-80-nct/
 │       ├── DANH_MUC_ANH_PA1.md              # Bảng danh mục 21 góc ảnh PA1 (liên kết raw & annotated)
 │       ├── qa_audit_report.json             # Báo cáo kiểm toán QA 21/21 góc (COMPLETED_21_OF_21)
 │       ├── raw/*.png                        # 21 ảnh phối cảnh 3D gốc (1248x832 PNG)
-│       └── annotated/*.png                  # 21 thẻ trình chiếu phòng thu có chú thích & mini-map (1600px)
+│       └── annotated/*.png                  # 21 thẻ trình chiếu phòng thu Ultra-HD có chú thích & mini-map (3200px)
 └── phuong-an-2/                             # Dữ liệu chuẩn cho Phương án 2 (nhà 14,0m — Tủ thờ Trệt, PN Lầu 1 rộng)
     └── (cùng cấu trúc 18 file như phuong-an-1/)
 ```

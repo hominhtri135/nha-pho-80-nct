@@ -538,7 +538,7 @@
       "broken_refs": 0,
       "inline_js_node_check": "PASS (exit 0)",
       "no_interim_pause_banner": true,
-      "mobile_senior_zoom_verified": "18-19px base, sticky A-/A/A+ font controls, touch-action:none 1x-4x pinch/pan/tap zoom lightbox, zoomable 3-floor CAD maps, Before/After slider"
+      "mobile_senior_zoom_verified": "18-19px base, sticky A-/A/A+ font controls, touch-action:none 1x-5x native-resolution pinch/pan/tap zoom lightbox, lossless 5220x1660 3-floor CAD maps, 3200px Ultra-HD annotated cards (1120x630 minimap), Before/After slider"
     },
     "github_pages_docs_bundle": {
       "path": "/home/chot-nhanh/Downloads/demo/docs",
@@ -553,7 +553,7 @@
       "annotated_webp_count": 21,
       "maps_webp_count": 3,
       "site_photo_jpg_count": 2,
-      "bundle_size": "9.2M"
+      "bundle_size": "30M"
     },
     "catalog_markdown": {
       "path": "renders/DANH_MUC_ANH_PA1.md",

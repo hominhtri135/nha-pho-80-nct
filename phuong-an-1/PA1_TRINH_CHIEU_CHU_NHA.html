@@ -864,10 +864,10 @@
       max-width: 100%;
       max-height: 100%;
       object-fit: contain;
+      flex-shrink: 0;
       border-radius: 4px;
       box-shadow: 0 18px 50px rgba(0, 0, 0, 0.6);
       transform-origin: center center;
-      will-change: transform;
       user-select: none;
       -webkit-user-drag: none;
     }
@@ -1371,7 +1371,7 @@
   <footer>
     <div class="container">
       <strong>Phương Án 1 (PA1) · Nhà ở gia đình Ông Hồ Kỳ Nhân</strong> — 80 Nguyễn Chí Thanh, P. Nghĩa Lộ, Tỉnh Quảng Ngãi.<br />
-      Trình chiếu trực quan thân thiện trên điện thoại &amp; máy tính · Chạm bất kỳ ảnh hoặc bản vẽ nào để phóng to tới 400%.
+      Trình chiếu trực quan thân thiện trên điện thoại &amp; máy tính · Chạm bất kỳ ảnh hoặc bản vẽ nào để phóng to tới 500%.
     </div>
   </footer>
 
@@ -1414,7 +1414,7 @@
 
   <script>
     const SHOTS = [{"index": 1, "code": "PA1-S01", "shot_id": "PA1-S01-TRET-ANCHOR-EXTERIOR", "floor_id": "tret", "category": "tret", "category_label": "TẦNG TRỆT", "is_bonus": false, "is_rendered": true, "status_code": "approved", "status_label": "Đã duyệt QA", "title": "S01 · Phối cảnh Mặt tiền & Sân trước từ Đường Nguyễn Chí Thanh", "floor_badge": "Tầng Trệt · Ngoại thất", "room_vi": "Mặt tiền đường Nguyễn Chí Thanh & Sân trước", "dimensions": "Lô đất rộng 5,05m · Sân trước 10,3–11,7m", "orientation": "Nhìn từ Đông-Đông Bắc vào Tây-Tây Nam (Trục A bên trái · Trục B bên phải)", "caption": "Góc nhìn từ đường Nguyễn Chí Thanh: nền sân san lấp phẳng ngang nhà màu đỏ bên trái, cổng gập 4 cánh mở rộng, ô tô đỗ làn Nam, bàn trà có mái che và cây xanh góc Đông Bắc bên phải.", "tags": ["Góc neo chính", "San nền bằng nhà đỏ", "Cổng 4 cánh", "Ô tô & Pergola", "Mặt tiền 2 tầng không tum"], "annotated_src": "renders/annotated/01_PA1-S01-TRET-ANCHOR-EXTERIOR.png", "raw_src": "renders/raw/PA1-S01-TRET-ANCHOR-EXTERIOR.png"}, {"index": 2, "code": "PA1-S02", "shot_id": "PA1-S02-TRET-ANCHOR-LIVING-KITCHEN", "floor_id": "tret", "category": "tret", "category_label": "TẦNG TRỆT", "is_bonus": false, "is_rendered": true, "status_code": "approved", "status_label": "Đã duyệt QA", "title": "S02 · Không gian mở Phòng Khách – Bếp & Cầu thang chữ L", "floor_badge": "Tầng Trệt · Nội thất", "room_vi": "Phòng Khách – Bếp – Ăn mở", "dimensions": "Rộng lọt lòng 4,65m · Khách 3,65m · Trần 3,50m", "orientation": "Nhìn từ cửa chính về Tây (Sofa Trục A bên trái · TV & Cầu thang Trục B bên phải)", "caption": "Góc neo chính từ cửa vào nhìn thông suốt Phòng Khách sang Khu Bếp - Ăn (không vách ngăn), cầu thang chữ L bậc gỗ sồi cổ trắng leo dọc vách Bắc.", "tags": ["Góc neo nội thất", "Thông suốt không vách ngăn", "Cầu thang chữ L 21 bậc", "Bếp chữ L & Bàn ăn (CAD 6 ghế)"], "annotated_src": "renders/annotated/02_PA1-S02-TRET-ANCHOR-LIVING-KITCHEN.png", "raw_src": "renders/raw/PA1-S02-TRET-ANCHOR-LIVING-KITCHEN.png"}, {"index": 3, "code": "PA1-S03", "shot_id": "PA1-S03-TRET-REVERSE-KITCHEN-TO-YARD", "floor_id": "tret", "category": "tret", "category_label": "TẦNG TRỆT", "is_bonus": false, "is_rendered": true, "status_code": "approved", "status_label": "Đã duyệt QA", "title": "S03 · Góc nhìn ngược từ Bếp – Ăn hướng ra Cửa chính & Sân trước", "floor_badge": "Tầng Trệt · Nội – Ngoại thất", "room_vi": "Khu vực Bếp – Ăn", "dimensions": "Tầm nhìn thông suốt 15m ra Hiên & Sân trước", "orientation": "Nhìn từ Tây ra Đông (Trục B bên trái · Trục A bên phải)", "caption": "Từ hành lang Bếp - Ăn nhìn ngược ra cửa chính gập 4 cánh, thấy rõ kệ TV bên trái, sofa bên phải, ô tô và giàn pergola ngoài sân trước.", "tags": ["Góc nhìn ngược", "Kết nối trong – ngoài", "Cửa 4 cánh mở rộng", "Thông thoáng tự nhiên"], "annotated_src": "renders/annotated/03_PA1-S03-TRET-REVERSE-KITCHEN-TO-YARD.png", "raw_src": "renders/raw/PA1-S03-TRET-REVERSE-KITCHEN-TO-YARD.png"}, {"index": 4, "code": "PA1-S04", "shot_id": "PA1-S04-TRET-TRANSITION-YARD-TO-HIEN", "floor_id": "tret", "category": "tret", "category_label": "TẦNG TRỆT", "is_bonus": false, "is_rendered": true, "status_code": "approved", "status_label": "Đã duyệt QA", "title": "S04 · Bên trong Sân trước nhìn vào Hiên & Phòng Khách", "floor_badge": "Tầng Trệt · Sân trước & Hiên", "room_vi": "Sân trước & Bàn trà Pergola", "dimensions": "Sân trước lát đá bazan · Hiên sâu 1,50m", "orientation": "Nhìn từ cổng vào Tây (Làn ô tô bên trái · Pergola & xe máy bên phải)", "caption": "Đứng từ trong cổng Sân Trước nhìn vào Hiên sâu 1,5m: bên trái là ô tô đỗ thẳng làn Nam, bên phải là bàn trà có mái che, 2 xe máy và bồn cây trước Hiên.", "tags": ["Làn ô tô tách biệt", "Bàn trà Pergola kính", "Hiên sâu 1,50m", "Bồn cây hiên Đông Bắc"], "annotated_src": "renders/annotated/04_PA1-S04-TRET-TRANSITION-YARD-TO-HIEN.png", "raw_src": "renders/raw/PA1-S04-TRET-TRANSITION-YARD-TO-HIEN.png"}, {"index": 5, "code": "PA1-S05", "shot_id": "PA1-S05-TRET-TRANSITION-HALL-LIGHTWELL-WC1", "floor_id": "tret", "category": "tret", "category_label": "TẦNG TRỆT", "is_bonus": false, "is_rendered": true, "status_code": "approved", "status_label": "Đã duyệt QA", "title": "S05 · Hành lang Giặt sấy, Lavabo ngoài & Giếng trời bồn cây", "floor_badge": "Tầng Trệt · Giao thông & Giếng trời", "room_vi": "Hành lang Giặt sấy, Lavabo & Giếng trời", "dimensions": "Hành lang 1,05m · Giếng trời 1,0×1,8m", "orientation": "Nhìn từ hành lang Bắc về Đông-Nam (Lavabo & WC 1 bên trái · Bồn cây bên phải)", "caption": "Khu Giặt Sấy và Lavabo rửa tay bố trí gọn gàng bên ngoài cửa WC 1, mở thoáng sang ô Giếng Trời trồng cây xanh lấy sáng tự nhiên.", "tags": ["Lavabo & Giặt sấy tách ngoài", "Giếng trời bồn cây", "Ánh sáng tự nhiên thẳng đứng", "Cửa vào WC 1"], "annotated_src": "renders/annotated/05_PA1-S05-TRET-TRANSITION-HALL-LIGHTWELL-WC1.png", "raw_src": "renders/raw/PA1-S05-TRET-TRANSITION-HALL-LIGHTWELL-WC1.png"}, {"index": 6, "code": "PA1-S06", "shot_id": "PA1-S06-TRET-DETAIL-WC1", "floor_id": "tret", "category": "tret", "category_label": "TẦNG TRỆT", "is_bonus": false, "is_rendered": true, "status_code": "approved", "status_label": "Đã duyệt QA", "title": "S06 · Chi tiết bên trong WC 1 (Bồn cầu & Buồng tắm vách kính)", "floor_badge": "Tầng Trệt · Khu vệ sinh", "room_vi": "WC 1 (Tầng Trệt)", "dimensions": "WC 1 · Hốc âm tường 100mm & Hộp kỹ thuật ĐN", "orientation": "Nhìn từ cửa hướng Đông-Nam (Bồn cầu bên trái · Sen tắm & Vách kính bên phải)", "caption": "Bên trong WC 1 tầng Trệt lát gạch xám đá đồng bộ: bồn cầu vách Đông bên trái, hộp kỹ thuật góc Đông Nam, sen tắm đen mờ vách kính cường lực và ô thoáng lấy sáng giếng trời bên phải (lavabo đặt riêng bên ngoài).", "tags": ["Tách khô – ướt vách kính", "Không đặt lavabo bên trong", "Ô thoáng giếng trời", "Hốc tường & Hộp gen kỹ thuật"], "annotated_src": "renders/annotated/06_PA1-S06-TRET-DETAIL-WC1.png", "raw_src": "renders/raw/PA1-S06-TRET-DETAIL-WC1.png"}, {"index": 7, "code": "PA1-S07", "shot_id": "PA1-S07-TRET-ANCHOR-PN1-SAN-SAU", "floor_id": "tret", "category": "tret", "category_label": "TẦNG TRỆT", "is_bonus": false, "is_rendered": true, "status_code": "approved", "status_label": "Đã duyệt QA", "title": "S07 · Phòng Ngủ 1 tầng Trệt mở ra Sân sau & Vườn cây thoáng", "floor_badge": "Tầng Trệt · Phòng ngủ & Sân sau", "room_vi": "Phòng Ngủ 1 & Sân sau", "dimensions": "PN 1 lọt lòng 3,90×3,50m · Sân sau 3,00–3,45m", "orientation": "Nhìn từ góc Đông-Bắc hướng Tây (Giường Trục A bên trái · Tủ đồ bên phải)", "caption": "Phòng Ngủ 1 (giường đôi, tủ đồ âm tường hốc TV) mở cửa kính đôi và 2 ô thoáng ra bàn trà Sân Sau, gạch bước dạo và mảng chuối dừa xanh thoáng phía sau nhà.", "tags": ["Phòng ngủ cho người lớn tuổi", "Cửa đôi mở ra sân sau", "Bàn trà ngoài trời", "Tầm nhìn đồng ruộng thoáng"], "annotated_src": "renders/annotated/07_PA1-S07-TRET-ANCHOR-PN1-SAN-SAU.png", "raw_src": "renders/raw/PA1-S07-TRET-ANCHOR-PN1-SAN-SAU.png"}, {"index": 8, "code": "PA1-B01", "shot_id": "PA1-B01-CUTAWAY-TRET", "floor_id": "tret", "category": "tong_quan_3d", "category_label": "TỔNG QUAN 3D", "is_bonus": true, "is_rendered": true, "status_code": "approved", "status_label": "Đã duyệt QA", "title": "B01 · [Minh họa bổ sung] Mô hình cắt 3D toàn bộ Mặt bằng Tầng Trệt", "floor_badge": "Tầng Trệt · Phối cảnh cắt 3D", "room_vi": "Mô hình cắt lớp 3D Tầng Trệt", "dimensions": "Toàn lô 5,05×30,1m · Khối nhà 15,0m", "orientation": "Góc nhìn trục đo từ Đông-Nam nhìn lên Tây-Bắc", "caption": "Ảnh cắt lớp 3D toàn bộ tầng Trệt giúp anh/chị hình dung trực quan dây chuyền từ cổng – sân ô tô – phòng khách – bếp mở – giếng trời/WC 1 đến phòng ngủ 1 và sân sau.", "tags": ["Ảnh 3D cắt lớp bổ sung", "Toàn cảnh tầng Trệt", "Dễ hiểu công năng", "Khớp 100% mặt bằng CAD"], "annotated_src": "renders/annotated/08_PA1-B01-CUTAWAY-TRET.png", "raw_src": "renders/raw/PA1-B01-CUTAWAY-TRET.png"}, {"index": 9, "code": "PA1-S08", "shot_id": "PA1-S08-LAU1-ANCHOR-GIAN-THO-BCONG", "floor_id": "lau_1", "category": "lau_1", "category_label": "LẦU 1", "is_bonus": false, "is_rendered": true, "status_code": "approved", "status_label": "Đã duyệt QA", "title": "S08 · Từ Ban công trước Lầu 1 nhìn vào Gian Thờ trang nghiêm", "floor_badge": "Lầu 1 · Gian Thờ & Ban công trước", "room_vi": "Ban công trước Lầu 1 & Gian Thờ", "dimensions": "Gian Thờ 2,90×3,65m · Ban công 1,20m", "orientation": "Nhìn từ Ban công hướng Tây (Trục A bên trái · Cầu thang lên Trục B bên phải)", "caption": "Ban công trước Lầu 1 ốp trần gỗ ấm nhìn qua cửa gập 4 cánh vào Gian Thờ trang trọng (tủ thờ gỗ óc chó tựa vách Tây) và lan can kính cầu thang đi xuống.", "tags": ["Gian thờ tách riêng trang nghiêm", "Tủ thờ gỗ óc chó hiện đại", "Không cầu thang lên mái", "Thông thoáng ban công 1,2m"], "annotated_src": "renders/annotated/09_PA1-S08-LAU1-ANCHOR-GIAN-THO-BCONG.png", "raw_src": "renders/raw/PA1-S08-LAU1-ANCHOR-GIAN-THO-BCONG.png"}, {"index": 10, "code": "PA1-S09", "shot_id": "PA1-S09-LAU1-REVERSE-GIAN-THO-TO-BCONG", "floor_id": "lau_1", "category": "lau_1", "category_label": "LẦU 1", "is_bonus": false, "is_rendered": true, "status_code": "approved", "status_label": "Đã duyệt QA", "title": "S09 · Từ Gian Thờ Lầu 1 nhìn ra Ban công, Bồn cây thông trời & Phố", "floor_badge": "Lầu 1 · Ban công trước", "room_vi": "Gian Thờ & Ban công trước", "dimensions": "Ban công rộng 1,20m · Ô thông trời bồn cây 1,0×1,2m", "orientation": "Nhìn từ trong nhà hướng Đông ra đường (Nhà xanh bên trái · Nhà đỏ bên phải)", "caption": "Từ Gian Thờ nhìn qua cửa 4 cánh ra Ban Công Trước: góc trái có bồn cây xanh đón nắng mưa trực tiếp qua ô thông trời trên mái, phía dưới là sân trước san phẳng.", "tags": ["Ô thông trời 1,0×1,2m", "Lan can kính 12mm", "Hướng nhìn Đông-Đông Bắc", "Cảnh quan đường phố thực tế"], "annotated_src": "renders/annotated/10_PA1-S09-LAU1-REVERSE-GIAN-THO-TO-BCONG.png", "raw_src": "renders/raw/PA1-S09-LAU1-REVERSE-GIAN-THO-TO-BCONG.png"}, {"index": 11, "code": "PA1-S10", "shot_id": "PA1-S10-LAU1-TRANSITION-STAIR-HALL-PN3", "floor_id": "lau_1", "category": "lau_1", "category_label": "LẦU 1", "is_bonus": false, "is_rendered": true, "status_code": "approved", "status_label": "Đã duyệt QA", "title": "S10 · Hành lang Lầu 1 rộng 900mm, Lan can thang & Cửa vào PN 3", "floor_badge": "Lầu 1 · Hành lang & Cầu thang", "room_vi": "Hành lang Lầu 1 & Sảnh thang", "dimensions": "Hành lang thông thủy 900mm · Vế thang 900mm", "orientation": "Nhìn về Tây (Cửa & cửa sổ lùa PN 3 bên trái · Lan can kính thang bên phải)", "caption": "Hành lang Lầu 1 giữ đúng bề rộng 900mm: bên phải là lan can kính cầu thang đi xuống (không lên mái), bên trái là cửa sổ lùa và cửa đi mở vào Phòng Ngủ 3.", "tags": ["Hành lang chuẩn 900mm", "Lan can kính kết thúc trục 2", "Cửa sổ lùa lấy thoáng PN 3", "Không thang lên mái"], "annotated_src": "renders/annotated/11_PA1-S10-LAU1-TRANSITION-STAIR-HALL-PN3.png", "raw_src": "renders/raw/PA1-S10-LAU1-TRANSITION-STAIR-HALL-PN3.png"}, {"index": 12, "code": "PA1-S11", "shot_id": "PA1-S11-LAU1-DETAIL-PN3", "floor_id": "lau_1", "category": "lau_1", "category_label": "LẦU 1", "is_bonus": false, "is_rendered": true, "status_code": "approved", "status_label": "Đã duyệt QA", "title": "S11 · Bên trong Phòng Ngủ 3 Lầu 1 (Rộng 2,65m · Cửa mở ra hành lang)", "floor_badge": "Lầu 1 · Phòng ngủ 3", "room_vi": "Phòng Ngủ 3 (Lầu 1)", "dimensions": "Lọt lòng 4,70×2,65m · Cửa lùa thông hành lang", "orientation": "Nhìn về Tây (Tủ áo vách Nam bên trái · Bàn học vách Tây đặc · Cửa sổ & cửa đi bên phải)", "caption": "Phòng Ngủ 3 giữ đúng chiều ngang 2,65m: giường 2×1,8m, tủ áo sát vách Nam đặc, bàn làm việc tựa vách Tây kín, cửa sổ lùa và cửa mở thẳng ra hành lang bên phải.", "tags": ["Tỉ lệ thực tế 2,65m", "Vách Tây kín đặt bàn học", "Cửa đi & cửa sổ lùa phía Bắc", "Tủ áo sát tường biên"], "annotated_src": "renders/annotated/12_PA1-S11-LAU1-DETAIL-PN3.png", "raw_src": "renders/raw/PA1-S11-LAU1-DETAIL-PN3.png"}, {"index": 13, "code": "PA1-S12", "shot_id": "PA1-S12-LAU1-TRANSITION-GIATSAY-THONGTANG-WC2", "floor_id": "lau_1", "category": "lau_1", "category_label": "LẦU 1", "is_bonus": false, "is_rendered": true, "status_code": "approved", "status_label": "Đã duyệt QA", "title": "S12 · Khu Giặt sấy Lầu 1, Lan can kính Thông tầng & WC 2", "floor_badge": "Lầu 1 · Thông tầng & Tiện ích", "room_vi": "Khu Giặt sấy, Thông tầng & WC 2", "dimensions": "Đồng trục Trệt · Ô Thông tầng 1,0×1,8m", "orientation": "Nhìn về Đông-Nam (Lavabo & Giặt sấy bên trái · Lan can Thông tầng bên phải)", "caption": "Đồng trục ngay trên tầng Trệt: cụm Giặt Sấy & Lavabo đặt ngoài hành lang bên trái, lan can kính Thông Tầng nhìn thẳng xuống bồn cây tầng Trệt và cửa mở vào WC 2.", "tags": ["Đồng trục kỹ thuật Trệt – Lầu 1", "Thông tầng lan can kính", "Giặt sấy & Lavabo ngoài", "Kết nối thị giác 2 tầng"], "annotated_src": "renders/annotated/13_PA1-S12-LAU1-TRANSITION-GIATSAY-THONGTANG-WC2.png", "raw_src": "renders/raw/PA1-S12-LAU1-TRANSITION-GIATSAY-THONGTANG-WC2.png"}, {"index": 14, "code": "PA1-S13", "shot_id": "PA1-S13-LAU1-DETAIL-WC2", "floor_id": "lau_1", "category": "lau_1", "category_label": "LẦU 1", "is_bonus": false, "is_rendered": true, "status_code": "approved", "status_label": "Đã duyệt QA", "title": "S13 · Chi tiết WC 2 Lầu 1 (Đồng trục kỹ thuật trên WC 1)", "floor_badge": "Lầu 1 · Khu vệ sinh", "room_vi": "WC 2 (Lầu 1)", "dimensions": "WC 2 đồng trục WC 1 · Hộp kỹ thuật ĐN", "orientation": "Nhìn từ cửa hướng Đông-Nam (Bồn cầu bên trái · Sen tắm vách kính bên phải)", "caption": "WC 2 Lầu 1 xếp chồng đồng trục thẳng đứng ngay trên WC 1 giúp tối ưu đường ống thoát: bồn cầu vách Đông, sen tắm đen mờ vách kính và ô thoáng Thông Tầng.", "tags": ["Đồng trục thoát nước với WC 1", "Vách kính tắm đứng", "Lavabo đặt ngoài hành lang", "Ô thoáng Thông tầng"], "annotated_src": "renders/annotated/14_PA1-S13-LAU1-DETAIL-WC2.png", "raw_src": "renders/raw/PA1-S13-LAU1-DETAIL-WC2.png"}, {"index": 15, "code": "PA1-S14", "shot_id": "PA1-S14-LAU1-ANCHOR-PN2-BCONG-SAU", "floor_id": "lau_1", "category": "lau_1", "category_label": "LẦU 1", "is_bonus": false, "is_rendered": true, "status_code": "approved", "status_label": "Đã duyệt QA", "title": "S14 · Phòng Ngủ 2 Lầu 1 mở ra Ban công sau & Đồng ruộng xanh", "floor_badge": "Lầu 1 · Phòng ngủ 2 & Ban công sau", "room_vi": "Phòng Ngủ 2 & Ban công sau", "dimensions": "PN 2 lọt lòng 3,90×3,50m · Ban công sau 1,00m", "orientation": "Nhìn từ góc Đông-Bắc hướng Tây (Giường Trục A bên trái · Tủ đồ bên phải)", "caption": "Phòng Ngủ 2 Lầu 1 xếp chồng đồng trục trên Phòng Ngủ 1, mở cửa kính đôi ra Ban Công Sau rộng 1m nhìn thẳng ra vườn chuối, rặng dừa và đồng lúa xanh mát phía Tây.", "tags": ["Đồng trục trên PN 1", "Ban công sau 1,00m", "View vườn chuối & đồng lúa", "Thông gió tự nhiên"], "annotated_src": "renders/annotated/15_PA1-S14-LAU1-ANCHOR-PN2-BCONG-SAU.png", "raw_src": "renders/raw/PA1-S14-LAU1-ANCHOR-PN2-BCONG-SAU.png"}, {"index": 16, "code": "PA1-B02", "shot_id": "PA1-B02-CUTAWAY-LAU1", "floor_id": "lau_1", "category": "tong_quan_3d", "category_label": "TỔNG QUAN 3D", "is_bonus": true, "is_rendered": true, "status_code": "approved", "status_label": "Đã duyệt QA", "title": "B02 · [Minh họa bổ sung] Mô hình cắt 3D toàn bộ Mặt bằng Lầu 1", "floor_badge": "Lầu 1 · Phối cảnh cắt 3D", "room_vi": "Mô hình cắt lớp 3D Lầu 1", "dimensions": "Mặt sàn 15,0m + 2 Ban công 1,2m & 1,0m", "orientation": "Góc nhìn trục đo từ Đông-Nam nhìn lên Tây-Bắc (khớp góc B01)", "caption": "Ảnh cắt lớp 3D toàn bộ Lầu 1: Gian Thờ phía trước, sảnh thang kết thúc (không lên mái), hành lang 900mm vào PN 3, ô Thông Tầng nhìn xuống cây xanh Trệt, WC 2 và PN 2.", "tags": ["Ảnh 3D cắt lớp bổ sung", "Toàn cảnh Lầu 1", "Thấy rõ ô Thông tầng", "Cửa PN 3 đúng hành lang Bắc"], "annotated_src": "renders/annotated/16_PA1-B02-CUTAWAY-LAU1.png", "raw_src": "renders/raw/PA1-B02-CUTAWAY-LAU1.png"}, {"index": 17, "code": "PA1-S15", "shot_id": "PA1-S15-MAI-ANCHOR-OBLIQUE-SW", "floor_id": "tang_mai", "category": "tang_mai", "category_label": "TẦNG MÁI", "is_bonus": false, "is_rendered": true, "status_code": "approved", "status_label": "Đã duyệt QA", "title": "S15 · Toàn cảnh Tầng Mái (+7,80m) nhìn từ trên cao hướng Tây-Nam", "floor_badge": "Tầng Mái · Tổng thể", "room_vi": "Toàn cảnh Tầng Mái (+7,80m)", "dimensions": "Mái phẳng +7,80m · Tường chắn mái cao 800mm", "orientation": "Bay cao từ Tây-Nam nhìn về Đông-Bắc (Nhà xanh bên trái · Nhà đỏ bên phải)", "caption": "Toàn cảnh Tầng Mái bằng phẳng không có tum thang: ô khuyết góc Tây Nam, mái kính lam che giếng trời, bồn inox 1000L đặt Bắc-Nam, giàn NLMT nghiêng Đông và ô thông trời góc Đông Bắc.", "tags": ["Góc neo Tầng mái", "Mái bằng không tum thang", "Bồn 1000L & NLMT đồng trục", "2 ô thoáng góc trước – sau"], "annotated_src": "renders/annotated/17_PA1-S15-MAI-ANCHOR-OBLIQUE-SW.png", "raw_src": "renders/raw/PA1-S15-MAI-ANCHOR-OBLIQUE-SW.png"}, {"index": 18, "code": "PA1-S16", "shot_id": "PA1-S16-MAI-OBLIQUE-NE", "floor_id": "tang_mai", "category": "tang_mai", "category_label": "TẦNG MÁI", "is_bonus": false, "is_rendered": true, "status_code": "approved", "status_label": "Đã duyệt QA", "title": "S16 · Phối cảnh từ trên cao phía Mặt tiền nhìn xuyên mái ra Đồng ruộng", "floor_badge": "Tầng Mái · Nhìn từ phía đường", "room_vi": "Toàn cảnh Tầng Mái (+7,80m)", "dimensions": "Ô thông trời 1,0×1,2m góc Đông Bắc · Mái đua trước 1,20m", "orientation": "Bay cao từ Đông-Bắc nhìn về Tây-Nam (Nhà đỏ bên trái · Nhà xanh bên phải)", "caption": "Từ trên cao phía đường Nguyễn Chí Thanh nhìn vào: sân trước san phẳng, ô thông trời 1,0×1,2m cho bồn cây ban công Lầu 1, cụm bồn nước – NLMT và cánh đồng lúa thoáng sau lưng.", "tags": ["Ô thông trời bồn cây Lầu 1", "Khớp thực tế khu đất", "Không có tum thang", "Đồng ruộng thoáng phía sau"], "annotated_src": "renders/annotated/18_PA1-S16-MAI-OBLIQUE-NE.png", "raw_src": "renders/raw/PA1-S16-MAI-OBLIQUE-NE.png"}, {"index": 19, "code": "PA1-S17", "shot_id": "PA1-S17-MAI-DETAIL-MEP-SKYLIGHT", "floor_id": "tang_mai", "category": "tang_mai", "category_label": "TẦNG MÁI", "is_bonus": false, "is_rendered": true, "status_code": "approved", "status_label": "Đã duyệt QA", "title": "S17 · Cận cảnh Cụm kỹ thuật: Bồn nước 1000L, NLMT & Mái giếng trời", "floor_badge": "Tầng Mái · Kỹ thuật & Chiếu sáng", "room_vi": "Sân mái & Cụm kỹ thuật", "dimensions": "Bồn inox 1000L · NLMT hướng Đông · Mái kính lam che", "orientation": "Nhìn từ phía trước mái về Tây-Nam (NLMT bên trái · Bồn 1000L & Giếng trời ở giữa)", "caption": "Cụm kỹ thuật đặt tập trung ngay trên trục WC/Giặt sấy để tối ưu đường ống: máy nước nóng NLMT đón nắng Đông bên trái, bồn inox 1000L đặt Bắc–Nam và mái kính lam che nắng giếng trời.", "tags": ["Bồn nước inox 1000L", "NLMT ống thủy tinh chân không", "Mái kính lam che giếng trời", "Đặt đồng trục trên WC"], "annotated_src": "renders/annotated/19_PA1-S17-MAI-DETAIL-MEP-SKYLIGHT.png", "raw_src": "renders/raw/PA1-S17-MAI-DETAIL-MEP-SKYLIGHT.png"}, {"index": 20, "code": "PA1-S18", "shot_id": "PA1-S18-MAI-DETAIL-REAR-CUTOUT", "floor_id": "tang_mai", "category": "tang_mai", "category_label": "TẦNG MÁI", "is_bonus": false, "is_rendered": true, "status_code": "approved", "status_label": "Đã duyệt QA", "title": "S18 · Góc mái sau: Ô khuyết 0,8×1,0m Tây-Nam & Cảnh quan sau nhà", "floor_badge": "Tầng Mái · Góc sau", "room_vi": "Sân mái & Cụm kỹ thuật", "dimensions": "Ô khuyết 800×1000mm góc Tây-Nam · Mái đua sau 1,00m", "orientation": "Nhìn từ phía Bắc mái về Tây-Nam (Mép giếng trời bên trái · Cánh đồng phía sau)", "caption": "Góc mái phía sau nhìn từ cạnh giếng trời ra ô khuyết 0,8×1,0m góc Tây-Nam giúp lấy nắng tự nhiên cho Ban Công Sau và mở tầm nhìn thoáng ra đồng ruộng.", "tags": ["Ô khuyết Tây-Nam 800×1000mm", "Đón nắng Ban công sau", "Mái giếng trời che nắng", "Nền đất thoáng ruộng lúa"], "annotated_src": "renders/annotated/20_PA1-S18-MAI-DETAIL-REAR-CUTOUT.png", "raw_src": "renders/raw/PA1-S18-MAI-DETAIL-REAR-CUTOUT.png"}, {"index": 21, "code": "PA1-S19", "shot_id": "PA1-S19-MAI-DETAIL-FRONT-VOID", "floor_id": "tang_mai", "category": "tang_mai", "category_label": "TẦNG MÁI", "is_bonus": false, "is_rendered": true, "status_code": "approved", "status_label": "Đã duyệt QA", "title": "S19 · Góc mái trước: Ô thông trời 1,0×1,2m bồn cây Lầu 1 & Mặt đường", "floor_badge": "Tầng Mái · Góc trước", "room_vi": "Sân mái & Cụm kỹ thuật", "dimensions": "Ô thông trời 1,0×1,2m · Mái đua trước 1,20m", "orientation": "Nhìn từ trên mái hướng Đông ra đường (Nhà xanh bên trái · Nhà đỏ bên phải)", "caption": "Góc trên Tầng Mái nhìn về phía trước: thấy rõ ô thông trời 1,0×1,2m góc Đông Bắc giúp cây xanh trên Ban Công Lầu 1 nhận trực tiếp nắng mưa và mặt đường Nguyễn Chí Thanh.", "tags": ["Ô thông trời góc Đông Bắc", "Nuôi cây ban công Lầu 1", "Mặt mái sạch không tum", "Cạnh bồn nước 1000L"], "annotated_src": "renders/annotated/21_PA1-S19-MAI-DETAIL-FRONT-VOID.png", "raw_src": "renders/raw/PA1-S19-MAI-DETAIL-FRONT-VOID.png"}];
-    const ZOOM_STEPS = [1, 1.5, 2.25, 3.25, 4];
+    const ZOOM_STEPS = [1, 1.5, 2.25, 3.25, 4.25, 5];
     let currentFilter = 'all';
     let globalMode = 'annotated';
     let lbMode = 'annotated';
@@ -1424,6 +1424,7 @@
 
     // Zoom & Pan State
     let lbScale = 1;
+    let lbCommittedScale = 1;
     let lbPanX = 0;
     let lbPanY = 0;
     let isPointerDragging = false;
@@ -1661,18 +1662,50 @@
       return Math.max(min, Math.min(max, val));
     }
 
+    function computeBaseFitSize() {
+      const sw = lbStage.clientWidth || window.innerWidth;
+      const sh = lbStage.clientHeight || window.innerHeight;
+      const nw = lbImg.naturalWidth;
+      const nh = lbImg.naturalHeight;
+      if (nw > 0 && nh > 0) {
+        const fit = Math.min(sw / nw, sh / nh);
+        return [nw * fit, nh * fit];
+      }
+      const s = lbCommittedScale > 0 ? lbCommittedScale : 1;
+      return [(lbImg.offsetWidth || sw) / s, (lbImg.offsetHeight || sh) / s];
+    }
+
     function clampPan(px, py, s) {
       if (s <= 1.01) return [0, 0];
-      const baseW = lbImg.offsetWidth || lbStage.clientWidth;
-      const baseH = lbImg.offsetHeight || lbStage.clientHeight;
+      const [baseW, baseH] = computeBaseFitSize();
       const maxX = Math.max(0, (baseW * s - lbStage.clientWidth) / 2 + 24);
       const maxY = Math.max(0, (baseH * s - lbStage.clientHeight) / 2 + 24);
       return [clamp(px, -maxX, maxX), clamp(py, -maxY, maxY)];
     }
 
-    function applyZoomTransform(animate) {
-      lbImg.style.transition = animate ? 'transform 0.18s ease-out' : 'none';
-      lbImg.style.transform = `translate3d(${lbPanX.toFixed(1)}px, ${lbPanY.toFixed(1)}px, 0) scale(${lbScale.toFixed(4)})`;
+    function applyZoomTransform(animate, livePinch = false) {
+      if (lbScale <= 1.01) {
+        lbImg.style.transition = animate ? 'transform 0.16s ease-out' : 'none';
+        lbImg.style.maxWidth = '100%';
+        lbImg.style.maxHeight = '100%';
+        lbImg.style.width = '';
+        lbImg.style.height = '';
+        lbImg.style.transform = 'translate3d(0px, 0px, 0)';
+        lbCommittedScale = 1;
+      } else if (livePinch) {
+        const relScale = lbScale / (lbCommittedScale || 1);
+        lbImg.style.transition = 'none';
+        lbImg.style.transform = `translate3d(${lbPanX.toFixed(1)}px, ${lbPanY.toFixed(1)}px, 0) scale(${relScale.toFixed(4)})`;
+      } else {
+        const [baseW, baseH] = computeBaseFitSize();
+        lbImg.style.transition = 'none';
+        lbImg.style.maxWidth = 'none';
+        lbImg.style.maxHeight = 'none';
+        lbImg.style.width = (baseW * lbScale).toFixed(1) + 'px';
+        lbImg.style.height = (baseH * lbScale).toFixed(1) + 'px';
+        lbImg.style.transform = `translate3d(${lbPanX.toFixed(1)}px, ${lbPanY.toFixed(1)}px, 0)`;
+        lbCommittedScale = lbScale;
+      }
       const pct = Math.round(lbScale * 100) + '%';
       lbZoomPill.textContent = pct;
       lbBtnZReset.textContent = pct;
@@ -1681,13 +1714,14 @@
 
     function resetZoom(animate) {
       lbScale = 1;
+      lbCommittedScale = 1;
       lbPanX = 0;
       lbPanY = 0;
-      applyZoomTransform(Boolean(animate));
+      applyZoomTransform(Boolean(animate), false);
     }
 
     function setZoomAtClientPoint(newScale, clientX, clientY, animate) {
-      const clampedScale = clamp(newScale, 1, 4);
+      const clampedScale = clamp(newScale, 1, 5);
       if (clampedScale <= 1.01) {
         resetZoom(animate);
         return;
@@ -1702,7 +1736,7 @@
       const rawY = dy - (dy - lbPanY) * ratio;
       lbScale = clampedScale;
       [lbPanX, lbPanY] = clampPan(rawX, rawY, lbScale);
-      applyZoomTransform(Boolean(animate));
+      applyZoomTransform(Boolean(animate), false);
     }
 
     function stepZoom(dir) {
@@ -1848,7 +1882,7 @@
         const curDist = Math.hypot(t1.clientX - t0.clientX, t1.clientY - t0.clientY) || 1;
         const curMidX = (t0.clientX + t1.clientX) / 2;
         const curMidY = (t0.clientY + t1.clientY) / 2;
-        const nextScale = clamp(pinchStartScale * (curDist / pinchStartDist), 1, 4);
+        const nextScale = clamp(pinchStartScale * (curDist / pinchStartDist), 1, 5);
 
         const rect = lbStage.getBoundingClientRect();
         const cx = rect.left + rect.width / 2;
@@ -1861,7 +1895,7 @@
 
         lbScale = nextScale;
         [lbPanX, lbPanY] = clampPan(rawX, rawY, lbScale);
-        applyZoomTransform(false);
+        applyZoomTransform(false, true);
       } else if (touchMode === 'pan' && e.touches.length === 1) {
         const t = e.touches[0];
         if (lbScale > 1.01) {
@@ -1869,12 +1903,22 @@
           const rawX = tBasePanX + (t.clientX - tStartX);
           const rawY = tBasePanY + (t.clientY - tStartY);
           [lbPanX, lbPanY] = clampPan(rawX, rawY, lbScale);
-          applyZoomTransform(false);
+          applyZoomTransform(false, false);
         }
       }
     }, { passive: false });
 
     lbStage.addEventListener('touchend', (e) => {
+      if (touchMode === 'pinch' && e.touches.length < 2) {
+        touchMode = 'none';
+        if (lbScale <= 1.01) {
+          resetZoom(true);
+        } else {
+          [lbPanX, lbPanY] = clampPan(lbPanX, lbPanY, lbScale);
+          applyZoomTransform(false, false);
+        }
+        return;
+      }
       if (touchMode === 'pan' && e.changedTouches.length === 1 && e.touches.length === 0) {
         const t = e.changedTouches[0];
         const dx = t.clientX - tStartX;
@@ -1889,6 +1933,18 @@
         if (lbScale <= 1.01) resetZoom(true);
       }
     }, { passive: true });
+
+    lbImg.addEventListener('load', () => {
+      if (!lbEl.classList.contains('open')) return;
+      [lbPanX, lbPanY] = clampPan(lbPanX, lbPanY, lbScale);
+      applyZoomTransform(false, false);
+    });
+
+    window.addEventListener('resize', () => {
+      if (!lbEl.classList.contains('open')) return;
+      [lbPanX, lbPanY] = clampPan(lbPanX, lbPanY, lbScale);
+      applyZoomTransform(false, false);
+    });
 
     // Desktop Mouse Wheel Zoom, Drag Pan & Double Click
     lbStage.addEventListener('wheel', (e) => {
@@ -1920,7 +1976,7 @@
       const dy = e.clientY - dragStartY;
       if (Math.hypot(dx, dy) > 4) pointerDidMove = true;
       [lbPanX, lbPanY] = clampPan(dragBasePanX + dx, dragBasePanY + dy, lbScale);
-      applyZoomTransform(false);
+      applyZoomTransform(false, false);
     });
 
     window.addEventListener('mouseup', () => {
