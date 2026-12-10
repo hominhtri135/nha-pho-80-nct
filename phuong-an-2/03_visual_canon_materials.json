@@ -1,0 +1,253 @@
+{
+  "schema_version": "2.0.0",
+  "canon_id": "80_NCT_BASELINE_VISUAL_CANON_V2",
+  "parity_policy": {
+    "must_be_sha256_identical_across_options": true,
+    "purpose": "Guarantees fair architectural comparison between PA1 and PA2 by locking identical lighting, lens rules, baseline materials, assumed Z-heights, and standardized furniture families across all >=30 shots.",
+    "provenance": "VISUAL_CANON_LOCK",
+    "customizable_by_homeowner": true
+  },
+  "assumed_architectural_z_heights_mm": {
+    "provenance": "VISUAL_CANON_LOCK",
+    "reason": "HSTK Co So PDF contains floor/roof plans only (no vertical sections, elevations, or door/window schedules).",
+    "customizable_by_homeowner": true,
+    "slab_and_ceiling": {
+      "structural_slab_plus_screed_mm": 150,
+      "beam_and_gypsum_plenum_mm": 300,
+      "tret_clear_ceiling_height_mm": 3500,
+      "tret_ceiling_z_mm": 3900,
+      "lau_1_clear_ceiling_height_mm": 3300,
+      "lau_1_ceiling_z_mm": 7500,
+      "tang_mai_fallback_cote_z_mm": 7800,
+      "tang_mai_parapet_height_mm": 800,
+      "tang_mai_parapet_top_z_mm": 8600
+    },
+    "railings_and_walls": {
+      "stair_balustrade_height_mm": 950,
+      "balcony_and_void_railing_height_mm": 1050,
+      "yard_perimeter_wall_height_mm": 2200,
+      "san_sau_privacy_wall_height_mm": 2400,
+      "indoor_planter_curb_height_mm": 350,
+      "pergola_clear_underside_height_mm": 2600
+    },
+    "doors_above_local_floor_mm": {
+      "main_4_panel_folding_door_tret": {"sill_rel_mm": 0, "lintel_rel_mm": 2800},
+      "balcony_4_panel_folding_door_lau_1": {"sill_rel_mm": 0, "lintel_rel_mm": 2600},
+      "san_sau_french_double_door": {"sill_rel_mm": 0, "lintel_rel_mm": 2400},
+      "bedroom_or_corridor_single_door": {"sill_rel_mm": 0, "lintel_rel_mm": 2200},
+      "wc_single_door": {"sill_rel_mm": 0, "lintel_rel_mm": 2100},
+      "kho_under_stair_door_pa2": {"sill_rel_mm": 0, "lintel_rel_mm": 1950},
+      "front_4_panel_folding_gate": {"sill_rel_mm": 0, "lintel_rel_mm": 2200}
+    },
+    "windows_above_local_floor_mm": {
+      "san_sau_sidelight_windows": {"sill_rel_mm": 900, "lintel_rel_mm": 2400},
+      "lightwell_bedroom_window": {"sill_rel_mm": 900, "lintel_rel_mm": 2200},
+      "lightwell_wc_high_privacy_window": {"sill_rel_mm": 1650, "lintel_rel_mm": 2200},
+      "stair_landing_window_pa1": {"sill_rel_mm": 1000, "lintel_rel_mm": 2400},
+      "interior_hallway_sliding_window_pa1_pn3": {"sill_rel_mm": 1000, "lintel_rel_mm": 2200},
+      "lau_1_rear_pn2_windows_pa2": {"sill_rel_mm": 800, "lintel_rel_mm": 2400}
+    }
+  },
+  "lighting_and_atmosphere": {
+    "solar_orientation_provenance": "SITE_PHOTO_FACT",
+    "solar_lighting_preset_provenance": "VISUAL_CANON_LOCK",
+    "customizable_by_homeowner": false,
+    "time_of_day": "09:45 AM local time, clear bright coastal morning in Nghia Lo, Quang Ngai",
+    "compass_and_sun_vector": {
+      "plus_x_building_axis_azimuth_deg": 77.5,
+      "plus_x_cardinal": "ENE (Nguyen Chi Thanh street)",
+      "minus_x_cardinal": "WSW (open tropical foliage and green fields)",
+      "axis_a_cardinal": "South (Red 2-story neighbor house)",
+      "axis_b_cardinal": "North (Pale-green 2-story neighbor townhouse)",
+      "solar_azimuth_deg": 105.0,
+      "solar_elevation_deg": 52.0,
+      "sun_behavior": "Natural morning sunlight illuminates the ENE front facade, San Truoc, Hien, Lau 1 front B.Cong, and streams down vertically through Tang Mai skylights into Thong Tang and Gieng Troi shafts."
+    },
+    "daylight_cct_kelvin": 5200,
+    "interior_accent_cct_kelvin": 3000,
+    "lighting_fixtures": "Recessed round matte-white LED downlights (3000K) + subtle warm linear ceiling cove accents; clean balanced daylight-interior exposure with crisp natural shadows and zero dark moody filters or orange/teal color grading."
+  },
+  "camera_and_rendering_standards": {
+    "provenance": "VISUAL_CANON_LOCK",
+    "render_style": "Clean photorealistic contemporary Vietnamese residential architectural photography, natural daylight editorial aesthetic (NOT glossy CGI, NOT ultra-luxury showroom).",
+    "aspect_ratio": "3:2",
+    "sensor_size_mm": [36.0, 24.0],
+    "minimum_lens_mm_equiv": 24,
+    "recommended_lens_range_mm": [24, 35],
+    "lens_fov_formula": "hfov_deg = 2 * atan(18.0 / lens_mm_equiv), vfov_deg = 2 * atan(12.0 / lens_mm_equiv)",
+    "vertical_lines_rule": "Strictly plumb vertical edges (zero keystoning, zero fisheye barrel distortion).",
+    "eye_level_above_local_floor_mm": 1500,
+    "spatial_proportion_anchors": {
+      "total_lot_width_mm": 5050,
+      "clear_interior_width_mm": 4650,
+      "pa1_living_room_clear_width_mm": 3650,
+      "pa1_pn3_clear_width_mm": 2650,
+      "stair_flight_width_mm": 900,
+      "rear_corridor_width_mm": "1050-1100",
+      "instruction": "Preserve authentic 5m-wide Vietnamese townhouse spatial proportions; never artificially widen corridors, bedrooms, or living room clearances."
+    }
+  },
+  "material_palette": {
+    "provenance": "VISUAL_CANON_LOCK",
+    "customizable_by_homeowner": true,
+    "wall_interior_dry": {
+      "hex": "#F3F1EC",
+      "descriptor": "smooth matte warm off-white painted masonry wall (#F3F1EC)"
+    },
+    "wall_tv_accent": {
+      "hex": "#C29B6C",
+      "descriptor": "vertical slatted warm natural oak accent panel paired with matte warm off-white plaster (#F3F1EC)"
+    },
+    "ceiling_interior": {
+      "hex": "#F8F8F6",
+      "descriptor": "flat matte pure-white gypsum board ceiling (#F8F8F6) with crisp perimeter shadow gap and recessed warm downlights"
+    },
+    "floor_dry_interior": {
+      "hex": "#E5E0D8",
+      "descriptor": "600x600mm matte light warm-greige porcelain floor tiles (#E5E0D8) with fine 2mm matching grout"
+    },
+    "floor_wet_wc_laundry": {
+      "hex": "#8C8984",
+      "descriptor": "300x600mm anti-slip matte medium warm-grey stone-look porcelain floor tiles (#8C8984) with matching light stone-grey wall tiles (#CFCBC4) full height"
+    },
+    "floor_porch_balcony_rear_yard": {
+      "hex": "#706E6A",
+      "descriptor": "400x400mm anti-slip matte warm charcoal-grey granite-look outdoor porcelain tiles (#706E6A) with flamed dark-grey natural granite step treads (#4E4D4A)"
+    },
+    "floor_front_yard_driveway": {
+      "hex": "#9A9892",
+      "descriptor": "grooved anti-slip light-grey basalt stone yard pavers (#9A9892) with neat stepping stones and planter edging"
+    },
+    "stair_treads_and_risers": {
+      "hex": "#B88B58",
+      "descriptor": "solid natural warm oak wood stair treads (#B88B58, 28mm nosing) over crisp matte off-white vertical risers (#F4F2ED) — identical across PA1 and PA2"
+    },
+    "balustrade_glass_steel": {
+      "hex": "#232527",
+      "descriptor": "12mm clear tempered glass balustrade panels with slim matte-black powder-coated steel posts and handrail (#232527)"
+    },
+    "doors_interior_wood": {
+      "hex": "#B58958",
+      "descriptor": "flush solid-core natural warm oak veneer interior doors (#B58958) with slim matte-black lever hardware"
+    },
+    "doors_windows_exterior_alu": {
+      "hex": "#2B2D30",
+      "descriptor": "slim matte-charcoal powder-coated aluminum frames (#2B2D30) with clear tempered glass and two-layer light sheer white + warm taupe curtains"
+    },
+    "front_folding_gate": {
+      "hex": "#2B2D30",
+      "descriptor": "4-panel folding matte-charcoal steel frame gate with clean vertical dark-charcoal metal slats and warm wood-tone accent infill (2200mm height)"
+    },
+    "kitchen_millwork": {
+      "hex": "#B88B58",
+      "descriptor": "lower cabinets in matte natural warm oak veneer (#B88B58), upper cabinets in matte warm off-white laminate (#F0EDE6), white quartz countertop with subtle grey veining (#F5F4F0), brushed stainless sink"
+    },
+    "sanitary_fixtures": {
+      "hex": "#FFFFFF",
+      "descriptor": "crisp white glazed ceramic toilet and lavabo (#FFFFFF), matte-black/chrome mixer faucets, frameless clear glass shower enclosure"
+    },
+    "facade_exterior_stucco": {
+      "hex": "#EAE6DF",
+      "descriptor": "smooth matte warm light-sand exterior stucco (#EAE6DF) with matte-charcoal aluminum trim/louvers (#2B2D30) and warm oak-tone exterior balcony soffit (#A87D50)"
+    },
+    "roof_deck_and_skylights": {
+      "hex": "#B5B3AE",
+      "descriptor": "light warm-grey waterproofed flat concrete roof deck (#B5B3AE) with smooth off-white 200mm parapet coping (#EAE6DF), matte-charcoal steel skylight/pergola frames (#2B2D30) with clear laminated glass and spaced aluminum sun louvers"
+    }
+  },
+  "standardized_asset_families": {
+    "provenance": "VISUAL_CANON_LOCK",
+    "customizable_by_homeowner": true,
+    "sofa_living": {
+      "dimensions_mm": {"depth": 900, "height": 780},
+      "frozen_descriptor": "low-profile contemporary light warm-grey woven fabric sofa (#C8C3BA) with four neutral cream-taupe throw cushions and slim dark oak base legs"
+    },
+    "coffee_table": {
+      "dimensions_mm": {"diameter": 800, "height": 420},
+      "frozen_descriptor": "round warm natural oak top coffee table (800mm diameter, 420mm height) on slim matte-black steel legs"
+    },
+    "tv_console_and_tv": {
+      "dimensions_mm": {"depth": 380, "height": 400},
+      "frozen_descriptor": "floating slim natural oak media shelf (400mm height) beneath a 55-inch ultra-thin matte-black framed wall-mounted LED TV"
+    },
+    "dining_set_6_person": {
+      "dimensions_mm": {"table_l": 1600, "table_w": 850, "table_h": 750},
+      "frozen_descriptor": "rectangular warm natural oak dining table (1600x850x750mm) paired with six matching natural oak chairs with light warm-grey fabric seats (three on north side, three on south side)"
+    },
+    "bed_2000x1800": {
+      "dimensions_mm": {"length": 2050, "width": 1850, "headboard_h": 1050, "mattress_h": 520},
+      "frozen_descriptor": "king-size (2000x1800mm) natural warm oak platform bed with upholstered oatmeal-beige headboard, crisp white cotton sheets, neutral warm-taupe duvet, flanked by two matching oak tab nightstands with warm linen drum lamps"
+    },
+    "wardrobe_builtin": {
+      "dimensions_mm": {"depth": 580, "height": 2700},
+      "frozen_descriptor": "built-in matte warm off-white (#F0EDE6) and natural warm oak trimmed floor-to-ceiling wardrobe with flush vertical pulls"
+    },
+    "study_desk_chair": {
+      "dimensions_mm": {"depth": 600, "height": 750},
+      "frozen_descriptor": "compact natural warm oak writing desk (750mm height) with a minimalist light-grey fabric task chair"
+    },
+    "altar_tu_tho": {
+      "dimensions_mm": {"width": 1270, "depth": 610, "height": 1270},
+      "frozen_descriptor": "refined contemporary-traditional Vietnamese dark walnut-oak upright altar cabinet (1270mm height) with understated brass incense burner, twin porcelain vases, and soft warm indirect amber backlight (no excessive gold gilding)"
+    },
+    "laundry_giat_say": {
+      "dimensions_mm": {"width": 600, "depth": 620, "height": 850},
+      "frozen_descriptor": "clean matte-white front-loading washer-dryer unit (600x620mm footprint) with dark tinted glass door"
+    },
+    "fridge_double_door": {
+      "dimensions_mm": {"width": 900, "depth": 700, "height": 1780},
+      "frozen_descriptor": "matte brushed-silver side-by-side double-door refrigerator (900x700x1780mm)"
+    },
+    "water_purifier": {
+      "dimensions_mm": {"width": 320, "depth": 400, "height": 1050},
+      "frozen_descriptor": "slim white-and-silver upright RO drinking water purifier (320x400x1050mm)"
+    },
+    "ceiling_fan_4blade": {
+      "dimensions_mm": {"diameter": 1320, "drop_height": 320},
+      "frozen_descriptor": "4-blade modern matte-white and light-oak ceiling fan mounted flush-drop to ceiling"
+    },
+    "pergola_ban_tra": {
+      "dimensions_mm": {"table_diam": 900, "table_h": 730, "pergola_h": 2600},
+      "frozen_descriptor": "slim matte-charcoal powder-coated steel pergola (2600mm clear height) with clear laminated glass canopy and spaced aluminum louvers shading a round outdoor teak-and-metal tea table with four woven dark-grey armchairs"
+    },
+    "sedan_car": {
+      "dimensions_mm": {"length": 4500, "width": 1800, "height": 1500},
+      "frozen_descriptor": "neutral metallic-silver 5-seat compact sedan (4500x1800x1500mm) parked facing west (-X, nose toward Hien) in the Axis A front yard lane"
+    },
+    "motorbikes_2x": {
+      "dimensions_mm": {"length": 1850, "width": 700, "height": 1100},
+      "frozen_descriptor": "two neutral dark-grey and silver modern scooters parked diagonally along the Axis B side yard wall"
+    },
+    "courtyard_tree_san_truoc": {
+      "dimensions_mm": {"canopy_diam": 2600, "height": 4800},
+      "frozen_descriptor": "single lush broadleaf tropical courtyard tree (~4.8m tall) planted in the square masonry pit at the Axis B (North) front gate corner per CAD"
+    },
+    "roof_tank_1000l": {
+      "dimensions_mm": {"length": 1600, "diameter": 950, "total_height": 1350},
+      "frozen_descriptor": "1000L horizontal cylindrical SUS 304 brushed stainless steel water tank mounted on a galvanized steel cradle frame"
+    },
+    "solar_water_heater_nlmt": {
+      "dimensions_mm": {"width": 1400, "length": 1900, "total_height": 1350},
+      "frozen_descriptor": "rooftop vacuum-tube solar water heater (NLMT) with horizontal insulated stainless cylinder on west end and dark glass collector tubes angled toward the east-southeast sun"
+    },
+    "outdoor_tea_set_san_sau": {
+      "dimensions_mm": {"table_diam": 700, "table_h": 680},
+      "frozen_descriptor": "compact round matte-charcoal outdoor bistro tea table with two curved woven chairs on San Sau"
+    },
+    "kitchen_counter_appliances": {
+      "dimensions_mm": {"counter_depth": 620, "counter_height": 860},
+      "frozen_descriptor": "built-in black glass 2-zone induction cooktop, brushed stainless integrated under-counter dishwasher, and single-bowl stainless undermount sink with matte-black gooseneck tap set flush into white quartz countertop"
+    },
+    "curtains_sheer_taupe": {
+      "dimensions_mm": {"drop_height": 2600},
+      "frozen_descriptor": "ceiling-recessed two-layer floor-length curtains pairing translucent white sheer voile with matte warm-taupe linen blackout drapery"
+    }
+  },
+  "anti_hallucination_laws": [
+    "BLIND PARTY WALL LAW: Outer walls on Axis A (South, Y=0..200) and Axis B (North, Y=4850..5050) abut adjacent attached houses and MUST remain 100% solid opaque masonry — ZERO windows, ZERO glass blocks, ZERO neighbor-facing balconies.",
+    "BACKFILL EARTHWORK GRADE LAW (USER_SITE_REQUIREMENT): Finished lot, San Truoc, and San Sau are completely backfilled and level with the neighboring Southern red house (nha mau do) and Nguyen Chi Thanh street apron — NEVER render sunken or downward-sloping terrain.",
+    "SITE CONTEXT LAW (SITE_PHOTO_FACT): Exterior views looking west (-X) into lot show Southern 2-story reddish house with red slatted fence and bougainvillea on screen-left (Axis A) and Northern 2-story pale-green townhouse with white/grey perforated sliding gate and green vine canopy on screen-right (Axis B); looking east (+X) from house swaps them (Green on screen-left, Red on screen-right); rear (-X) beyond San Sau shows lush banana/palm foliage and open green agricultural fields.",
+    "PROPORTION & LENS INTEGRITY: Maintain true 5050mm lot width (4650mm clear interior width) using >=24mm rectilinear architectural lenses with strictly plumb vertical lines.",
+    "OPEN-PLAN & VERTICAL VOID CONSISTENCY: Keep Phong Khach and K.V Bep - An continuously open with NO dividing partition wall; maintain exact vertical XY alignment across Tret, Lau 1, and Tang Mai for stairs, Thong Tang, and Gieng Troi voids."
+  ]
+}

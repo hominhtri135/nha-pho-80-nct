@@ -1,0 +1,3953 @@
+{
+  "schema_version": "2.0.0",
+  "option_id": "PA2",
+  "project_meta": {
+    "project_name": "Nhà Ở Gia Đình — Phương Án 2",
+    "client": "Ông Hồ Kỳ Nhân",
+    "address": "80 Nguyễn Chí Thanh, P. Nghĩa Lộ, Tỉnh Quảng Ngãi",
+    "architect": "Công ty TNHH Thiết Kế và Xây Dựng ARCHIDO (KTS. Lê Công Hậu)",
+    "source_pdf": "/home/chot-nhanh/Downloads/demo/122026.HSTK CO SO -  PHUONG AN - 80 NCT.pdf",
+    "source_pages": [
+      4,
+      5,
+      6
+    ],
+    "drawing_code": "KT: 05/16",
+    "date": "12/2026"
+  },
+  "coordinate_system": {
+    "units": "mm",
+    "right_handed": true,
+    "origin": "(Axis 4 intersect Axis A, datum ±0.000m)",
+    "plus_x": "Rear -> Front (Axis 4 -> Axis 1, ~77.5 deg ENE toward Nguyen Chi Thanh street; negative X < 0 permitted behind Axis 4)",
+    "plus_y": "Axis A -> Axis B (South -> North, 0..5050mm)",
+    "plus_z": "Upward (Cote kien truc la cote hoan thien)",
+    "provenance": {
+      "tag": "CAD_FACT",
+      "source_ref": "PA2:p5:axis_4_to_1_and_A_B"
+    }
+  },
+  "site_boundary": {
+    "polygon_xy_mm": [
+      [
+        -3453,
+        0
+      ],
+      [
+        26654,
+        0
+      ],
+      [
+        25330,
+        5050
+      ],
+      [
+        -3000,
+        5050
+      ]
+    ],
+    "lot_width_perpendicular_mm": 5050,
+    "top_axis_b_overall_mm": 28330,
+    "bottom_axis_a_overall_mm": 30107,
+    "cad_chain_residuals": [
+      "Top Axis B: 3000 + 14000 + 11330 = 28330mm (exact)",
+      "Bottom Tret row 1: 3453 + 14000 + 4130 + 3550 + 3650 + 1250 + 74 = 30107mm (exact)",
+      "Bottom Tret row 2 discrepancy: prints 3454 (+1mm) and 71 (-3mm); sum = 30105mm vs printed 30107mm",
+      "Bottom Lau 1/Mai front yard: 1200 + 4847 + 4283 + 2321 = 12651mm (3mm less than Tret 12654mm)",
+      "Rear skewed Euclidean length = 5070.3mm vs printed 5080mm (+9.7mm CAD tick rounding)"
+    ],
+    "xy_provenance": {
+      "tag": "CAD_FACT",
+      "source_ref": "PA2:p5:overall_lot_chains"
+    }
+  },
+  "structural_grid": {
+    "numbered_axes_x_mm": {
+      "4": 0,
+      "3": 4400,
+      "2": 9400,
+      "1": 14000
+    },
+    "lettered_axes_y_mm": {
+      "A": 0,
+      "B": 5050
+    },
+    "built_depth_mm": 14000,
+    "clear_interior_width_mm": 4650,
+    "xy_provenance": {
+      "tag": "CAD_FACT",
+      "source_ref": "PA2:p5:axis_spans_4400_5000_4600"
+    }
+  },
+  "levels": {
+    "san_truoc": {
+      "local_floor_z_mm": 50,
+      "z_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA2:p5:cote_+0.050"
+      }
+    },
+    "hien": {
+      "local_floor_z_mm": 350,
+      "z_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA2:p5:cote_+0.350"
+      }
+    },
+    "san_sau": {
+      "local_floor_z_mm": 350,
+      "z_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA2:p5:cote_+0.350"
+      }
+    },
+    "tret_interior": {
+      "local_floor_z_mm": 400,
+      "z_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA2:p5:cote_+0.400"
+      },
+      "assumed_ceiling_z_mm": 3900,
+      "assumed_clear_height_mm": 3500,
+      "ceiling_z_provenance": {
+        "tag": "VISUAL_CANON_LOCK",
+        "source_ref": "canon:tret_clear_ceiling_height_mm",
+        "customizable_by_homeowner": true
+      }
+    },
+    "lau_1_interior": {
+      "local_floor_z_mm": 4200,
+      "z_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA2:p5:cote_+4.200"
+      },
+      "assumed_ceiling_z_mm": 7500,
+      "assumed_clear_height_mm": 3300,
+      "ceiling_z_provenance": {
+        "tag": "VISUAL_CANON_LOCK",
+        "source_ref": "canon:lau_1_clear_ceiling_height_mm",
+        "customizable_by_homeowner": true
+      }
+    },
+    "tang_mai": {
+      "local_floor_z_mm": 7800,
+      "z_provenance": {
+        "tag": "VISUAL_CANON_LOCK",
+        "source_ref": "canon:tang_mai_fallback_cote_z_mm",
+        "customizable_by_homeowner": true
+      },
+      "parapet_top_z_mm": 8600,
+      "parapet_z_provenance": {
+        "tag": "VISUAL_CANON_LOCK",
+        "source_ref": "canon:tang_mai_parapet_height_mm",
+        "customizable_by_homeowner": true
+      },
+      "cad_omission_note": "PA2 Page 6 omits any +7.800 elevation tag; +7800mm is strictly a VISUAL_CANON_LOCK parity assumption."
+    }
+  },
+  "columns": [
+    {
+      "column_id": "PA2-C-4A",
+      "axis_label": "4-A",
+      "floors_spanned": [
+        "tret",
+        "lau_1"
+      ],
+      "center_xy_mm": [
+        100,
+        100
+      ],
+      "size_xy_mm": [
+        200,
+        200
+      ],
+      "z_min_mm": 50,
+      "z_max_mm": 7800,
+      "xy_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA2:p5:col_4-A"
+      },
+      "z_provenance": {
+        "tag": "VISUAL_CANON_LOCK",
+        "source_ref": "canon:tang_mai_fallback_cote_z_mm",
+        "customizable_by_homeowner": true
+      }
+    },
+    {
+      "column_id": "PA2-C-4B",
+      "axis_label": "4-B",
+      "floors_spanned": [
+        "tret",
+        "lau_1"
+      ],
+      "center_xy_mm": [
+        100,
+        4950
+      ],
+      "size_xy_mm": [
+        200,
+        200
+      ],
+      "z_min_mm": 50,
+      "z_max_mm": 7800,
+      "xy_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA2:p5:col_4-B"
+      },
+      "z_provenance": {
+        "tag": "VISUAL_CANON_LOCK",
+        "source_ref": "canon:tang_mai_fallback_cote_z_mm",
+        "customizable_by_homeowner": true
+      }
+    },
+    {
+      "column_id": "PA2-C-3A",
+      "axis_label": "3-A",
+      "floors_spanned": [
+        "tret",
+        "lau_1"
+      ],
+      "center_xy_mm": [
+        4400,
+        100
+      ],
+      "size_xy_mm": [
+        200,
+        200
+      ],
+      "z_min_mm": 50,
+      "z_max_mm": 7800,
+      "xy_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA2:p5:col_3-A"
+      },
+      "z_provenance": {
+        "tag": "VISUAL_CANON_LOCK",
+        "source_ref": "canon:tang_mai_fallback_cote_z_mm",
+        "customizable_by_homeowner": true
+      }
+    },
+    {
+      "column_id": "PA2-C-3B",
+      "axis_label": "3-B",
+      "floors_spanned": [
+        "tret",
+        "lau_1"
+      ],
+      "center_xy_mm": [
+        4400,
+        4950
+      ],
+      "size_xy_mm": [
+        200,
+        200
+      ],
+      "z_min_mm": 50,
+      "z_max_mm": 7800,
+      "xy_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA2:p5:col_3-B"
+      },
+      "z_provenance": {
+        "tag": "VISUAL_CANON_LOCK",
+        "source_ref": "canon:tang_mai_fallback_cote_z_mm",
+        "customizable_by_homeowner": true
+      }
+    },
+    {
+      "column_id": "PA2-C-2A",
+      "axis_label": "2-A",
+      "floors_spanned": [
+        "tret",
+        "lau_1"
+      ],
+      "center_xy_mm": [
+        9400,
+        100
+      ],
+      "size_xy_mm": [
+        200,
+        200
+      ],
+      "z_min_mm": 50,
+      "z_max_mm": 7800,
+      "xy_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA2:p5:col_2-A"
+      },
+      "z_provenance": {
+        "tag": "VISUAL_CANON_LOCK",
+        "source_ref": "canon:tang_mai_fallback_cote_z_mm",
+        "customizable_by_homeowner": true
+      }
+    },
+    {
+      "column_id": "PA2-C-2B",
+      "axis_label": "2-B",
+      "floors_spanned": [
+        "tret",
+        "lau_1"
+      ],
+      "center_xy_mm": [
+        9400,
+        4950
+      ],
+      "size_xy_mm": [
+        200,
+        200
+      ],
+      "z_min_mm": 50,
+      "z_max_mm": 7800,
+      "xy_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA2:p5:col_2-B"
+      },
+      "z_provenance": {
+        "tag": "VISUAL_CANON_LOCK",
+        "source_ref": "canon:tang_mai_fallback_cote_z_mm",
+        "customizable_by_homeowner": true
+      }
+    },
+    {
+      "column_id": "PA2-C-1A",
+      "axis_label": "1-A",
+      "floors_spanned": [
+        "tret",
+        "lau_1"
+      ],
+      "center_xy_mm": [
+        13900,
+        100
+      ],
+      "size_xy_mm": [
+        200,
+        200
+      ],
+      "z_min_mm": 50,
+      "z_max_mm": 7800,
+      "xy_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA2:p5:col_1-A"
+      },
+      "z_provenance": {
+        "tag": "VISUAL_CANON_LOCK",
+        "source_ref": "canon:tang_mai_fallback_cote_z_mm",
+        "customizable_by_homeowner": true
+      }
+    },
+    {
+      "column_id": "PA2-C-1B",
+      "axis_label": "1-B",
+      "floors_spanned": [
+        "tret",
+        "lau_1"
+      ],
+      "center_xy_mm": [
+        13900,
+        4950
+      ],
+      "size_xy_mm": [
+        200,
+        200
+      ],
+      "z_min_mm": 50,
+      "z_max_mm": 7800,
+      "xy_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA2:p5:col_1-B"
+      },
+      "z_provenance": {
+        "tag": "VISUAL_CANON_LOCK",
+        "source_ref": "canon:tang_mai_fallback_cote_z_mm",
+        "customizable_by_homeowner": true
+      }
+    },
+    {
+      "column_id": "PA2-C-REAR-B",
+      "axis_label": "REAR-B",
+      "floors_spanned": [
+        "tret"
+      ],
+      "center_xy_mm": [
+        -2900,
+        4950
+      ],
+      "size_xy_mm": [
+        200,
+        200
+      ],
+      "z_min_mm": 50,
+      "z_max_mm": 2250,
+      "xy_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA2:p5:yard_col_REAR-B"
+      },
+      "z_provenance": {
+        "tag": "VISUAL_CANON_LOCK",
+        "source_ref": "canon:yard_perimeter_wall_height_mm",
+        "customizable_by_homeowner": true
+      }
+    },
+    {
+      "column_id": "PA2-C-FY1-A",
+      "axis_label": "FY1-A",
+      "floors_spanned": [
+        "tret"
+      ],
+      "center_xy_mm": [
+        18130,
+        100
+      ],
+      "size_xy_mm": [
+        200,
+        200
+      ],
+      "z_min_mm": 50,
+      "z_max_mm": 2250,
+      "xy_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA2:p5:yard_col_FY1-A"
+      },
+      "z_provenance": {
+        "tag": "VISUAL_CANON_LOCK",
+        "source_ref": "canon:yard_perimeter_wall_height_mm",
+        "customizable_by_homeowner": true
+      }
+    },
+    {
+      "column_id": "PA2-C-FY1-B",
+      "axis_label": "FY1-B",
+      "floors_spanned": [
+        "tret"
+      ],
+      "center_xy_mm": [
+        18130,
+        4950
+      ],
+      "size_xy_mm": [
+        200,
+        200
+      ],
+      "z_min_mm": 50,
+      "z_max_mm": 2650,
+      "xy_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA2:p5:yard_col_FY1-B"
+      },
+      "z_provenance": {
+        "tag": "VISUAL_CANON_LOCK",
+        "source_ref": "canon:yard_perimeter_wall_height_mm",
+        "customizable_by_homeowner": true
+      }
+    },
+    {
+      "column_id": "PA2-C-FY2-A",
+      "axis_label": "FY2-A",
+      "floors_spanned": [
+        "tret"
+      ],
+      "center_xy_mm": [
+        21680,
+        100
+      ],
+      "size_xy_mm": [
+        200,
+        200
+      ],
+      "z_min_mm": 50,
+      "z_max_mm": 2250,
+      "xy_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA2:p5:yard_col_FY2-A"
+      },
+      "z_provenance": {
+        "tag": "VISUAL_CANON_LOCK",
+        "source_ref": "canon:yard_perimeter_wall_height_mm",
+        "customizable_by_homeowner": true
+      }
+    },
+    {
+      "column_id": "PA2-C-FY2-B",
+      "axis_label": "FY2-B",
+      "floors_spanned": [
+        "tret"
+      ],
+      "center_xy_mm": [
+        21680,
+        4950
+      ],
+      "size_xy_mm": [
+        200,
+        200
+      ],
+      "z_min_mm": 50,
+      "z_max_mm": 2650,
+      "xy_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA2:p5:yard_col_FY2-B"
+      },
+      "z_provenance": {
+        "tag": "VISUAL_CANON_LOCK",
+        "source_ref": "canon:yard_perimeter_wall_height_mm",
+        "customizable_by_homeowner": true
+      }
+    },
+    {
+      "column_id": "PA2-C-GATE-A",
+      "axis_label": "GATE-A",
+      "floors_spanned": [
+        "tret"
+      ],
+      "center_xy_mm": [
+        25230,
+        100
+      ],
+      "size_xy_mm": [
+        200,
+        200
+      ],
+      "z_min_mm": 50,
+      "z_max_mm": 2250,
+      "xy_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA2:p5:yard_col_GATE-A"
+      },
+      "z_provenance": {
+        "tag": "VISUAL_CANON_LOCK",
+        "source_ref": "canon:yard_perimeter_wall_height_mm",
+        "customizable_by_homeowner": true
+      }
+    },
+    {
+      "column_id": "PA2-C-GATE-B",
+      "axis_label": "GATE-B",
+      "floors_spanned": [
+        "tret"
+      ],
+      "center_xy_mm": [
+        25230,
+        4950
+      ],
+      "size_xy_mm": [
+        200,
+        200
+      ],
+      "z_min_mm": 50,
+      "z_max_mm": 2250,
+      "xy_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA2:p5:yard_col_GATE-B"
+      },
+      "z_provenance": {
+        "tag": "VISUAL_CANON_LOCK",
+        "source_ref": "canon:yard_perimeter_wall_height_mm",
+        "customizable_by_homeowner": true
+      }
+    }
+  ],
+  "walls": [
+    {
+      "wall_id": "PA2-W-TRET-AXIS-A-PARTY",
+      "floor_id": "tret",
+      "cad_side_tag": "AXIS_A_PARTY",
+      "wall_anchor_mode": "OUTER_FACE",
+      "thickness_mm": 200,
+      "centerline_start_xy_mm": [
+        0,
+        100
+      ],
+      "centerline_end_xy_mm": [
+        14000,
+        100
+      ],
+      "polygon_xy_mm": [
+        [
+          0,
+          0
+        ],
+        [
+          14000,
+          0
+        ],
+        [
+          14000,
+          200
+        ],
+        [
+          0,
+          200
+        ]
+      ],
+      "z_min_mm": 400,
+      "z_max_mm": 4200,
+      "wall_class": "PARTY_WALL_200",
+      "is_blind_party_wall": true,
+      "allow_openings": false,
+      "is_skewed": false,
+      "xy_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA2:p5:axis_A_wall"
+      },
+      "z_provenance": {
+        "tag": "VISUAL_CANON_LOCK",
+        "source_ref": "canon:tret_wall_top",
+        "customizable_by_homeowner": true
+      }
+    },
+    {
+      "wall_id": "PA2-W-TRET-AXIS-B-PARTY",
+      "floor_id": "tret",
+      "cad_side_tag": "AXIS_B_PARTY",
+      "wall_anchor_mode": "OUTER_FACE",
+      "thickness_mm": 200,
+      "centerline_start_xy_mm": [
+        0,
+        4950
+      ],
+      "centerline_end_xy_mm": [
+        14000,
+        4950
+      ],
+      "polygon_xy_mm": [
+        [
+          0,
+          4850
+        ],
+        [
+          14000,
+          4850
+        ],
+        [
+          14000,
+          5050
+        ],
+        [
+          0,
+          5050
+        ]
+      ],
+      "z_min_mm": 400,
+      "z_max_mm": 4200,
+      "wall_class": "PARTY_WALL_200",
+      "is_blind_party_wall": true,
+      "allow_openings": false,
+      "is_skewed": false,
+      "xy_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA2:p5:axis_B_wall"
+      },
+      "z_provenance": {
+        "tag": "VISUAL_CANON_LOCK",
+        "source_ref": "canon:tret_wall_top",
+        "customizable_by_homeowner": true
+      }
+    },
+    {
+      "wall_id": "PA2-W-TRET-AXIS-4-REAR",
+      "floor_id": "tret",
+      "cad_side_tag": "REAR_BOUNDARY",
+      "wall_anchor_mode": "OUTER_FACE",
+      "thickness_mm": 200,
+      "centerline_start_xy_mm": [
+        100,
+        0
+      ],
+      "centerline_end_xy_mm": [
+        100,
+        5050
+      ],
+      "polygon_xy_mm": [
+        [
+          0,
+          0
+        ],
+        [
+          200,
+          0
+        ],
+        [
+          200,
+          5050
+        ],
+        [
+          0,
+          5050
+        ]
+      ],
+      "z_min_mm": 400,
+      "z_max_mm": 4200,
+      "wall_class": "EXTERIOR_200",
+      "is_blind_party_wall": false,
+      "allow_openings": true,
+      "is_skewed": false,
+      "xy_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA2:p5:axis_4_wall"
+      },
+      "z_provenance": {
+        "tag": "VISUAL_CANON_LOCK",
+        "source_ref": "canon:tret_wall_top",
+        "customizable_by_homeowner": true
+      }
+    },
+    {
+      "wall_id": "PA2-W-TRET-AXIS-1-FRONT",
+      "floor_id": "tret",
+      "cad_side_tag": "FRONT_FACADE",
+      "wall_anchor_mode": "OUTER_FACE",
+      "thickness_mm": 200,
+      "centerline_start_xy_mm": [
+        13900,
+        0
+      ],
+      "centerline_end_xy_mm": [
+        13900,
+        5050
+      ],
+      "polygon_xy_mm": [
+        [
+          13800,
+          0
+        ],
+        [
+          14000,
+          0
+        ],
+        [
+          14000,
+          5050
+        ],
+        [
+          13800,
+          5050
+        ]
+      ],
+      "z_min_mm": 400,
+      "z_max_mm": 4200,
+      "wall_class": "EXTERIOR_200",
+      "is_blind_party_wall": false,
+      "allow_openings": true,
+      "is_skewed": false,
+      "xy_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA2:p5:axis_1_wall"
+      },
+      "z_provenance": {
+        "tag": "VISUAL_CANON_LOCK",
+        "source_ref": "canon:tret_wall_top",
+        "customizable_by_homeowner": true
+      }
+    },
+    {
+      "wall_id": "PA2-W-TRET-PN1-CURVED",
+      "floor_id": "tret",
+      "cad_side_tag": "PARTITION",
+      "wall_anchor_mode": "INNER_FACE",
+      "thickness_mm": 100,
+      "centerline_start_xy_mm": [
+        200,
+        3700
+      ],
+      "centerline_end_xy_mm": [
+        4450,
+        200
+      ],
+      "polygon_xy_mm": [
+        [
+          200,
+          3650
+        ],
+        [
+          4150,
+          3650
+        ],
+        [
+          4227.3,
+          3637.8
+        ],
+        [
+          4296.9,
+          3602.3
+        ],
+        [
+          4352.3,
+          3546.9
+        ],
+        [
+          4387.8,
+          3477.3
+        ],
+        [
+          4400.0,
+          3400.0
+        ],
+        [
+          4400,
+          200
+        ],
+        [
+          4500,
+          200
+        ],
+        [
+          4482.9,
+          3508.2
+        ],
+        [
+          4433.2,
+          3605.7
+        ],
+        [
+          4355.7,
+          3683.2
+        ],
+        [
+          4258.2,
+          3732.9
+        ],
+        [
+          4150.0,
+          3750.0
+        ],
+        [
+          200,
+          3750
+        ]
+      ],
+      "z_min_mm": 400,
+      "z_max_mm": 3900,
+      "wall_class": "PARTITION_100",
+      "is_blind_party_wall": false,
+      "allow_openings": true,
+      "is_skewed": false,
+      "xy_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA2:p5:pn1_curved_partition"
+      },
+      "z_provenance": {
+        "tag": "VISUAL_CANON_LOCK",
+        "source_ref": "canon:tret_clear_ceiling_height_mm",
+        "customizable_by_homeowner": true
+      }
+    },
+    {
+      "wall_id": "PA2-W-TRET-WC1-AXIS-A",
+      "floor_id": "tret",
+      "cad_side_tag": "AXIS_A_PARTY",
+      "wall_anchor_mode": "OUTER_FACE",
+      "thickness_mm": 100,
+      "centerline_start_xy_mm": [
+        -3453,
+        50
+      ],
+      "centerline_end_xy_mm": [
+        0,
+        50
+      ],
+      "polygon_xy_mm": [
+        [
+          -3453,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          100
+        ],
+        [
+          -3453,
+          100
+        ]
+      ],
+      "z_min_mm": 350,
+      "z_max_mm": 3900,
+      "wall_class": "PARTY_WALL_100",
+      "is_blind_party_wall": true,
+      "allow_openings": false,
+      "is_skewed": false,
+      "xy_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA2:p5:wc1_axis_A"
+      },
+      "z_provenance": {
+        "tag": "VISUAL_CANON_LOCK",
+        "source_ref": "canon:tret_ceiling_z_mm",
+        "customizable_by_homeowner": true
+      }
+    },
+    {
+      "wall_id": "PA2-W-TRET-WC1-REAR-SKEW",
+      "floor_id": "tret",
+      "cad_side_tag": "SKEWED_EDGE",
+      "wall_anchor_mode": "OUTER_FACE",
+      "thickness_mm": 100,
+      "centerline_start_xy_mm": [
+        -3453.0,
+        0
+      ],
+      "centerline_end_xy_mm": [
+        -3309.5,
+        1600
+      ],
+      "polygon_xy_mm": [
+        [
+          -3453.0,
+          0
+        ],
+        [
+          -3353.0,
+          0
+        ],
+        [
+          -3209.5,
+          1600
+        ],
+        [
+          -3309.5,
+          1600
+        ]
+      ],
+      "z_min_mm": 350,
+      "z_max_mm": 3900,
+      "wall_class": "EXTERIOR_100",
+      "is_blind_party_wall": false,
+      "allow_openings": false,
+      "is_skewed": true,
+      "xy_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA2:p5:wc1_rear_skew"
+      },
+      "z_provenance": {
+        "tag": "VISUAL_CANON_LOCK",
+        "source_ref": "canon:tret_ceiling_z_mm",
+        "customizable_by_homeowner": true
+      }
+    },
+    {
+      "wall_id": "PA2-W-TRET-WC1-NORTH",
+      "floor_id": "tret",
+      "cad_side_tag": "PARTITION",
+      "wall_anchor_mode": "CENTERLINE",
+      "thickness_mm": 100,
+      "centerline_start_xy_mm": [
+        -3309,
+        1550
+      ],
+      "centerline_end_xy_mm": [
+        0,
+        1550
+      ],
+      "polygon_xy_mm": [
+        [
+          -3309,
+          1500
+        ],
+        [
+          0,
+          1500
+        ],
+        [
+          0,
+          1600
+        ],
+        [
+          -3309,
+          1600
+        ]
+      ],
+      "z_min_mm": 350,
+      "z_max_mm": 3900,
+      "wall_class": "PARTITION_100",
+      "is_blind_party_wall": false,
+      "allow_openings": true,
+      "is_skewed": false,
+      "xy_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA2:p5:wc1_north_wall"
+      },
+      "z_provenance": {
+        "tag": "VISUAL_CANON_LOCK",
+        "source_ref": "canon:tret_ceiling_z_mm",
+        "customizable_by_homeowner": true
+      }
+    },
+    {
+      "wall_id": "PA2-W-TRET-WC1-WEST-CUBICLE",
+      "floor_id": "tret",
+      "cad_side_tag": "PARTITION",
+      "wall_anchor_mode": "CENTERLINE",
+      "thickness_mm": 100,
+      "centerline_start_xy_mm": [
+        -2150,
+        100
+      ],
+      "centerline_end_xy_mm": [
+        -2150,
+        1500
+      ],
+      "polygon_xy_mm": [
+        [
+          -2200,
+          100
+        ],
+        [
+          -2100,
+          100
+        ],
+        [
+          -2100,
+          1500
+        ],
+        [
+          -2200,
+          1500
+        ]
+      ],
+      "z_min_mm": 350,
+      "z_max_mm": 3900,
+      "wall_class": "PARTITION_100",
+      "is_blind_party_wall": false,
+      "allow_openings": true,
+      "is_skewed": false,
+      "xy_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA2:p5:wc1_toilet_cubicle"
+      },
+      "z_provenance": {
+        "tag": "VISUAL_CANON_LOCK",
+        "source_ref": "canon:tret_ceiling_z_mm",
+        "customizable_by_homeowner": true
+      }
+    },
+    {
+      "wall_id": "PA2-W-TRET-WC1-EAST-CUBICLE",
+      "floor_id": "tret",
+      "cad_side_tag": "PARTITION",
+      "wall_anchor_mode": "CENTERLINE",
+      "thickness_mm": 100,
+      "centerline_start_xy_mm": [
+        -1050,
+        100
+      ],
+      "centerline_end_xy_mm": [
+        -1050,
+        1500
+      ],
+      "polygon_xy_mm": [
+        [
+          -1100,
+          100
+        ],
+        [
+          -1000,
+          100
+        ],
+        [
+          -1000,
+          1500
+        ],
+        [
+          -1100,
+          1500
+        ]
+      ],
+      "z_min_mm": 350,
+      "z_max_mm": 3900,
+      "wall_class": "PARTITION_100",
+      "is_blind_party_wall": false,
+      "allow_openings": true,
+      "is_skewed": false,
+      "xy_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA2:p5:wc1_shower_cubicle"
+      },
+      "z_provenance": {
+        "tag": "VISUAL_CANON_LOCK",
+        "source_ref": "canon:tret_ceiling_z_mm",
+        "customizable_by_homeowner": true
+      }
+    },
+    {
+      "wall_id": "PA2-W-TRET-SANSAU-AXIS-B",
+      "floor_id": "tret",
+      "cad_side_tag": "AXIS_B_PARTY",
+      "wall_anchor_mode": "OUTER_FACE",
+      "thickness_mm": 100,
+      "centerline_start_xy_mm": [
+        -3000,
+        5000
+      ],
+      "centerline_end_xy_mm": [
+        0,
+        5000
+      ],
+      "polygon_xy_mm": [
+        [
+          -3000,
+          4950
+        ],
+        [
+          0,
+          4950
+        ],
+        [
+          0,
+          5050
+        ],
+        [
+          -3000,
+          5050
+        ]
+      ],
+      "z_min_mm": 350,
+      "z_max_mm": 2750,
+      "wall_class": "YARD_WALL_100",
+      "is_blind_party_wall": true,
+      "allow_openings": false,
+      "is_skewed": false,
+      "xy_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA2:p5:san_sau_axis_B"
+      },
+      "z_provenance": {
+        "tag": "VISUAL_CANON_LOCK",
+        "source_ref": "canon:san_sau_privacy_wall_height_mm",
+        "customizable_by_homeowner": true
+      }
+    },
+    {
+      "wall_id": "PA2-W-TRET-SANSAU-REAR-SKEW",
+      "floor_id": "tret",
+      "cad_side_tag": "SKEWED_EDGE",
+      "wall_anchor_mode": "OUTER_FACE",
+      "thickness_mm": 100,
+      "centerline_start_xy_mm": [
+        -3309.5,
+        1600
+      ],
+      "centerline_end_xy_mm": [
+        -3009.0,
+        4950
+      ],
+      "polygon_xy_mm": [
+        [
+          -3309.5,
+          1600
+        ],
+        [
+          -3209.5,
+          1600
+        ],
+        [
+          -2909.0,
+          4950
+        ],
+        [
+          -3009.0,
+          4950
+        ]
+      ],
+      "z_min_mm": 350,
+      "z_max_mm": 2750,
+      "wall_class": "YARD_WALL_100",
+      "is_blind_party_wall": false,
+      "allow_openings": false,
+      "is_skewed": true,
+      "xy_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA2:p5:san_sau_rear_skew"
+      },
+      "z_provenance": {
+        "tag": "VISUAL_CANON_LOCK",
+        "source_ref": "canon:san_sau_privacy_wall_height_mm",
+        "customizable_by_homeowner": true
+      }
+    },
+    {
+      "wall_id": "PA2-W-TRET-KHO-WEST",
+      "floor_id": "tret",
+      "cad_side_tag": "PARTITION",
+      "wall_anchor_mode": "CENTERLINE",
+      "thickness_mm": 100,
+      "centerline_start_xy_mm": [
+        5950,
+        3950
+      ],
+      "centerline_end_xy_mm": [
+        5950,
+        4850
+      ],
+      "polygon_xy_mm": [
+        [
+          5900,
+          3950
+        ],
+        [
+          6000,
+          3950
+        ],
+        [
+          6000,
+          4850
+        ],
+        [
+          5900,
+          4850
+        ]
+      ],
+      "z_min_mm": 400,
+      "z_max_mm": 2900,
+      "wall_class": "PARTITION_100",
+      "is_blind_party_wall": false,
+      "allow_openings": true,
+      "is_skewed": false,
+      "xy_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA2:p5:kho_west_wall"
+      },
+      "z_provenance": {
+        "tag": "VISUAL_CANON_LOCK",
+        "source_ref": "canon:kho_soffit_max",
+        "customizable_by_homeowner": true
+      }
+    },
+    {
+      "wall_id": "PA2-W-TRET-KHO-SOUTH",
+      "floor_id": "tret",
+      "cad_side_tag": "PARTITION",
+      "wall_anchor_mode": "CENTERLINE",
+      "thickness_mm": 100,
+      "centerline_start_xy_mm": [
+        6000,
+        4000
+      ],
+      "centerline_end_xy_mm": [
+        7550,
+        4000
+      ],
+      "polygon_xy_mm": [
+        [
+          6000,
+          3950
+        ],
+        [
+          7550,
+          3950
+        ],
+        [
+          7550,
+          4050
+        ],
+        [
+          6000,
+          4050
+        ]
+      ],
+      "z_min_mm": 400,
+      "z_max_mm": 2900,
+      "wall_class": "PARTITION_100",
+      "is_blind_party_wall": false,
+      "allow_openings": false,
+      "is_skewed": false,
+      "xy_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA2:p5:kho_south_wall"
+      },
+      "z_provenance": {
+        "tag": "VISUAL_CANON_LOCK",
+        "source_ref": "canon:kho_soffit_max",
+        "customizable_by_homeowner": true
+      }
+    },
+    {
+      "wall_id": "PA2-W-TRET-KHO-EAST",
+      "floor_id": "tret",
+      "cad_side_tag": "PARTITION",
+      "wall_anchor_mode": "CENTERLINE",
+      "thickness_mm": 100,
+      "centerline_start_xy_mm": [
+        7500,
+        4050
+      ],
+      "centerline_end_xy_mm": [
+        7500,
+        4850
+      ],
+      "polygon_xy_mm": [
+        [
+          7450,
+          4050
+        ],
+        [
+          7550,
+          4050
+        ],
+        [
+          7550,
+          4850
+        ],
+        [
+          7450,
+          4850
+        ]
+      ],
+      "z_min_mm": 400,
+      "z_max_mm": 2900,
+      "wall_class": "PARTITION_100",
+      "is_blind_party_wall": false,
+      "allow_openings": false,
+      "is_skewed": false,
+      "xy_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA2:p5:kho_east_wall"
+      },
+      "z_provenance": {
+        "tag": "VISUAL_CANON_LOCK",
+        "source_ref": "canon:kho_soffit_max",
+        "customizable_by_homeowner": true
+      }
+    },
+    {
+      "wall_id": "PA2-W-TRET-AXIS-2-ALTAR",
+      "floor_id": "tret",
+      "cad_side_tag": "PARTITION",
+      "wall_anchor_mode": "CENTERLINE",
+      "thickness_mm": 100,
+      "centerline_start_xy_mm": [
+        9350,
+        3350
+      ],
+      "centerline_end_xy_mm": [
+        9350,
+        4850
+      ],
+      "polygon_xy_mm": [
+        [
+          9300,
+          3350
+        ],
+        [
+          9400,
+          3350
+        ],
+        [
+          9400,
+          4850
+        ],
+        [
+          9300,
+          4850
+        ]
+      ],
+      "z_min_mm": 400,
+      "z_max_mm": 3900,
+      "wall_class": "PARTITION_100",
+      "is_blind_party_wall": false,
+      "allow_openings": false,
+      "is_skewed": false,
+      "xy_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA2:p5:axis_2_altar_wall"
+      },
+      "z_provenance": {
+        "tag": "VISUAL_CANON_LOCK",
+        "source_ref": "canon:tret_ceiling_z_mm",
+        "customizable_by_homeowner": true
+      }
+    },
+    {
+      "wall_id": "PA2-W-TRET-PLANTER-CURB",
+      "floor_id": "tret",
+      "cad_side_tag": "PARTITION",
+      "wall_anchor_mode": "CENTERLINE",
+      "thickness_mm": 100,
+      "centerline_start_xy_mm": [
+        8250,
+        200
+      ],
+      "centerline_end_xy_mm": [
+        8250,
+        1300
+      ],
+      "polygon_xy_mm": [
+        [
+          8200,
+          200
+        ],
+        [
+          8300,
+          200
+        ],
+        [
+          8300,
+          1300
+        ],
+        [
+          8200,
+          1300
+        ]
+      ],
+      "z_min_mm": 400,
+      "z_max_mm": 750,
+      "wall_class": "LOW_CURB_100",
+      "is_blind_party_wall": false,
+      "allow_openings": false,
+      "is_skewed": false,
+      "xy_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA2:p5:planter_curb"
+      },
+      "z_provenance": {
+        "tag": "VISUAL_CANON_LOCK",
+        "source_ref": "canon:indoor_planter_curb_height_mm",
+        "customizable_by_homeowner": true
+      }
+    },
+    {
+      "wall_id": "PA2-W-TRET-SANT-AXIS-A",
+      "floor_id": "tret",
+      "cad_side_tag": "AXIS_A_PARTY",
+      "wall_anchor_mode": "OUTER_FACE",
+      "thickness_mm": 150,
+      "centerline_start_xy_mm": [
+        14000,
+        75
+      ],
+      "centerline_end_xy_mm": [
+        25330,
+        75
+      ],
+      "polygon_xy_mm": [
+        [
+          14000,
+          0
+        ],
+        [
+          25330,
+          0
+        ],
+        [
+          25330,
+          150
+        ],
+        [
+          14000,
+          150
+        ]
+      ],
+      "z_min_mm": 50,
+      "z_max_mm": 2250,
+      "wall_class": "YARD_WALL_150",
+      "is_blind_party_wall": true,
+      "allow_openings": false,
+      "is_skewed": false,
+      "xy_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA2:p5:san_truoc_axis_A"
+      },
+      "z_provenance": {
+        "tag": "VISUAL_CANON_LOCK",
+        "source_ref": "canon:yard_perimeter_wall_height_mm",
+        "customizable_by_homeowner": true
+      }
+    },
+    {
+      "wall_id": "PA2-W-TRET-SANT-AXIS-B",
+      "floor_id": "tret",
+      "cad_side_tag": "AXIS_B_PARTY",
+      "wall_anchor_mode": "OUTER_FACE",
+      "thickness_mm": 150,
+      "centerline_start_xy_mm": [
+        14000,
+        4975
+      ],
+      "centerline_end_xy_mm": [
+        25330,
+        4975
+      ],
+      "polygon_xy_mm": [
+        [
+          14000,
+          4900
+        ],
+        [
+          25330,
+          4900
+        ],
+        [
+          25330,
+          5050
+        ],
+        [
+          14000,
+          5050
+        ]
+      ],
+      "z_min_mm": 50,
+      "z_max_mm": 2250,
+      "wall_class": "YARD_WALL_150",
+      "is_blind_party_wall": true,
+      "allow_openings": false,
+      "is_skewed": false,
+      "xy_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA2:p5:san_truoc_axis_B"
+      },
+      "z_provenance": {
+        "tag": "VISUAL_CANON_LOCK",
+        "source_ref": "canon:yard_perimeter_wall_height_mm",
+        "customizable_by_homeowner": true
+      }
+    },
+    {
+      "wall_id": "PA2-W-TRET-SANT-GATE-LINE",
+      "floor_id": "tret",
+      "cad_side_tag": "FRONT_FACADE",
+      "wall_anchor_mode": "CENTERLINE",
+      "thickness_mm": 200,
+      "centerline_start_xy_mm": [
+        25230,
+        0
+      ],
+      "centerline_end_xy_mm": [
+        25230,
+        5050
+      ],
+      "polygon_xy_mm": [
+        [
+          25130,
+          0
+        ],
+        [
+          25330,
+          0
+        ],
+        [
+          25330,
+          5050
+        ],
+        [
+          25130,
+          5050
+        ]
+      ],
+      "z_min_mm": 50,
+      "z_max_mm": 2250,
+      "wall_class": "FENCE_GATE_200",
+      "is_blind_party_wall": false,
+      "allow_openings": true,
+      "is_skewed": false,
+      "xy_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA2:p5:front_gate_line"
+      },
+      "z_provenance": {
+        "tag": "VISUAL_CANON_LOCK",
+        "source_ref": "canon:front_4_panel_folding_gate",
+        "customizable_by_homeowner": true
+      }
+    },
+    {
+      "wall_id": "PA2-W-LAU1-AXIS-A-PARTY-W",
+      "floor_id": "lau_1",
+      "cad_side_tag": "AXIS_A_PARTY",
+      "wall_anchor_mode": "OUTER_FACE",
+      "thickness_mm": 200,
+      "centerline_start_xy_mm": [
+        0,
+        100
+      ],
+      "centerline_end_xy_mm": [
+        4900,
+        100
+      ],
+      "polygon_xy_mm": [
+        [
+          0,
+          0
+        ],
+        [
+          4900,
+          0
+        ],
+        [
+          4900,
+          200
+        ],
+        [
+          0,
+          200
+        ]
+      ],
+      "z_min_mm": 4200,
+      "z_max_mm": 7800,
+      "wall_class": "PARTY_WALL_200",
+      "is_blind_party_wall": true,
+      "allow_openings": false,
+      "is_skewed": false,
+      "xy_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA2:p5:lau1_axis_A_w"
+      },
+      "z_provenance": {
+        "tag": "VISUAL_CANON_LOCK",
+        "source_ref": "canon:lau_1_wall_top",
+        "customizable_by_homeowner": true
+      }
+    },
+    {
+      "wall_id": "PA2-W-LAU1-AXIS-A-PARTY-NICHE",
+      "floor_id": "lau_1",
+      "cad_side_tag": "AXIS_A_PARTY",
+      "wall_anchor_mode": "OUTER_FACE",
+      "thickness_mm": 100,
+      "centerline_start_xy_mm": [
+        4900,
+        50
+      ],
+      "centerline_end_xy_mm": [
+        5650,
+        50
+      ],
+      "polygon_xy_mm": [
+        [
+          4900,
+          0
+        ],
+        [
+          5650,
+          0
+        ],
+        [
+          5650,
+          100
+        ],
+        [
+          4900,
+          100
+        ]
+      ],
+      "z_min_mm": 4200,
+      "z_max_mm": 7800,
+      "wall_class": "PARTY_WALL_100",
+      "is_blind_party_wall": true,
+      "allow_openings": false,
+      "is_skewed": false,
+      "xy_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA2:p5:lau1_wc2_niche"
+      },
+      "z_provenance": {
+        "tag": "VISUAL_CANON_LOCK",
+        "source_ref": "canon:lau_1_wall_top",
+        "customizable_by_homeowner": true
+      }
+    },
+    {
+      "wall_id": "PA2-W-LAU1-AXIS-A-PARTY-E",
+      "floor_id": "lau_1",
+      "cad_side_tag": "AXIS_A_PARTY",
+      "wall_anchor_mode": "OUTER_FACE",
+      "thickness_mm": 200,
+      "centerline_start_xy_mm": [
+        5650,
+        100
+      ],
+      "centerline_end_xy_mm": [
+        14000,
+        100
+      ],
+      "polygon_xy_mm": [
+        [
+          5650,
+          0
+        ],
+        [
+          14000,
+          0
+        ],
+        [
+          14000,
+          200
+        ],
+        [
+          5650,
+          200
+        ]
+      ],
+      "z_min_mm": 4200,
+      "z_max_mm": 7800,
+      "wall_class": "PARTY_WALL_200",
+      "is_blind_party_wall": true,
+      "allow_openings": false,
+      "is_skewed": false,
+      "xy_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA2:p5:lau1_axis_A_e"
+      },
+      "z_provenance": {
+        "tag": "VISUAL_CANON_LOCK",
+        "source_ref": "canon:lau_1_wall_top",
+        "customizable_by_homeowner": true
+      }
+    },
+    {
+      "wall_id": "PA2-W-LAU1-AXIS-B-PARTY",
+      "floor_id": "lau_1",
+      "cad_side_tag": "AXIS_B_PARTY",
+      "wall_anchor_mode": "OUTER_FACE",
+      "thickness_mm": 200,
+      "centerline_start_xy_mm": [
+        0,
+        4950
+      ],
+      "centerline_end_xy_mm": [
+        14000,
+        4950
+      ],
+      "polygon_xy_mm": [
+        [
+          0,
+          4850
+        ],
+        [
+          14000,
+          4850
+        ],
+        [
+          14000,
+          5050
+        ],
+        [
+          0,
+          5050
+        ]
+      ],
+      "z_min_mm": 4200,
+      "z_max_mm": 7800,
+      "wall_class": "PARTY_WALL_200",
+      "is_blind_party_wall": true,
+      "allow_openings": false,
+      "is_skewed": false,
+      "xy_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA2:p5:lau1_axis_B"
+      },
+      "z_provenance": {
+        "tag": "VISUAL_CANON_LOCK",
+        "source_ref": "canon:lau_1_wall_top",
+        "customizable_by_homeowner": true
+      }
+    },
+    {
+      "wall_id": "PA2-W-LAU1-AXIS-4-REAR",
+      "floor_id": "lau_1",
+      "cad_side_tag": "REAR_BOUNDARY",
+      "wall_anchor_mode": "OUTER_FACE",
+      "thickness_mm": 200,
+      "centerline_start_xy_mm": [
+        100,
+        0
+      ],
+      "centerline_end_xy_mm": [
+        100,
+        5050
+      ],
+      "polygon_xy_mm": [
+        [
+          0,
+          0
+        ],
+        [
+          200,
+          0
+        ],
+        [
+          200,
+          5050
+        ],
+        [
+          0,
+          5050
+        ]
+      ],
+      "z_min_mm": 4200,
+      "z_max_mm": 7800,
+      "wall_class": "EXTERIOR_200",
+      "is_blind_party_wall": false,
+      "allow_openings": true,
+      "is_skewed": false,
+      "xy_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA2:p5:lau1_axis_4"
+      },
+      "z_provenance": {
+        "tag": "VISUAL_CANON_LOCK",
+        "source_ref": "canon:lau_1_wall_top",
+        "customizable_by_homeowner": true
+      }
+    },
+    {
+      "wall_id": "PA2-W-LAU1-AXIS-1-FRONT",
+      "floor_id": "lau_1",
+      "cad_side_tag": "FRONT_FACADE",
+      "wall_anchor_mode": "OUTER_FACE",
+      "thickness_mm": 200,
+      "centerline_start_xy_mm": [
+        13900,
+        0
+      ],
+      "centerline_end_xy_mm": [
+        13900,
+        5050
+      ],
+      "polygon_xy_mm": [
+        [
+          13800,
+          0
+        ],
+        [
+          14000,
+          0
+        ],
+        [
+          14000,
+          5050
+        ],
+        [
+          13800,
+          5050
+        ]
+      ],
+      "z_min_mm": 4200,
+      "z_max_mm": 7800,
+      "wall_class": "EXTERIOR_200",
+      "is_blind_party_wall": false,
+      "allow_openings": true,
+      "is_skewed": false,
+      "xy_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA2:p5:lau1_axis_1"
+      },
+      "z_provenance": {
+        "tag": "VISUAL_CANON_LOCK",
+        "source_ref": "canon:lau_1_wall_top",
+        "customizable_by_homeowner": true
+      }
+    },
+    {
+      "wall_id": "PA2-W-LAU1-PN2-EAST",
+      "floor_id": "lau_1",
+      "cad_side_tag": "PARTITION",
+      "wall_anchor_mode": "INNER_FACE",
+      "thickness_mm": 100,
+      "centerline_start_xy_mm": [
+        4450,
+        200
+      ],
+      "centerline_end_xy_mm": [
+        4450,
+        4850
+      ],
+      "polygon_xy_mm": [
+        [
+          4400,
+          200
+        ],
+        [
+          4500,
+          200
+        ],
+        [
+          4500,
+          4850
+        ],
+        [
+          4400,
+          4850
+        ]
+      ],
+      "z_min_mm": 4200,
+      "z_max_mm": 7500,
+      "wall_class": "PARTITION_100",
+      "is_blind_party_wall": false,
+      "allow_openings": true,
+      "is_skewed": false,
+      "xy_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA2:p5:lau1_pn2_east"
+      },
+      "z_provenance": {
+        "tag": "VISUAL_CANON_LOCK",
+        "source_ref": "canon:lau_1_ceiling_z_mm",
+        "customizable_by_homeowner": true
+      }
+    },
+    {
+      "wall_id": "PA2-W-LAU1-WC2-NORTH",
+      "floor_id": "lau_1",
+      "cad_side_tag": "PARTITION",
+      "wall_anchor_mode": "CENTERLINE",
+      "thickness_mm": 100,
+      "centerline_start_xy_mm": [
+        4500,
+        2200
+      ],
+      "centerline_end_xy_mm": [
+        6800,
+        2200
+      ],
+      "polygon_xy_mm": [
+        [
+          4500,
+          2150
+        ],
+        [
+          6800,
+          2150
+        ],
+        [
+          6800,
+          2250
+        ],
+        [
+          4500,
+          2250
+        ]
+      ],
+      "z_min_mm": 4200,
+      "z_max_mm": 7500,
+      "wall_class": "PARTITION_100",
+      "is_blind_party_wall": false,
+      "allow_openings": true,
+      "is_skewed": false,
+      "xy_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA2:p5:lau1_wc2_north"
+      },
+      "z_provenance": {
+        "tag": "VISUAL_CANON_LOCK",
+        "source_ref": "canon:lau_1_ceiling_z_mm",
+        "customizable_by_homeowner": true
+      }
+    },
+    {
+      "wall_id": "PA2-W-LAU1-WC2-EAST",
+      "floor_id": "lau_1",
+      "cad_side_tag": "PARTITION",
+      "wall_anchor_mode": "CENTERLINE",
+      "thickness_mm": 100,
+      "centerline_start_xy_mm": [
+        6750,
+        200
+      ],
+      "centerline_end_xy_mm": [
+        6750,
+        2150
+      ],
+      "polygon_xy_mm": [
+        [
+          6700,
+          200
+        ],
+        [
+          6800,
+          200
+        ],
+        [
+          6800,
+          2150
+        ],
+        [
+          6700,
+          2150
+        ]
+      ],
+      "z_min_mm": 4200,
+      "z_max_mm": 7500,
+      "wall_class": "PARTITION_100",
+      "is_blind_party_wall": false,
+      "allow_openings": true,
+      "is_skewed": false,
+      "xy_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA2:p5:lau1_wc2_east"
+      },
+      "z_provenance": {
+        "tag": "VISUAL_CANON_LOCK",
+        "source_ref": "canon:lau_1_ceiling_z_mm",
+        "customizable_by_homeowner": true
+      }
+    },
+    {
+      "wall_id": "PA2-W-LAU1-WC2-SHAFT",
+      "floor_id": "lau_1",
+      "cad_side_tag": "PARTITION",
+      "wall_anchor_mode": "SOLID",
+      "thickness_mm": 250,
+      "centerline_start_xy_mm": [
+        4625,
+        405
+      ],
+      "centerline_end_xy_mm": [
+        4625,
+        405
+      ],
+      "polygon_xy_mm": [
+        [
+          4500,
+          200
+        ],
+        [
+          4750,
+          200
+        ],
+        [
+          4750,
+          610
+        ],
+        [
+          4500,
+          610
+        ]
+      ],
+      "z_min_mm": 4200,
+      "z_max_mm": 7500,
+      "wall_class": "MEP_SHAFT",
+      "is_blind_party_wall": false,
+      "allow_openings": false,
+      "is_skewed": false,
+      "xy_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA2:p5:lau1_wc2_shaft"
+      },
+      "z_provenance": {
+        "tag": "VISUAL_CANON_LOCK",
+        "source_ref": "canon:lau_1_ceiling_z_mm",
+        "customizable_by_homeowner": true
+      }
+    },
+    {
+      "wall_id": "PA2-W-LAU1-PN3-WEST",
+      "floor_id": "lau_1",
+      "cad_side_tag": "PARTITION",
+      "wall_anchor_mode": "CENTERLINE",
+      "thickness_mm": 100,
+      "centerline_start_xy_mm": [
+        9350,
+        200
+      ],
+      "centerline_end_xy_mm": [
+        9350,
+        4850
+      ],
+      "polygon_xy_mm": [
+        [
+          9300,
+          200
+        ],
+        [
+          9400,
+          200
+        ],
+        [
+          9400,
+          4850
+        ],
+        [
+          9300,
+          4850
+        ]
+      ],
+      "z_min_mm": 4200,
+      "z_max_mm": 7500,
+      "wall_class": "PARTITION_100",
+      "is_blind_party_wall": false,
+      "allow_openings": true,
+      "is_skewed": false,
+      "xy_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA2:p5:lau1_pn3_west"
+      },
+      "z_provenance": {
+        "tag": "VISUAL_CANON_LOCK",
+        "source_ref": "canon:lau_1_ceiling_z_mm",
+        "customizable_by_homeowner": true
+      }
+    },
+    {
+      "wall_id": "PA2-W-MAI-PARAPET-A",
+      "floor_id": "tang_mai",
+      "cad_side_tag": "AXIS_A_PARTY",
+      "wall_anchor_mode": "OUTER_FACE",
+      "thickness_mm": 200,
+      "centerline_start_xy_mm": [
+        0,
+        100
+      ],
+      "centerline_end_xy_mm": [
+        15200,
+        100
+      ],
+      "polygon_xy_mm": [
+        [
+          0,
+          0
+        ],
+        [
+          15200,
+          0
+        ],
+        [
+          15200,
+          200
+        ],
+        [
+          0,
+          200
+        ]
+      ],
+      "z_min_mm": 7800,
+      "z_max_mm": 8600,
+      "wall_class": "PARAPET_200",
+      "is_blind_party_wall": true,
+      "allow_openings": false,
+      "is_skewed": false,
+      "xy_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA2:p6:parapet_A"
+      },
+      "z_provenance": {
+        "tag": "VISUAL_CANON_LOCK",
+        "source_ref": "canon:tang_mai_parapet_height_mm",
+        "customizable_by_homeowner": true
+      }
+    },
+    {
+      "wall_id": "PA2-W-MAI-PARAPET-B",
+      "floor_id": "tang_mai",
+      "cad_side_tag": "AXIS_B_PARTY",
+      "wall_anchor_mode": "OUTER_FACE",
+      "thickness_mm": 200,
+      "centerline_start_xy_mm": [
+        0,
+        4950
+      ],
+      "centerline_end_xy_mm": [
+        15200,
+        4950
+      ],
+      "polygon_xy_mm": [
+        [
+          0,
+          4850
+        ],
+        [
+          15200,
+          4850
+        ],
+        [
+          15200,
+          5050
+        ],
+        [
+          0,
+          5050
+        ]
+      ],
+      "z_min_mm": 7800,
+      "z_max_mm": 8600,
+      "wall_class": "PARAPET_200",
+      "is_blind_party_wall": true,
+      "allow_openings": false,
+      "is_skewed": false,
+      "xy_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA2:p6:parapet_B"
+      },
+      "z_provenance": {
+        "tag": "VISUAL_CANON_LOCK",
+        "source_ref": "canon:tang_mai_parapet_height_mm",
+        "customizable_by_homeowner": true
+      }
+    },
+    {
+      "wall_id": "PA2-W-MAI-PARAPET-W",
+      "floor_id": "tang_mai",
+      "cad_side_tag": "REAR_BOUNDARY",
+      "wall_anchor_mode": "OUTER_FACE",
+      "thickness_mm": 200,
+      "centerline_start_xy_mm": [
+        100,
+        200
+      ],
+      "centerline_end_xy_mm": [
+        100,
+        4850
+      ],
+      "polygon_xy_mm": [
+        [
+          0,
+          200
+        ],
+        [
+          200,
+          200
+        ],
+        [
+          200,
+          4850
+        ],
+        [
+          0,
+          4850
+        ]
+      ],
+      "z_min_mm": 7800,
+      "z_max_mm": 8600,
+      "wall_class": "PARAPET_200",
+      "is_blind_party_wall": false,
+      "allow_openings": false,
+      "is_skewed": false,
+      "xy_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA2:p6:parapet_W"
+      },
+      "z_provenance": {
+        "tag": "VISUAL_CANON_LOCK",
+        "source_ref": "canon:tang_mai_parapet_height_mm",
+        "customizable_by_homeowner": true
+      }
+    },
+    {
+      "wall_id": "PA2-W-MAI-PARAPET-E",
+      "floor_id": "tang_mai",
+      "cad_side_tag": "FRONT_FACADE",
+      "wall_anchor_mode": "OUTER_FACE",
+      "thickness_mm": 200,
+      "centerline_start_xy_mm": [
+        15100,
+        200
+      ],
+      "centerline_end_xy_mm": [
+        15100,
+        4850
+      ],
+      "polygon_xy_mm": [
+        [
+          15000,
+          200
+        ],
+        [
+          15200,
+          200
+        ],
+        [
+          15200,
+          4850
+        ],
+        [
+          15000,
+          4850
+        ]
+      ],
+      "z_min_mm": 7800,
+      "z_max_mm": 8600,
+      "wall_class": "PARAPET_200",
+      "is_blind_party_wall": false,
+      "allow_openings": false,
+      "is_skewed": false,
+      "xy_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA2:p6:parapet_E"
+      },
+      "z_provenance": {
+        "tag": "VISUAL_CANON_LOCK",
+        "source_ref": "canon:tang_mai_parapet_height_mm",
+        "customizable_by_homeowner": true
+      }
+    }
+  ],
+  "openings": [
+    {
+      "opening_id": "PA2-OP-TRET-FRONT-GATE",
+      "floor_id": "tret",
+      "host_wall_id": "PA2-W-TRET-SANT-GATE-LINE",
+      "kind": "GATE_4PANEL_FOLDING",
+      "center_xy_mm": [
+        25230,
+        2200
+      ],
+      "width_mm": 3080,
+      "sill_z_mm": 50,
+      "lintel_z_mm": 2250,
+      "connects_rooms": [
+        "PA2-R-TRET-SAN-TRUOC",
+        "EXTERIOR_STREET"
+      ],
+      "render_state": "OPEN_90",
+      "is_transparent_when_closed": true,
+      "leaves": [
+        {
+          "hinge_xy_mm": [
+            25330,
+            660
+          ],
+          "leaf_width_mm": 770,
+          "closed_leaf_dir_xy": [
+            0,
+            1
+          ],
+          "open_leaf_dir_xy": [
+            1,
+            0
+          ],
+          "swing_note": "South folding wing open outward east"
+        },
+        {
+          "hinge_xy_mm": [
+            25330,
+            3740
+          ],
+          "leaf_width_mm": 770,
+          "closed_leaf_dir_xy": [
+            0,
+            -1
+          ],
+          "open_leaf_dir_xy": [
+            1,
+            0
+          ],
+          "swing_note": "North folding wing open outward east"
+        }
+      ],
+      "xy_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA2:p5:front_gate"
+      },
+      "z_provenance": {
+        "tag": "VISUAL_CANON_LOCK",
+        "source_ref": "canon:front_4_panel_folding_gate",
+        "customizable_by_homeowner": true
+      }
+    },
+    {
+      "opening_id": "PA2-OP-TRET-MAIN-DOOR",
+      "floor_id": "tret",
+      "host_wall_id": "PA2-W-TRET-AXIS-1-FRONT",
+      "kind": "DOOR_4PANEL_FOLDING_GLASS",
+      "center_xy_mm": [
+        13900,
+        2525
+      ],
+      "width_mm": 3410,
+      "sill_z_mm": 400,
+      "lintel_z_mm": 3200,
+      "connects_rooms": [
+        "PA2-R-TRET-PHONG-KHACH",
+        "PA2-R-TRET-HIEN"
+      ],
+      "render_state": "OPEN_90",
+      "is_transparent_when_closed": true,
+      "leaves": [
+        {
+          "hinge_xy_mm": [
+            14000,
+            820
+          ],
+          "leaf_width_mm": 850,
+          "closed_leaf_dir_xy": [
+            0,
+            1
+          ],
+          "open_leaf_dir_xy": [
+            1,
+            0
+          ],
+          "swing_note": "South folding glass panels folded outward east onto Hien"
+        },
+        {
+          "hinge_xy_mm": [
+            14000,
+            4230
+          ],
+          "leaf_width_mm": 850,
+          "closed_leaf_dir_xy": [
+            0,
+            -1
+          ],
+          "open_leaf_dir_xy": [
+            1,
+            0
+          ],
+          "swing_note": "North folding glass panels folded outward east onto Hien"
+        }
+      ],
+      "xy_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA2:p5:tret_main_4panel_door"
+      },
+      "z_provenance": {
+        "tag": "VISUAL_CANON_LOCK",
+        "source_ref": "canon:main_4_panel_folding_door_tret",
+        "customizable_by_homeowner": true
+      }
+    },
+    {
+      "opening_id": "PA2-OP-TRET-PN1-NORTH-DOOR",
+      "floor_id": "tret",
+      "host_wall_id": "PA2-W-TRET-PN1-CURVED",
+      "kind": "DOOR_SINGLE",
+      "center_xy_mm": [
+        3450,
+        3700
+      ],
+      "width_mm": 800,
+      "sill_z_mm": 400,
+      "lintel_z_mm": 2600,
+      "connects_rooms": [
+        "PA2-R-TRET-PN1",
+        "PA2-R-TRET-HANH-LANG"
+      ],
+      "render_state": "OPEN_90",
+      "is_transparent_when_closed": false,
+      "leaves": [
+        {
+          "hinge_xy_mm": [
+            3850,
+            3650
+          ],
+          "leaf_width_mm": 800,
+          "closed_leaf_dir_xy": [
+            -1,
+            0
+          ],
+          "open_leaf_dir_xy": [
+            0,
+            -1
+          ],
+          "swing_note": "Swings IN_SOUTH_TO_EAST into PN 1"
+        }
+      ],
+      "xy_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA2:p5:pn1_north_door"
+      },
+      "z_provenance": {
+        "tag": "VISUAL_CANON_LOCK",
+        "source_ref": "canon:bedroom_or_corridor_single_door",
+        "customizable_by_homeowner": true
+      }
+    },
+    {
+      "opening_id": "PA2-OP-TRET-PN1-REAR-DOOR",
+      "floor_id": "tret",
+      "host_wall_id": "PA2-W-TRET-AXIS-4-REAR",
+      "kind": "DOOR_SINGLE",
+      "center_xy_mm": [
+        100,
+        2125
+      ],
+      "width_mm": 750,
+      "sill_z_mm": 400,
+      "lintel_z_mm": 2600,
+      "connects_rooms": [
+        "PA2-R-TRET-PN1",
+        "PA2-R-TRET-SAN-SAU"
+      ],
+      "render_state": "OPEN_90",
+      "is_transparent_when_closed": false,
+      "leaves": [
+        {
+          "hinge_xy_mm": [
+            0,
+            1750
+          ],
+          "leaf_width_mm": 750,
+          "closed_leaf_dir_xy": [
+            0,
+            1
+          ],
+          "open_leaf_dir_xy": [
+            -1,
+            0
+          ],
+          "swing_note": "Swings OUT_WEST_TO_SOUTH into Giat Say / San Sau"
+        }
+      ],
+      "xy_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA2:p5:pn1_rear_door"
+      },
+      "z_provenance": {
+        "tag": "VISUAL_CANON_LOCK",
+        "source_ref": "canon:bedroom_or_corridor_single_door",
+        "customizable_by_homeowner": true
+      }
+    },
+    {
+      "opening_id": "PA2-OP-TRET-PN1-REAR-WIN",
+      "floor_id": "tret",
+      "host_wall_id": "PA2-W-TRET-AXIS-4-REAR",
+      "kind": "WINDOW",
+      "center_xy_mm": [
+        100,
+        2950
+      ],
+      "width_mm": 600,
+      "sill_z_mm": 1300,
+      "lintel_z_mm": 2800,
+      "connects_rooms": [
+        "PA2-R-TRET-PN1",
+        "PA2-R-TRET-SAN-SAU"
+      ],
+      "render_state": "CLOSED",
+      "is_transparent_when_closed": true,
+      "leaves": [],
+      "xy_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA2:p5:pn1_rear_window"
+      },
+      "z_provenance": {
+        "tag": "VISUAL_CANON_LOCK",
+        "source_ref": "canon:san_sau_sidelight_windows",
+        "customizable_by_homeowner": true
+      }
+    },
+    {
+      "opening_id": "PA2-OP-TRET-HALL-REAR-DOOR",
+      "floor_id": "tret",
+      "host_wall_id": "PA2-W-TRET-AXIS-4-REAR",
+      "kind": "DOOR_SINGLE",
+      "center_xy_mm": [
+        100,
+        4300
+      ],
+      "width_mm": 800,
+      "sill_z_mm": 400,
+      "lintel_z_mm": 2600,
+      "connects_rooms": [
+        "PA2-R-TRET-HANH-LANG",
+        "PA2-R-TRET-SAN-SAU"
+      ],
+      "render_state": "OPEN_90",
+      "is_transparent_when_closed": false,
+      "leaves": [
+        {
+          "hinge_xy_mm": [
+            0,
+            4700
+          ],
+          "leaf_width_mm": 800,
+          "closed_leaf_dir_xy": [
+            0,
+            -1
+          ],
+          "open_leaf_dir_xy": [
+            -1,
+            0
+          ],
+          "swing_note": "Swings OUT_WEST_TO_NORTH into San Sau"
+        }
+      ],
+      "xy_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA2:p5:hall_rear_door"
+      },
+      "z_provenance": {
+        "tag": "VISUAL_CANON_LOCK",
+        "source_ref": "canon:bedroom_or_corridor_single_door",
+        "customizable_by_homeowner": true
+      }
+    },
+    {
+      "opening_id": "PA2-OP-TRET-WC1-ARCH",
+      "floor_id": "tret",
+      "host_wall_id": "PA2-W-TRET-WC1-NORTH",
+      "kind": "ARCHWAY",
+      "center_xy_mm": [
+        -1600,
+        1550
+      ],
+      "width_mm": 1000,
+      "sill_z_mm": 350,
+      "lintel_z_mm": 2550,
+      "connects_rooms": [
+        "PA2-R-TRET-SAN-SAU",
+        "PA2-R-TRET-WC1"
+      ],
+      "render_state": "ALWAYS_OPEN",
+      "is_transparent_when_closed": true,
+      "leaves": [],
+      "xy_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA2:p5:wc1_open_lavabo_entry"
+      },
+      "z_provenance": {
+        "tag": "VISUAL_CANON_LOCK",
+        "source_ref": "canon:bedroom_or_corridor_single_door",
+        "customizable_by_homeowner": true
+      }
+    },
+    {
+      "opening_id": "PA2-OP-TRET-WC1-TOILET-DOOR",
+      "floor_id": "tret",
+      "host_wall_id": "PA2-W-TRET-WC1-WEST-CUBICLE",
+      "kind": "DOOR_SINGLE",
+      "center_xy_mm": [
+        -2150,
+        1100
+      ],
+      "width_mm": 700,
+      "sill_z_mm": 350,
+      "lintel_z_mm": 2450,
+      "connects_rooms": [
+        "PA2-R-TRET-WC1",
+        "PA2-R-TRET-WC1"
+      ],
+      "render_state": "OPEN_90",
+      "is_transparent_when_closed": false,
+      "leaves": [
+        {
+          "hinge_xy_mm": [
+            -2200,
+            1450
+          ],
+          "leaf_width_mm": 700,
+          "closed_leaf_dir_xy": [
+            0,
+            -1
+          ],
+          "open_leaf_dir_xy": [
+            -1,
+            0
+          ],
+          "swing_note": "Swings IN_WEST into toilet cubicle"
+        }
+      ],
+      "xy_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA2:p5:wc1_toilet_door"
+      },
+      "z_provenance": {
+        "tag": "VISUAL_CANON_LOCK",
+        "source_ref": "canon:wc_single_door",
+        "customizable_by_homeowner": true
+      }
+    },
+    {
+      "opening_id": "PA2-OP-TRET-WC1-SHOWER-DOOR",
+      "floor_id": "tret",
+      "host_wall_id": "PA2-W-TRET-WC1-EAST-CUBICLE",
+      "kind": "DOOR_SINGLE",
+      "center_xy_mm": [
+        -1050,
+        1100
+      ],
+      "width_mm": 700,
+      "sill_z_mm": 350,
+      "lintel_z_mm": 2450,
+      "connects_rooms": [
+        "PA2-R-TRET-WC1",
+        "PA2-R-TRET-WC1"
+      ],
+      "render_state": "OPEN_90",
+      "is_transparent_when_closed": false,
+      "leaves": [
+        {
+          "hinge_xy_mm": [
+            -1000,
+            1450
+          ],
+          "leaf_width_mm": 700,
+          "closed_leaf_dir_xy": [
+            0,
+            -1
+          ],
+          "open_leaf_dir_xy": [
+            1,
+            0
+          ],
+          "swing_note": "Swings IN_EAST into shower cubicle"
+        }
+      ],
+      "xy_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA2:p5:wc1_shower_door"
+      },
+      "z_provenance": {
+        "tag": "VISUAL_CANON_LOCK",
+        "source_ref": "canon:wc_single_door",
+        "customizable_by_homeowner": true
+      }
+    },
+    {
+      "opening_id": "PA2-OP-TRET-KHO-DOOR",
+      "floor_id": "tret",
+      "host_wall_id": "PA2-W-TRET-KHO-WEST",
+      "kind": "DOOR_SINGLE",
+      "center_xy_mm": [
+        5950,
+        4400
+      ],
+      "width_mm": 700,
+      "sill_z_mm": 400,
+      "lintel_z_mm": 2350,
+      "connects_rooms": [
+        "PA2-R-TRET-BEP-AN",
+        "PA2-R-TRET-KHO"
+      ],
+      "render_state": "OPEN_90",
+      "is_transparent_when_closed": false,
+      "leaves": [
+        {
+          "hinge_xy_mm": [
+            6000,
+            4750
+          ],
+          "leaf_width_mm": 700,
+          "closed_leaf_dir_xy": [
+            0,
+            -1
+          ],
+          "open_leaf_dir_xy": [
+            1,
+            0
+          ],
+          "swing_note": "Swings IN_EAST into KHO under stair"
+        }
+      ],
+      "xy_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA2:p5:kho_door"
+      },
+      "z_provenance": {
+        "tag": "VISUAL_CANON_LOCK",
+        "source_ref": "canon:kho_under_stair_door_pa2",
+        "customizable_by_homeowner": true
+      }
+    },
+    {
+      "opening_id": "PA2-OP-LAU1-PN2-DOOR",
+      "floor_id": "lau_1",
+      "host_wall_id": "PA2-W-LAU1-PN2-EAST",
+      "kind": "DOOR_SINGLE",
+      "center_xy_mm": [
+        4450,
+        2850
+      ],
+      "width_mm": 800,
+      "sill_z_mm": 4200,
+      "lintel_z_mm": 6400,
+      "connects_rooms": [
+        "PA2-R-LAU1-PN2",
+        "PA2-R-LAU1-HANH-LANG"
+      ],
+      "render_state": "OPEN_90",
+      "is_transparent_when_closed": false,
+      "leaves": [
+        {
+          "hinge_xy_mm": [
+            4400,
+            3250
+          ],
+          "leaf_width_mm": 800,
+          "closed_leaf_dir_xy": [
+            0,
+            -1
+          ],
+          "open_leaf_dir_xy": [
+            -1,
+            0
+          ],
+          "swing_note": "Swings IN_WEST_TO_NORTH into PN 2"
+        }
+      ],
+      "xy_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA2:p5:pn2_door"
+      },
+      "z_provenance": {
+        "tag": "VISUAL_CANON_LOCK",
+        "source_ref": "canon:bedroom_or_corridor_single_door",
+        "customizable_by_homeowner": true
+      }
+    },
+    {
+      "opening_id": "PA2-OP-LAU1-PN2-WIN-S",
+      "floor_id": "lau_1",
+      "host_wall_id": "PA2-W-LAU1-AXIS-4-REAR",
+      "kind": "WINDOW",
+      "center_xy_mm": [
+        100,
+        2335
+      ],
+      "width_mm": 1250,
+      "sill_z_mm": 5000,
+      "lintel_z_mm": 6600,
+      "connects_rooms": [
+        "PA2-R-LAU1-PN2",
+        "PA2-R-LAU1-REAR-ROOF-VOID"
+      ],
+      "render_state": "CLOSED",
+      "is_transparent_when_closed": true,
+      "leaves": [],
+      "xy_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA2:p5:pn2_rear_win_s"
+      },
+      "z_provenance": {
+        "tag": "VISUAL_CANON_LOCK",
+        "source_ref": "canon:lau_1_rear_pn2_windows_pa2",
+        "customizable_by_homeowner": true
+      }
+    },
+    {
+      "opening_id": "PA2-OP-LAU1-PN2-WIN-N",
+      "floor_id": "lau_1",
+      "host_wall_id": "PA2-W-LAU1-AXIS-4-REAR",
+      "kind": "WINDOW",
+      "center_xy_mm": [
+        100,
+        4055
+      ],
+      "width_mm": 780,
+      "sill_z_mm": 5000,
+      "lintel_z_mm": 6600,
+      "connects_rooms": [
+        "PA2-R-LAU1-PN2",
+        "PA2-R-LAU1-REAR-ROOF-VOID"
+      ],
+      "render_state": "CLOSED",
+      "is_transparent_when_closed": true,
+      "leaves": [],
+      "xy_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA2:p5:pn2_rear_win_n"
+      },
+      "z_provenance": {
+        "tag": "VISUAL_CANON_LOCK",
+        "source_ref": "canon:lau_1_rear_pn2_windows_pa2",
+        "customizable_by_homeowner": true
+      }
+    },
+    {
+      "opening_id": "PA2-OP-LAU1-WC2-DOOR",
+      "floor_id": "lau_1",
+      "host_wall_id": "PA2-W-LAU1-WC2-NORTH",
+      "kind": "DOOR_SINGLE",
+      "center_xy_mm": [
+        6200,
+        2200
+      ],
+      "width_mm": 700,
+      "sill_z_mm": 4200,
+      "lintel_z_mm": 6300,
+      "connects_rooms": [
+        "PA2-R-LAU1-WC2",
+        "PA2-R-LAU1-HANH-LANG"
+      ],
+      "render_state": "OPEN_90",
+      "is_transparent_when_closed": false,
+      "leaves": [
+        {
+          "hinge_xy_mm": [
+            6550,
+            2150
+          ],
+          "leaf_width_mm": 700,
+          "closed_leaf_dir_xy": [
+            -1,
+            0
+          ],
+          "open_leaf_dir_xy": [
+            0,
+            -1
+          ],
+          "swing_note": "Swings IN_SOUTH_TO_EAST into WC 2"
+        }
+      ],
+      "xy_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA2:p5:wc2_door"
+      },
+      "z_provenance": {
+        "tag": "VISUAL_CANON_LOCK",
+        "source_ref": "canon:wc_single_door",
+        "customizable_by_homeowner": true
+      }
+    },
+    {
+      "opening_id": "PA2-OP-LAU1-WC2-EAST-WIN",
+      "floor_id": "lau_1",
+      "host_wall_id": "PA2-W-LAU1-WC2-EAST",
+      "kind": "WINDOW",
+      "center_xy_mm": [
+        6750,
+        1025
+      ],
+      "width_mm": 510,
+      "sill_z_mm": 5850,
+      "lintel_z_mm": 6400,
+      "connects_rooms": [
+        "PA2-R-LAU1-WC2",
+        "PA2-R-LAU1-GIAT-SAY"
+      ],
+      "render_state": "CLOSED",
+      "is_transparent_when_closed": true,
+      "leaves": [],
+      "xy_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA2:p5:wc2_east_window"
+      },
+      "z_provenance": {
+        "tag": "VISUAL_CANON_LOCK",
+        "source_ref": "canon:lightwell_wc_high_privacy_window",
+        "customizable_by_homeowner": true
+      }
+    },
+    {
+      "opening_id": "PA2-OP-LAU1-PN3-DOOR",
+      "floor_id": "lau_1",
+      "host_wall_id": "PA2-W-LAU1-PN3-WEST",
+      "kind": "DOOR_SINGLE",
+      "center_xy_mm": [
+        9350,
+        2850
+      ],
+      "width_mm": 800,
+      "sill_z_mm": 4200,
+      "lintel_z_mm": 6400,
+      "connects_rooms": [
+        "PA2-R-LAU1-PN3",
+        "PA2-R-LAU1-HANH-LANG"
+      ],
+      "render_state": "OPEN_90",
+      "is_transparent_when_closed": false,
+      "leaves": [
+        {
+          "hinge_xy_mm": [
+            9400,
+            3250
+          ],
+          "leaf_width_mm": 800,
+          "closed_leaf_dir_xy": [
+            0,
+            -1
+          ],
+          "open_leaf_dir_xy": [
+            1,
+            0
+          ],
+          "swing_note": "Swings IN_EAST_TO_NORTH into PN 3"
+        }
+      ],
+      "xy_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA2:p5:pn3_door"
+      },
+      "z_provenance": {
+        "tag": "VISUAL_CANON_LOCK",
+        "source_ref": "canon:bedroom_or_corridor_single_door",
+        "customizable_by_homeowner": true
+      }
+    },
+    {
+      "opening_id": "PA2-OP-LAU1-PN3-BCONG-DOOR",
+      "floor_id": "lau_1",
+      "host_wall_id": "PA2-W-LAU1-AXIS-1-FRONT",
+      "kind": "DOOR_4PANEL_FOLDING_GLASS",
+      "center_xy_mm": [
+        13900,
+        2525
+      ],
+      "width_mm": 3410,
+      "sill_z_mm": 4200,
+      "lintel_z_mm": 6800,
+      "connects_rooms": [
+        "PA2-R-LAU1-PN3",
+        "PA2-R-LAU1-BCONG"
+      ],
+      "render_state": "OPEN_90",
+      "is_transparent_when_closed": true,
+      "leaves": [
+        {
+          "hinge_xy_mm": [
+            14000,
+            820
+          ],
+          "leaf_width_mm": 850,
+          "closed_leaf_dir_xy": [
+            0,
+            1
+          ],
+          "open_leaf_dir_xy": [
+            1,
+            0
+          ],
+          "swing_note": "South folding glass panels folded outward east onto B.Cong"
+        },
+        {
+          "hinge_xy_mm": [
+            14000,
+            4230
+          ],
+          "leaf_width_mm": 850,
+          "closed_leaf_dir_xy": [
+            0,
+            -1
+          ],
+          "open_leaf_dir_xy": [
+            1,
+            0
+          ],
+          "swing_note": "North folding glass panels folded outward east onto B.Cong"
+        }
+      ],
+      "xy_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA2:p5:pn3_bcong_4panel_door"
+      },
+      "z_provenance": {
+        "tag": "VISUAL_CANON_LOCK",
+        "source_ref": "canon:balcony_4_panel_folding_door_lau_1",
+        "customizable_by_homeowner": true
+      }
+    }
+  ],
+  "vertical_voids": [
+    {
+      "void_id": "PA2-VOID-REAR-SANSAU",
+      "kind": "GIENG_TROI",
+      "floors_coupled": [
+        "tret",
+        "lau_1"
+      ],
+      "slab_opening_polygon_xy_mm": [
+        [
+          -3160,
+          2600
+        ],
+        [
+          -1100,
+          2600
+        ],
+        [
+          -1100,
+          4850
+        ],
+        [
+          -3000,
+          4850
+        ]
+      ],
+      "roof_skylight_cover_polygon_xy_mm": null,
+      "z_min_mm": 350,
+      "z_max_mm": 7800,
+      "xy_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA2:p5:lau1_rear_thong_tang"
+      },
+      "z_provenance": {
+        "tag": "VISUAL_CANON_LOCK",
+        "source_ref": "canon:rear_open_void_top",
+        "customizable_by_homeowner": true
+      }
+    },
+    {
+      "void_id": "PA2-VOID-STAIR-SLOT",
+      "kind": "THONG_TANG",
+      "floors_coupled": [
+        "tret",
+        "lau_1",
+        "tang_mai"
+      ],
+      "slab_opening_polygon_xy_mm": [
+        [
+          5400,
+          3450
+        ],
+        [
+          8400,
+          3450
+        ],
+        [
+          8400,
+          3950
+        ],
+        [
+          5400,
+          3950
+        ]
+      ],
+      "roof_slab_opening_polygon_xy_mm": [
+        [
+          6150,
+          3450
+        ],
+        [
+          7650,
+          3450
+        ],
+        [
+          7650,
+          3950
+        ],
+        [
+          6150,
+          3950
+        ]
+      ],
+      "roof_skylight_cover_polygon_xy_mm": [
+        [
+          5742,
+          3047
+        ],
+        [
+          8058,
+          3047
+        ],
+        [
+          8058,
+          4350
+        ],
+        [
+          5742,
+          4350
+        ]
+      ],
+      "z_min_mm": 400,
+      "z_max_mm": 8250,
+      "xy_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA2:p5-p6:stair_thong_tang_and_north_skylight"
+      },
+      "z_provenance": {
+        "tag": "VISUAL_CANON_LOCK",
+        "source_ref": "canon:tang_mai_fallback_cote_z_mm",
+        "customizable_by_homeowner": true
+      }
+    },
+    {
+      "void_id": "PA2-VOID-SOUTH-LIGHTWELL",
+      "kind": "THONG_TANG",
+      "floors_coupled": [
+        "tret",
+        "lau_1",
+        "tang_mai"
+      ],
+      "slab_opening_polygon_xy_mm": [
+        [
+          8300,
+          200
+        ],
+        [
+          9300,
+          200
+        ],
+        [
+          9300,
+          2150
+        ],
+        [
+          8300,
+          2150
+        ]
+      ],
+      "roof_slab_opening_polygon_xy_mm": [
+        [
+          8300,
+          200
+        ],
+        [
+          9300,
+          200
+        ],
+        [
+          9300,
+          2150
+        ],
+        [
+          8300,
+          2150
+        ]
+      ],
+      "roof_skylight_cover_polygon_xy_mm": [
+        [
+          7896,
+          220
+        ],
+        [
+          9712,
+          220
+        ],
+        [
+          9712,
+          2561
+        ],
+        [
+          7896,
+          2561
+        ]
+      ],
+      "z_min_mm": 400,
+      "z_max_mm": 8250,
+      "xy_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA2:p5-p6:south_thong_tang_and_skylight"
+      },
+      "z_provenance": {
+        "tag": "VISUAL_CANON_LOCK",
+        "source_ref": "canon:tang_mai_fallback_cote_z_mm",
+        "customizable_by_homeowner": true
+      }
+    }
+  ],
+  "stairs": [
+    {
+      "stair_id": "PA2-STAIR-MAIN",
+      "floors_coupled": [
+        "tret",
+        "lau_1"
+      ],
+      "shape": "U_SHAPED_DOUBLE_WINDER",
+      "riser_count": 21,
+      "tread_depth_mm": 250,
+      "flight_width_mm": 900,
+      "riser_height_mm": 180.95,
+      "direction_note": "Starts SE leg (x=8400..9300, y=3450..3950, 2 steps N + 2 NE winders) -> 12 straight treads West (x=8400..5400, y=3950..4850) -> 2 NW winders + 2 SW steps landing South into Lau 1 Hanh lang at y=3450.",
+      "footprint_polygon_xy_mm": [
+        [
+          4500,
+          3450
+        ],
+        [
+          9300,
+          3450
+        ],
+        [
+          9300,
+          4850
+        ],
+        [
+          4500,
+          4850
+        ]
+      ],
+      "z_min_mm": 400,
+      "z_max_mm": 4200,
+      "xy_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA2:p5:u_stair_21_risers"
+      },
+      "z_provenance": {
+        "tag": "CAD_DERIVED",
+        "source_ref": "PA2:p5:rise_4200_minus_400_over_21"
+      }
+    }
+  ],
+  "rooms": [
+    {
+      "room_id": "PA2-R-TRET-SAN-SAU",
+      "name_vi": "Sân Sau & Giặt Sấy (Trệt)",
+      "floor_id": "tret",
+      "is_outdoor": true,
+      "local_floor_z_mm": 350,
+      "ceiling_z_mm": null,
+      "polygon_xy_mm": [
+        [
+          -3209.5,
+          1600
+        ],
+        [
+          0,
+          1600
+        ],
+        [
+          0,
+          4850
+        ],
+        [
+          -2917.9,
+          4850
+        ]
+      ],
+      "xy_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA2:p5:san_sau_bounds"
+      },
+      "z_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA2:p5:cote_+0.350"
+      }
+    },
+    {
+      "room_id": "PA2-R-TRET-WC1",
+      "name_vi": "WC 1 (3 khoang sau Axis 4)",
+      "floor_id": "tret",
+      "is_outdoor": false,
+      "local_floor_z_mm": 350,
+      "ceiling_z_mm": 3900,
+      "polygon_xy_mm": [
+        [
+          -3344.0,
+          100
+        ],
+        [
+          0,
+          100
+        ],
+        [
+          0,
+          1500
+        ],
+        [
+          -3218.4,
+          1500
+        ]
+      ],
+      "xy_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA2:p5:wc1_bounds"
+      },
+      "z_provenance": {
+        "tag": "VISUAL_CANON_LOCK",
+        "source_ref": "canon:tret_ceiling_z_mm",
+        "customizable_by_homeowner": true
+      }
+    },
+    {
+      "room_id": "PA2-R-TRET-HANH-LANG",
+      "name_vi": "Hành Lang (Trệt)",
+      "floor_id": "tret",
+      "is_outdoor": false,
+      "local_floor_z_mm": 400,
+      "ceiling_z_mm": 3900,
+      "polygon_xy_mm": [
+        [
+          200,
+          3750
+        ],
+        [
+          4500,
+          3750
+        ],
+        [
+          4500,
+          4850
+        ],
+        [
+          200,
+          4850
+        ]
+      ],
+      "xy_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA2:p5:hanh_lang_1100"
+      },
+      "z_provenance": {
+        "tag": "VISUAL_CANON_LOCK",
+        "source_ref": "canon:tret_ceiling_z_mm",
+        "customizable_by_homeowner": true
+      }
+    },
+    {
+      "room_id": "PA2-R-TRET-PN1",
+      "name_vi": "Phòng Ngủ 1",
+      "floor_id": "tret",
+      "is_outdoor": false,
+      "local_floor_z_mm": 400,
+      "ceiling_z_mm": 3900,
+      "polygon_xy_mm": [
+        [
+          200,
+          200
+        ],
+        [
+          4400,
+          200
+        ],
+        [
+          4400,
+          3400
+        ],
+        [
+          4387.8,
+          3477.3
+        ],
+        [
+          4352.3,
+          3546.9
+        ],
+        [
+          4296.9,
+          3602.3
+        ],
+        [
+          4227.3,
+          3637.8
+        ],
+        [
+          4150.0,
+          3650.0
+        ],
+        [
+          200,
+          3650
+        ]
+      ],
+      "xy_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA2:p5:pn1_clear_bounds"
+      },
+      "z_provenance": {
+        "tag": "VISUAL_CANON_LOCK",
+        "source_ref": "canon:tret_ceiling_z_mm",
+        "customizable_by_homeowner": true
+      }
+    },
+    {
+      "room_id": "PA2-R-TRET-KHO",
+      "name_vi": "Kho (Gầm Cầu Thang)",
+      "floor_id": "tret",
+      "is_outdoor": false,
+      "local_floor_z_mm": 400,
+      "ceiling_z_mm": 2900,
+      "sloped_soffit_range_z_mm": [
+        1650,
+        2900
+      ],
+      "polygon_xy_mm": [
+        [
+          6000,
+          4050
+        ],
+        [
+          7450,
+          4050
+        ],
+        [
+          7450,
+          4850
+        ],
+        [
+          6000,
+          4850
+        ]
+      ],
+      "xy_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA2:p5:kho_bounds"
+      },
+      "z_provenance": {
+        "tag": "VISUAL_CANON_LOCK",
+        "source_ref": "canon:kho_soffit_range",
+        "customizable_by_homeowner": true
+      }
+    },
+    {
+      "room_id": "PA2-R-TRET-BEP-AN",
+      "name_vi": "K.V Bếp - Ăn",
+      "floor_id": "tret",
+      "is_outdoor": false,
+      "local_floor_z_mm": 400,
+      "ceiling_z_mm": 3900,
+      "polygon_xy_mm": [
+        [
+          4500,
+          200
+        ],
+        [
+          9400,
+          200
+        ],
+        [
+          9400,
+          3350
+        ],
+        [
+          9300,
+          3350
+        ],
+        [
+          9300,
+          4850
+        ],
+        [
+          7550,
+          4850
+        ],
+        [
+          7550,
+          3950
+        ],
+        [
+          5900,
+          3950
+        ],
+        [
+          5900,
+          4850
+        ],
+        [
+          4500,
+          4850
+        ]
+      ],
+      "xy_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA2:p5:bep_an_clear_bounds"
+      },
+      "z_provenance": {
+        "tag": "VISUAL_CANON_LOCK",
+        "source_ref": "canon:tret_ceiling_z_mm",
+        "customizable_by_homeowner": true
+      }
+    },
+    {
+      "room_id": "PA2-R-TRET-PHONG-KHACH",
+      "name_vi": "Phòng Khách",
+      "floor_id": "tret",
+      "is_outdoor": false,
+      "local_floor_z_mm": 400,
+      "ceiling_z_mm": 3900,
+      "polygon_xy_mm": [
+        [
+          9400,
+          200
+        ],
+        [
+          13800,
+          200
+        ],
+        [
+          13800,
+          4850
+        ],
+        [
+          9400,
+          4850
+        ]
+      ],
+      "xy_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA2:p5:phong_khach_clear_bounds"
+      },
+      "z_provenance": {
+        "tag": "VISUAL_CANON_LOCK",
+        "source_ref": "canon:tret_ceiling_z_mm",
+        "customizable_by_homeowner": true
+      }
+    },
+    {
+      "room_id": "PA2-R-TRET-HIEN",
+      "name_vi": "Hiên",
+      "floor_id": "tret",
+      "is_outdoor": true,
+      "local_floor_z_mm": 350,
+      "ceiling_z_mm": 3900,
+      "polygon_xy_mm": [
+        [
+          14000,
+          200
+        ],
+        [
+          15200,
+          200
+        ],
+        [
+          15200,
+          4850
+        ],
+        [
+          14000,
+          4850
+        ]
+      ],
+      "xy_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA2:p5:hien_1200mm"
+      },
+      "z_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA2:p5:cote_+0.350"
+      }
+    },
+    {
+      "room_id": "PA2-R-TRET-SAN-TRUOC",
+      "name_vi": "Sân Trước",
+      "floor_id": "tret",
+      "is_outdoor": true,
+      "local_floor_z_mm": 50,
+      "ceiling_z_mm": null,
+      "polygon_xy_mm": [
+        [
+          15200,
+          200
+        ],
+        [
+          25130,
+          200
+        ],
+        [
+          25130,
+          4850
+        ],
+        [
+          15200,
+          4850
+        ]
+      ],
+      "xy_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA2:p5:san_truoc_bounds"
+      },
+      "z_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA2:p5:cote_+0.050"
+      }
+    },
+    {
+      "room_id": "PA2-R-LAU1-REAR-ROOF-VOID",
+      "name_vi": "Mái WC 1 / Mái Che / Thông Tầng Sau",
+      "floor_id": "lau_1",
+      "is_outdoor": true,
+      "local_floor_z_mm": 3900,
+      "ceiling_z_mm": null,
+      "polygon_xy_mm": [
+        [
+          -3435.1,
+          200
+        ],
+        [
+          0,
+          200
+        ],
+        [
+          0,
+          4850
+        ],
+        [
+          -3017.9,
+          4850
+        ]
+      ],
+      "xy_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA2:p5:lau1_rear_x_neg"
+      },
+      "z_provenance": {
+        "tag": "VISUAL_CANON_LOCK",
+        "source_ref": "canon:tret_ceiling_z_mm",
+        "customizable_by_homeowner": true
+      }
+    },
+    {
+      "room_id": "PA2-R-LAU1-PN2",
+      "name_vi": "Phòng Ngủ 2",
+      "floor_id": "lau_1",
+      "is_outdoor": false,
+      "local_floor_z_mm": 4200,
+      "ceiling_z_mm": 7500,
+      "polygon_xy_mm": [
+        [
+          200,
+          200
+        ],
+        [
+          4400,
+          200
+        ],
+        [
+          4400,
+          4850
+        ],
+        [
+          200,
+          4850
+        ]
+      ],
+      "xy_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA2:p5:pn2_full_width_bounds"
+      },
+      "z_provenance": {
+        "tag": "VISUAL_CANON_LOCK",
+        "source_ref": "canon:lau_1_ceiling_z_mm",
+        "customizable_by_homeowner": true
+      }
+    },
+    {
+      "room_id": "PA2-R-LAU1-HANH-LANG",
+      "name_vi": "Hành Lang & Cầu Thang (Lầu 1)",
+      "floor_id": "lau_1",
+      "is_outdoor": false,
+      "local_floor_z_mm": 4200,
+      "ceiling_z_mm": 7500,
+      "polygon_xy_mm": [
+        [
+          4500,
+          2250
+        ],
+        [
+          9300,
+          2250
+        ],
+        [
+          9300,
+          4850
+        ],
+        [
+          4500,
+          4850
+        ]
+      ],
+      "xy_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA2:p5:lau1_hanh_lang_stair"
+      },
+      "z_provenance": {
+        "tag": "VISUAL_CANON_LOCK",
+        "source_ref": "canon:lau_1_ceiling_z_mm",
+        "customizable_by_homeowner": true
+      }
+    },
+    {
+      "room_id": "PA2-R-LAU1-WC2",
+      "name_vi": "WC 2 (Lầu 1)",
+      "floor_id": "lau_1",
+      "is_outdoor": false,
+      "local_floor_z_mm": 4200,
+      "ceiling_z_mm": 7500,
+      "polygon_xy_mm": [
+        [
+          4750,
+          200
+        ],
+        [
+          4900,
+          200
+        ],
+        [
+          4900,
+          100
+        ],
+        [
+          5650,
+          100
+        ],
+        [
+          5650,
+          200
+        ],
+        [
+          6700,
+          200
+        ],
+        [
+          6700,
+          2150
+        ],
+        [
+          4500,
+          2150
+        ],
+        [
+          4500,
+          610
+        ],
+        [
+          4750,
+          610
+        ]
+      ],
+      "xy_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA2:p5:wc2_bounds_with_niche_and_shaft"
+      },
+      "z_provenance": {
+        "tag": "VISUAL_CANON_LOCK",
+        "source_ref": "canon:lau_1_ceiling_z_mm",
+        "customizable_by_homeowner": true
+      }
+    },
+    {
+      "room_id": "PA2-R-LAU1-GIAT-SAY",
+      "name_vi": "Giặt Sấy (Lầu 1)",
+      "floor_id": "lau_1",
+      "is_outdoor": false,
+      "local_floor_z_mm": 4200,
+      "ceiling_z_mm": 7500,
+      "polygon_xy_mm": [
+        [
+          6800,
+          200
+        ],
+        [
+          8250,
+          200
+        ],
+        [
+          8250,
+          2250
+        ],
+        [
+          6800,
+          2250
+        ]
+      ],
+      "xy_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA2:p5:lau1_giat_say_bounds"
+      },
+      "z_provenance": {
+        "tag": "VISUAL_CANON_LOCK",
+        "source_ref": "canon:lau_1_ceiling_z_mm",
+        "customizable_by_homeowner": true
+      }
+    },
+    {
+      "room_id": "PA2-R-LAU1-THONG-TANG-NAM",
+      "name_vi": "Thông Tầng Nam (Lầu 1)",
+      "floor_id": "lau_1",
+      "is_outdoor": true,
+      "local_floor_z_mm": 4200,
+      "ceiling_z_mm": 7500,
+      "polygon_xy_mm": [
+        [
+          8250,
+          200
+        ],
+        [
+          9300,
+          200
+        ],
+        [
+          9300,
+          2250
+        ],
+        [
+          8250,
+          2250
+        ]
+      ],
+      "xy_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA2:p5:lau1_south_thong_tang"
+      },
+      "z_provenance": {
+        "tag": "VISUAL_CANON_LOCK",
+        "source_ref": "canon:lau_1_ceiling_z_mm",
+        "customizable_by_homeowner": true
+      }
+    },
+    {
+      "room_id": "PA2-R-LAU1-PN3",
+      "name_vi": "Phòng Ngủ 3",
+      "floor_id": "lau_1",
+      "is_outdoor": false,
+      "local_floor_z_mm": 4200,
+      "ceiling_z_mm": 7500,
+      "polygon_xy_mm": [
+        [
+          9400,
+          200
+        ],
+        [
+          13800,
+          200
+        ],
+        [
+          13800,
+          4850
+        ],
+        [
+          9400,
+          4850
+        ]
+      ],
+      "xy_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA2:p5:pn3_full_width_bounds"
+      },
+      "z_provenance": {
+        "tag": "VISUAL_CANON_LOCK",
+        "source_ref": "canon:lau_1_ceiling_z_mm",
+        "customizable_by_homeowner": true
+      }
+    },
+    {
+      "room_id": "PA2-R-LAU1-BCONG",
+      "name_vi": "Ban Công (Trước Lầu 1)",
+      "floor_id": "lau_1",
+      "is_outdoor": true,
+      "local_floor_z_mm": 4200,
+      "ceiling_z_mm": 7500,
+      "polygon_xy_mm": [
+        [
+          14000,
+          200
+        ],
+        [
+          15200,
+          200
+        ],
+        [
+          15200,
+          4850
+        ],
+        [
+          14000,
+          4850
+        ]
+      ],
+      "xy_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA2:p5:lau1_bcong_1200mm"
+      },
+      "z_provenance": {
+        "tag": "VISUAL_CANON_LOCK",
+        "source_ref": "canon:lau_1_ceiling_z_mm",
+        "customizable_by_homeowner": true
+      }
+    },
+    {
+      "room_id": "PA2-R-TANG-MAI-DECK",
+      "name_vi": "Sân Thượng / Tầng Mái",
+      "floor_id": "tang_mai",
+      "is_outdoor": true,
+      "local_floor_z_mm": 7800,
+      "ceiling_z_mm": null,
+      "polygon_xy_mm": [
+        [
+          200,
+          200
+        ],
+        [
+          15000,
+          200
+        ],
+        [
+          15000,
+          4850
+        ],
+        [
+          200,
+          4850
+        ]
+      ],
+      "xy_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA2:p6:tang_mai_deck"
+      },
+      "z_provenance": {
+        "tag": "VISUAL_CANON_LOCK",
+        "source_ref": "canon:tang_mai_fallback_cote_z_mm",
+        "customizable_by_homeowner": true
+      }
+    }
+  ]
+}

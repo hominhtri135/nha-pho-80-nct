@@ -1,0 +1,204 @@
+{
+  "schema_version": "2.0.0",
+  "option_id": "PA2",
+  "floor_id": "tang_mai",
+  "default_floor_cote_mm": 7800,
+  "rooms_local_cotes_mm": {
+    "PA2-R-TANG-MAI-DECK": 7800
+  },
+  "room_elevation_maps": {
+    "PA2-R-TANG-MAI-DECK": {
+      "name_vi": "Sân Thượng / Tầng Mái",
+      "local_floor_z_mm": 7800,
+      "perimeter_segments_clockwise": [
+        {
+          "segment_id": "PA2-R-TANG-MAI-DECK-SEG-01",
+          "cad_side_tag": "REAR_BOUNDARY",
+          "boundary_kind": "SOLID_WALL",
+          "wall_id": "PA2-W-MAI-PARAPET-W",
+          "is_blind_party_wall": false,
+          "start_xy_mm": [
+            200,
+            200
+          ],
+          "end_xy_mm": [
+            200,
+            4850
+          ],
+          "length_mm": 4650.0,
+          "left_to_right_unit_xy": [
+            0.0,
+            1.0
+          ],
+          "inward_normal_xy": [
+            1.0,
+            -0.0
+          ],
+          "elements_left_to_right": []
+        },
+        {
+          "segment_id": "PA2-R-TANG-MAI-DECK-SEG-02",
+          "cad_side_tag": "AXIS_B_PARTY",
+          "boundary_kind": "SOLID_WALL",
+          "wall_id": "PA2-W-MAI-PARAPET-B",
+          "is_blind_party_wall": true,
+          "start_xy_mm": [
+            200,
+            4850
+          ],
+          "end_xy_mm": [
+            15000,
+            4850
+          ],
+          "length_mm": 14800.0,
+          "left_to_right_unit_xy": [
+            1.0,
+            0.0
+          ],
+          "inward_normal_xy": [
+            0.0,
+            -1.0
+          ],
+          "elements_left_to_right": []
+        },
+        {
+          "segment_id": "PA2-R-TANG-MAI-DECK-SEG-03",
+          "cad_side_tag": "FRONT_FACADE",
+          "boundary_kind": "SOLID_WALL",
+          "wall_id": "PA2-W-MAI-PARAPET-E",
+          "is_blind_party_wall": false,
+          "start_xy_mm": [
+            15000,
+            4850
+          ],
+          "end_xy_mm": [
+            15000,
+            200
+          ],
+          "length_mm": 4650.0,
+          "left_to_right_unit_xy": [
+            0.0,
+            -1.0
+          ],
+          "inward_normal_xy": [
+            -1.0,
+            -0.0
+          ],
+          "elements_left_to_right": []
+        },
+        {
+          "segment_id": "PA2-R-TANG-MAI-DECK-SEG-04",
+          "cad_side_tag": "AXIS_A_PARTY",
+          "boundary_kind": "SOLID_WALL",
+          "wall_id": "PA2-W-MAI-PARAPET-A",
+          "is_blind_party_wall": true,
+          "start_xy_mm": [
+            15000,
+            200
+          ],
+          "end_xy_mm": [
+            200,
+            200
+          ],
+          "length_mm": 14800.0,
+          "left_to_right_unit_xy": [
+            -1.0,
+            0.0
+          ],
+          "inward_normal_xy": [
+            0.0,
+            1.0
+          ],
+          "elements_left_to_right": []
+        }
+      ]
+    }
+  },
+  "sightline_matrix": [],
+  "vertical_couplings": [
+    {
+      "coupling_id": "PA2-VC-MAI-NORTH-SKYLIGHT",
+      "kind": "SKYLIGHT",
+      "other_floor_id": "lau_1",
+      "slab_opening_polygon_xy_mm": [
+        [
+          6150,
+          3450
+        ],
+        [
+          7650,
+          3450
+        ],
+        [
+          7650,
+          3950
+        ],
+        [
+          6150,
+          3950
+        ]
+      ],
+      "roof_skylight_cover_polygon_xy_mm": [
+        [
+          5742,
+          3047
+        ],
+        [
+          8058,
+          3047
+        ],
+        [
+          8058,
+          4350
+        ],
+        [
+          5742,
+          4350
+        ]
+      ],
+      "daylight_and_visual_note": "Overhanging north skylight (2316x1303mm) shades roof slab opening (1500x500mm) over stair thong tang."
+    },
+    {
+      "coupling_id": "PA2-VC-MAI-SOUTH-SKYLIGHT",
+      "kind": "SKYLIGHT",
+      "other_floor_id": "lau_1",
+      "slab_opening_polygon_xy_mm": [
+        [
+          8300,
+          200
+        ],
+        [
+          9300,
+          200
+        ],
+        [
+          9300,
+          2150
+        ],
+        [
+          8300,
+          2150
+        ]
+      ],
+      "roof_skylight_cover_polygon_xy_mm": [
+        [
+          7896,
+          220
+        ],
+        [
+          9712,
+          220
+        ],
+        [
+          9712,
+          2561
+        ],
+        [
+          7896,
+          2561
+        ]
+      ],
+      "daylight_and_visual_note": "Overhanging south skylight (1816x2341mm) covers south thong tang opening (1000x1950mm)."
+    }
+  ]
+}

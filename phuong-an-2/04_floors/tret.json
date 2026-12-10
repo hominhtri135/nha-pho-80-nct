@@ -1,0 +1,1660 @@
+{
+  "schema_version": "2.0.0",
+  "option_id": "PA2",
+  "floor_id": "tret",
+  "default_floor_cote_mm": 400,
+  "rooms_local_cotes_mm": {
+    "PA2-R-TRET-SAN-SAU": 350,
+    "PA2-R-TRET-WC1": 350,
+    "PA2-R-TRET-HANH-LANG": 400,
+    "PA2-R-TRET-PN1": 400,
+    "PA2-R-TRET-KHO": 400,
+    "PA2-R-TRET-BEP-AN": 400,
+    "PA2-R-TRET-PHONG-KHACH": 400,
+    "PA2-R-TRET-HIEN": 350,
+    "PA2-R-TRET-SAN-TRUOC": 50
+  },
+  "room_elevation_maps": {
+    "PA2-R-TRET-SAN-SAU": {
+      "name_vi": "Sân Sau & Giặt Sấy (Trệt)",
+      "local_floor_z_mm": 350,
+      "perimeter_segments_clockwise": [
+        {
+          "segment_id": "PA2-R-TRET-SAN-SAU-SEG-01",
+          "cad_side_tag": "SKEWED_EDGE",
+          "boundary_kind": "SOLID_WALL",
+          "wall_id": "PA2-W-TRET-SANSAU-REAR-SKEW",
+          "is_blind_party_wall": false,
+          "start_xy_mm": [
+            -3209.5,
+            1600
+          ],
+          "end_xy_mm": [
+            -2917.9,
+            4850
+          ],
+          "length_mm": 3263.1,
+          "left_to_right_unit_xy": [
+            0.0894,
+            0.996
+          ],
+          "inward_normal_xy": [
+            0.996,
+            -0.0894
+          ],
+          "elements_left_to_right": [
+            {
+              "ref_id": "PA2-TRET-SANSAU-PLANT-01",
+              "kind": "ASSET",
+              "offset_start_mm": 1073.5,
+              "offset_end_mm": 3211.6,
+              "z_min_mm": 350,
+              "z_max_mm": 1350
+            }
+          ]
+        },
+        {
+          "segment_id": "PA2-R-TRET-SAN-SAU-SEG-02",
+          "cad_side_tag": "AXIS_B_PARTY",
+          "boundary_kind": "SOLID_WALL",
+          "wall_id": "PA2-W-TRET-SANSAU-AXIS-B",
+          "is_blind_party_wall": true,
+          "start_xy_mm": [
+            -2917.9,
+            4850
+          ],
+          "end_xy_mm": [
+            0,
+            4850
+          ],
+          "length_mm": 2917.9,
+          "left_to_right_unit_xy": [
+            1.0,
+            0.0
+          ],
+          "inward_normal_xy": [
+            0.0,
+            -1.0
+          ],
+          "elements_left_to_right": []
+        },
+        {
+          "segment_id": "PA2-R-TRET-SAN-SAU-SEG-03",
+          "cad_side_tag": "REAR_BOUNDARY",
+          "boundary_kind": "SOLID_WALL",
+          "wall_id": "PA2-W-TRET-AXIS-4-REAR",
+          "is_blind_party_wall": false,
+          "start_xy_mm": [
+            0,
+            4850
+          ],
+          "end_xy_mm": [
+            0,
+            1600
+          ],
+          "length_mm": 3250.0,
+          "left_to_right_unit_xy": [
+            0.0,
+            -1.0
+          ],
+          "inward_normal_xy": [
+            -1.0,
+            -0.0
+          ],
+          "elements_left_to_right": [
+            {
+              "ref_id": "PA2-OP-TRET-PN1-REAR-DOOR",
+              "kind": "OPENING",
+              "offset_start_mm": 2350.0,
+              "offset_end_mm": 3100.0,
+              "z_min_mm": 400,
+              "z_max_mm": 2600
+            },
+            {
+              "ref_id": "PA2-OP-TRET-PN1-REAR-WIN",
+              "kind": "OPENING",
+              "offset_start_mm": 1600.0,
+              "offset_end_mm": 2200.0,
+              "z_min_mm": 1300,
+              "z_max_mm": 2800
+            },
+            {
+              "ref_id": "PA2-OP-TRET-HALL-REAR-DOOR",
+              "kind": "OPENING",
+              "offset_start_mm": 150.0,
+              "offset_end_mm": 950.0,
+              "z_min_mm": 400,
+              "z_max_mm": 2600
+            }
+          ]
+        },
+        {
+          "segment_id": "PA2-R-TRET-SAN-SAU-SEG-04",
+          "cad_side_tag": "PARTITION",
+          "boundary_kind": "SOLID_WALL",
+          "wall_id": "PA2-W-TRET-WC1-NORTH",
+          "is_blind_party_wall": false,
+          "start_xy_mm": [
+            0,
+            1600
+          ],
+          "end_xy_mm": [
+            -3209.5,
+            1600
+          ],
+          "length_mm": 3209.5,
+          "left_to_right_unit_xy": [
+            -1.0,
+            0.0
+          ],
+          "inward_normal_xy": [
+            0.0,
+            1.0
+          ],
+          "elements_left_to_right": [
+            {
+              "ref_id": "PA2-OP-TRET-WC1-ARCH",
+              "kind": "OPENING",
+              "offset_start_mm": 1100.0,
+              "offset_end_mm": 2100.0,
+              "z_min_mm": 350,
+              "z_max_mm": 2550
+            }
+          ]
+        }
+      ]
+    },
+    "PA2-R-TRET-WC1": {
+      "name_vi": "WC 1 (3 khoang sau Axis 4)",
+      "local_floor_z_mm": 350,
+      "perimeter_segments_clockwise": [
+        {
+          "segment_id": "PA2-R-TRET-WC1-SEG-01",
+          "cad_side_tag": "SKEWED_EDGE",
+          "boundary_kind": "SOLID_WALL",
+          "wall_id": "PA2-W-TRET-WC1-REAR-SKEW",
+          "is_blind_party_wall": false,
+          "start_xy_mm": [
+            -3344.0,
+            100
+          ],
+          "end_xy_mm": [
+            -3218.4,
+            1500
+          ],
+          "length_mm": 1405.6,
+          "left_to_right_unit_xy": [
+            0.0894,
+            0.996
+          ],
+          "inward_normal_xy": [
+            0.996,
+            -0.0894
+          ],
+          "elements_left_to_right": []
+        },
+        {
+          "segment_id": "PA2-R-TRET-WC1-SEG-02",
+          "cad_side_tag": "PARTITION",
+          "boundary_kind": "SOLID_WALL",
+          "wall_id": "PA2-W-TRET-WC1-NORTH",
+          "is_blind_party_wall": false,
+          "start_xy_mm": [
+            -3218.4,
+            1500
+          ],
+          "end_xy_mm": [
+            0,
+            1500
+          ],
+          "length_mm": 3218.4,
+          "left_to_right_unit_xy": [
+            1.0,
+            0.0
+          ],
+          "inward_normal_xy": [
+            0.0,
+            -1.0
+          ],
+          "elements_left_to_right": [
+            {
+              "ref_id": "PA2-OP-TRET-WC1-ARCH",
+              "kind": "OPENING",
+              "offset_start_mm": 1118.4,
+              "offset_end_mm": 2118.4,
+              "z_min_mm": 350,
+              "z_max_mm": 2550
+            }
+          ]
+        },
+        {
+          "segment_id": "PA2-R-TRET-WC1-SEG-03",
+          "cad_side_tag": "PARTITION",
+          "boundary_kind": "SOLID_WALL",
+          "wall_id": "PA2-W-TRET-AXIS-4-REAR",
+          "is_blind_party_wall": false,
+          "start_xy_mm": [
+            0,
+            1500
+          ],
+          "end_xy_mm": [
+            0,
+            100
+          ],
+          "length_mm": 1400.0,
+          "left_to_right_unit_xy": [
+            0.0,
+            -1.0
+          ],
+          "inward_normal_xy": [
+            -1.0,
+            -0.0
+          ],
+          "elements_left_to_right": []
+        },
+        {
+          "segment_id": "PA2-R-TRET-WC1-SEG-04",
+          "cad_side_tag": "AXIS_A_PARTY",
+          "boundary_kind": "SOLID_WALL",
+          "wall_id": "PA2-W-TRET-WC1-AXIS-A",
+          "is_blind_party_wall": true,
+          "start_xy_mm": [
+            0,
+            100
+          ],
+          "end_xy_mm": [
+            -3344.0,
+            100
+          ],
+          "length_mm": 3344.0,
+          "left_to_right_unit_xy": [
+            -1.0,
+            0.0
+          ],
+          "inward_normal_xy": [
+            0.0,
+            1.0
+          ],
+          "elements_left_to_right": [
+            {
+              "ref_id": "PA2-TRET-WC1-TOILET-01",
+              "kind": "ASSET",
+              "offset_start_mm": 2480.0,
+              "offset_end_mm": 3180.0,
+              "z_min_mm": 350,
+              "z_max_mm": 1120
+            },
+            {
+              "ref_id": "PA2-TRET-WC1-LAVABO-01",
+              "kind": "ASSET",
+              "offset_start_mm": 1180.0,
+              "offset_end_mm": 2020.0,
+              "z_min_mm": 350,
+              "z_max_mm": 1950
+            },
+            {
+              "ref_id": "PA2-TRET-WC1-SHOWER-01",
+              "kind": "ASSET",
+              "offset_start_mm": 250.0,
+              "offset_end_mm": 750.0,
+              "z_min_mm": 350,
+              "z_max_mm": 2450
+            }
+          ]
+        }
+      ]
+    },
+    "PA2-R-TRET-HANH-LANG": {
+      "name_vi": "Hành Lang (Trệt)",
+      "local_floor_z_mm": 400,
+      "perimeter_segments_clockwise": [
+        {
+          "segment_id": "PA2-R-TRET-HANH-LANG-SEG-01",
+          "cad_side_tag": "REAR_BOUNDARY",
+          "boundary_kind": "SOLID_WALL",
+          "wall_id": "PA2-W-TRET-AXIS-4-REAR",
+          "is_blind_party_wall": false,
+          "start_xy_mm": [
+            200,
+            3750
+          ],
+          "end_xy_mm": [
+            200,
+            4850
+          ],
+          "length_mm": 1100.0,
+          "left_to_right_unit_xy": [
+            0.0,
+            1.0
+          ],
+          "inward_normal_xy": [
+            1.0,
+            -0.0
+          ],
+          "elements_left_to_right": [
+            {
+              "ref_id": "PA2-OP-TRET-HALL-REAR-DOOR",
+              "kind": "OPENING",
+              "offset_start_mm": 150.0,
+              "offset_end_mm": 950.0,
+              "z_min_mm": 400,
+              "z_max_mm": 2600
+            }
+          ]
+        },
+        {
+          "segment_id": "PA2-R-TRET-HANH-LANG-SEG-02",
+          "cad_side_tag": "AXIS_B_PARTY",
+          "boundary_kind": "SOLID_WALL",
+          "wall_id": "PA2-W-TRET-AXIS-B-PARTY",
+          "is_blind_party_wall": true,
+          "start_xy_mm": [
+            200,
+            4850
+          ],
+          "end_xy_mm": [
+            4500,
+            4850
+          ],
+          "length_mm": 4300.0,
+          "left_to_right_unit_xy": [
+            1.0,
+            0.0
+          ],
+          "inward_normal_xy": [
+            0.0,
+            -1.0
+          ],
+          "elements_left_to_right": []
+        },
+        {
+          "segment_id": "PA2-R-TRET-HANH-LANG-SEG-03",
+          "cad_side_tag": "OPEN_ZONE_DIVIDER",
+          "boundary_kind": "VIRTUAL_OPEN_BOUNDARY",
+          "wall_id": null,
+          "is_blind_party_wall": false,
+          "start_xy_mm": [
+            4500,
+            4850
+          ],
+          "end_xy_mm": [
+            4500,
+            3750
+          ],
+          "length_mm": 1100.0,
+          "left_to_right_unit_xy": [
+            0.0,
+            -1.0
+          ],
+          "inward_normal_xy": [
+            -1.0,
+            -0.0
+          ],
+          "elements_left_to_right": []
+        },
+        {
+          "segment_id": "PA2-R-TRET-HANH-LANG-SEG-04",
+          "cad_side_tag": "PARTITION",
+          "boundary_kind": "SOLID_WALL",
+          "wall_id": "PA2-W-TRET-PN1-CURVED",
+          "is_blind_party_wall": false,
+          "start_xy_mm": [
+            4500,
+            3750
+          ],
+          "end_xy_mm": [
+            200,
+            3750
+          ],
+          "length_mm": 4300.0,
+          "left_to_right_unit_xy": [
+            -1.0,
+            0.0
+          ],
+          "inward_normal_xy": [
+            0.0,
+            1.0
+          ],
+          "elements_left_to_right": [
+            {
+              "ref_id": "PA2-OP-TRET-PN1-NORTH-DOOR",
+              "kind": "OPENING",
+              "offset_start_mm": 650.0,
+              "offset_end_mm": 1450.0,
+              "z_min_mm": 400,
+              "z_max_mm": 2600
+            }
+          ]
+        }
+      ]
+    },
+    "PA2-R-TRET-PN1": {
+      "name_vi": "Phòng Ngủ 1",
+      "local_floor_z_mm": 400,
+      "perimeter_segments_clockwise": [
+        {
+          "segment_id": "PA2-R-TRET-PN1-SEG-01",
+          "cad_side_tag": "REAR_BOUNDARY",
+          "boundary_kind": "SOLID_WALL",
+          "wall_id": "PA2-W-TRET-AXIS-4-REAR",
+          "is_blind_party_wall": false,
+          "start_xy_mm": [
+            200,
+            200
+          ],
+          "end_xy_mm": [
+            200,
+            3650
+          ],
+          "length_mm": 3450.0,
+          "left_to_right_unit_xy": [
+            0.0,
+            1.0
+          ],
+          "inward_normal_xy": [
+            1.0,
+            -0.0
+          ],
+          "elements_left_to_right": [
+            {
+              "ref_id": "PA2-OP-TRET-PN1-REAR-DOOR",
+              "kind": "OPENING",
+              "offset_start_mm": 1550.0,
+              "offset_end_mm": 2300.0,
+              "z_min_mm": 400,
+              "z_max_mm": 2600
+            },
+            {
+              "ref_id": "PA2-OP-TRET-PN1-REAR-WIN",
+              "kind": "OPENING",
+              "offset_start_mm": 2450.0,
+              "offset_end_mm": 3050.0,
+              "z_min_mm": 1300,
+              "z_max_mm": 2800
+            },
+            {
+              "ref_id": "PA2-TRET-PN1-CURTAIN-01",
+              "kind": "ASSET",
+              "offset_start_mm": 2350.0,
+              "offset_end_mm": 3150.0,
+              "z_min_mm": 400,
+              "z_max_mm": 3000
+            }
+          ]
+        },
+        {
+          "segment_id": "PA2-R-TRET-PN1-SEG-02",
+          "cad_side_tag": "PARTITION",
+          "boundary_kind": "SOLID_WALL",
+          "wall_id": "PA2-W-TRET-PN1-CURVED",
+          "is_blind_party_wall": false,
+          "start_xy_mm": [
+            200,
+            3650
+          ],
+          "end_xy_mm": [
+            4150.0,
+            3650.0
+          ],
+          "length_mm": 3950.0,
+          "left_to_right_unit_xy": [
+            1.0,
+            0.0
+          ],
+          "inward_normal_xy": [
+            0.0,
+            -1.0
+          ],
+          "elements_left_to_right": [
+            {
+              "ref_id": "PA2-OP-TRET-PN1-NORTH-DOOR",
+              "kind": "OPENING",
+              "offset_start_mm": 2850.0,
+              "offset_end_mm": 3650.0,
+              "z_min_mm": 400,
+              "z_max_mm": 2600
+            },
+            {
+              "ref_id": "PA2-TRET-PN1-KETV-01",
+              "kind": "ASSET",
+              "offset_start_mm": 400.0,
+              "offset_end_mm": 2850.0,
+              "z_min_mm": 400,
+              "z_max_mm": 2000
+            }
+          ]
+        },
+        {
+          "segment_id": "PA2-R-TRET-PN1-SEG-03",
+          "cad_side_tag": "SKEWED_EDGE",
+          "boundary_kind": "SOLID_WALL",
+          "wall_id": "PA2-W-TRET-PN1-CURVED",
+          "is_blind_party_wall": false,
+          "start_xy_mm": [
+            4150.0,
+            3650.0
+          ],
+          "end_xy_mm": [
+            4227.3,
+            3637.8
+          ],
+          "length_mm": 78.3,
+          "left_to_right_unit_xy": [
+            0.9878,
+            -0.1559
+          ],
+          "inward_normal_xy": [
+            -0.1559,
+            -0.9878
+          ],
+          "elements_left_to_right": []
+        },
+        {
+          "segment_id": "PA2-R-TRET-PN1-SEG-04",
+          "cad_side_tag": "SKEWED_EDGE",
+          "boundary_kind": "SOLID_WALL",
+          "wall_id": "PA2-W-TRET-PN1-CURVED",
+          "is_blind_party_wall": false,
+          "start_xy_mm": [
+            4227.3,
+            3637.8
+          ],
+          "end_xy_mm": [
+            4296.9,
+            3602.3
+          ],
+          "length_mm": 78.1,
+          "left_to_right_unit_xy": [
+            0.8908,
+            -0.4544
+          ],
+          "inward_normal_xy": [
+            -0.4544,
+            -0.8908
+          ],
+          "elements_left_to_right": []
+        },
+        {
+          "segment_id": "PA2-R-TRET-PN1-SEG-05",
+          "cad_side_tag": "SKEWED_EDGE",
+          "boundary_kind": "SOLID_WALL",
+          "wall_id": "PA2-W-TRET-PN1-CURVED",
+          "is_blind_party_wall": false,
+          "start_xy_mm": [
+            4296.9,
+            3602.3
+          ],
+          "end_xy_mm": [
+            4352.3,
+            3546.9
+          ],
+          "length_mm": 78.3,
+          "left_to_right_unit_xy": [
+            0.7071,
+            -0.7071
+          ],
+          "inward_normal_xy": [
+            -0.7071,
+            -0.7071
+          ],
+          "elements_left_to_right": []
+        },
+        {
+          "segment_id": "PA2-R-TRET-PN1-SEG-06",
+          "cad_side_tag": "SKEWED_EDGE",
+          "boundary_kind": "SOLID_WALL",
+          "wall_id": "PA2-W-TRET-PN1-CURVED",
+          "is_blind_party_wall": false,
+          "start_xy_mm": [
+            4352.3,
+            3546.9
+          ],
+          "end_xy_mm": [
+            4387.8,
+            3477.3
+          ],
+          "length_mm": 78.1,
+          "left_to_right_unit_xy": [
+            0.4544,
+            -0.8908
+          ],
+          "inward_normal_xy": [
+            -0.8908,
+            -0.4544
+          ],
+          "elements_left_to_right": []
+        },
+        {
+          "segment_id": "PA2-R-TRET-PN1-SEG-07",
+          "cad_side_tag": "SKEWED_EDGE",
+          "boundary_kind": "SOLID_WALL",
+          "wall_id": "PA2-W-TRET-PN1-CURVED",
+          "is_blind_party_wall": false,
+          "start_xy_mm": [
+            4387.8,
+            3477.3
+          ],
+          "end_xy_mm": [
+            4400,
+            3400
+          ],
+          "length_mm": 78.3,
+          "left_to_right_unit_xy": [
+            0.1559,
+            -0.9878
+          ],
+          "inward_normal_xy": [
+            -0.9878,
+            -0.1559
+          ],
+          "elements_left_to_right": []
+        },
+        {
+          "segment_id": "PA2-R-TRET-PN1-SEG-08",
+          "cad_side_tag": "PARTITION",
+          "boundary_kind": "SOLID_WALL",
+          "wall_id": "PA2-W-TRET-PN1-CURVED",
+          "is_blind_party_wall": false,
+          "start_xy_mm": [
+            4400,
+            3400
+          ],
+          "end_xy_mm": [
+            4400,
+            200
+          ],
+          "length_mm": 3200.0,
+          "left_to_right_unit_xy": [
+            0.0,
+            -1.0
+          ],
+          "inward_normal_xy": [
+            -1.0,
+            -0.0
+          ],
+          "elements_left_to_right": [
+            {
+              "ref_id": "PA2-TRET-PN1-WARDROBE-01",
+              "kind": "ASSET",
+              "offset_start_mm": 800.0,
+              "offset_end_mm": 3190.0,
+              "z_min_mm": 400,
+              "z_max_mm": 3100
+            }
+          ]
+        },
+        {
+          "segment_id": "PA2-R-TRET-PN1-SEG-09",
+          "cad_side_tag": "AXIS_A_PARTY",
+          "boundary_kind": "SOLID_WALL",
+          "wall_id": "PA2-W-TRET-AXIS-A-PARTY",
+          "is_blind_party_wall": true,
+          "start_xy_mm": [
+            4400,
+            200
+          ],
+          "end_xy_mm": [
+            200,
+            200
+          ],
+          "length_mm": 4200.0,
+          "left_to_right_unit_xy": [
+            -1.0,
+            0.0
+          ],
+          "inward_normal_xy": [
+            0.0,
+            1.0
+          ],
+          "elements_left_to_right": [
+            {
+              "ref_id": "PA2-TRET-PN1-BED-01",
+              "kind": "ASSET",
+              "offset_start_mm": 1550.0,
+              "offset_end_mm": 3400.0,
+              "z_min_mm": 400,
+              "z_max_mm": 1450
+            },
+            {
+              "ref_id": "PA2-TRET-PN1-TAB-01",
+              "kind": "ASSET",
+              "offset_start_mm": 3470.0,
+              "offset_end_mm": 4020.0,
+              "z_min_mm": 400,
+              "z_max_mm": 920
+            },
+            {
+              "ref_id": "PA2-TRET-PN1-TAB-02",
+              "kind": "ASSET",
+              "offset_start_mm": 930.0,
+              "offset_end_mm": 1480.0,
+              "z_min_mm": 400,
+              "z_max_mm": 920
+            }
+          ]
+        }
+      ]
+    },
+    "PA2-R-TRET-KHO": {
+      "name_vi": "Kho (Gầm Cầu Thang)",
+      "local_floor_z_mm": 400,
+      "perimeter_segments_clockwise": [
+        {
+          "segment_id": "PA2-R-TRET-KHO-SEG-01",
+          "cad_side_tag": "PARTITION",
+          "boundary_kind": "SOLID_WALL",
+          "wall_id": "PA2-W-TRET-KHO-WEST",
+          "is_blind_party_wall": false,
+          "start_xy_mm": [
+            6000,
+            4050
+          ],
+          "end_xy_mm": [
+            6000,
+            4850
+          ],
+          "length_mm": 800.0,
+          "left_to_right_unit_xy": [
+            0.0,
+            1.0
+          ],
+          "inward_normal_xy": [
+            1.0,
+            -0.0
+          ],
+          "elements_left_to_right": [
+            {
+              "ref_id": "PA2-OP-TRET-KHO-DOOR",
+              "kind": "OPENING",
+              "offset_start_mm": 0.0,
+              "offset_end_mm": 700.0,
+              "z_min_mm": 400,
+              "z_max_mm": 2350
+            }
+          ]
+        },
+        {
+          "segment_id": "PA2-R-TRET-KHO-SEG-02",
+          "cad_side_tag": "AXIS_B_PARTY",
+          "boundary_kind": "SOLID_WALL",
+          "wall_id": "PA2-W-TRET-AXIS-B-PARTY",
+          "is_blind_party_wall": true,
+          "start_xy_mm": [
+            6000,
+            4850
+          ],
+          "end_xy_mm": [
+            7450,
+            4850
+          ],
+          "length_mm": 1450.0,
+          "left_to_right_unit_xy": [
+            1.0,
+            0.0
+          ],
+          "inward_normal_xy": [
+            0.0,
+            -1.0
+          ],
+          "elements_left_to_right": []
+        },
+        {
+          "segment_id": "PA2-R-TRET-KHO-SEG-03",
+          "cad_side_tag": "PARTITION",
+          "boundary_kind": "SOLID_WALL",
+          "wall_id": "PA2-W-TRET-KHO-EAST",
+          "is_blind_party_wall": false,
+          "start_xy_mm": [
+            7450,
+            4850
+          ],
+          "end_xy_mm": [
+            7450,
+            4050
+          ],
+          "length_mm": 800.0,
+          "left_to_right_unit_xy": [
+            0.0,
+            -1.0
+          ],
+          "inward_normal_xy": [
+            -1.0,
+            -0.0
+          ],
+          "elements_left_to_right": []
+        },
+        {
+          "segment_id": "PA2-R-TRET-KHO-SEG-04",
+          "cad_side_tag": "PARTITION",
+          "boundary_kind": "SOLID_WALL",
+          "wall_id": "PA2-W-TRET-KHO-SOUTH",
+          "is_blind_party_wall": false,
+          "start_xy_mm": [
+            7450,
+            4050
+          ],
+          "end_xy_mm": [
+            6000,
+            4050
+          ],
+          "length_mm": 1450.0,
+          "left_to_right_unit_xy": [
+            -1.0,
+            0.0
+          ],
+          "inward_normal_xy": [
+            0.0,
+            1.0
+          ],
+          "elements_left_to_right": []
+        }
+      ]
+    },
+    "PA2-R-TRET-BEP-AN": {
+      "name_vi": "K.V Bếp - Ăn",
+      "local_floor_z_mm": 400,
+      "perimeter_segments_clockwise": [
+        {
+          "segment_id": "PA2-R-TRET-BEP-AN-SEG-01",
+          "cad_side_tag": "PARTITION",
+          "boundary_kind": "SOLID_WALL",
+          "wall_id": "PA2-W-TRET-PN1-CURVED",
+          "is_blind_party_wall": false,
+          "start_xy_mm": [
+            4500,
+            200
+          ],
+          "end_xy_mm": [
+            4500,
+            4850
+          ],
+          "length_mm": 4650.0,
+          "left_to_right_unit_xy": [
+            0.0,
+            1.0
+          ],
+          "inward_normal_xy": [
+            1.0,
+            -0.0
+          ],
+          "elements_left_to_right": [
+            {
+              "ref_id": "PA2-TRET-BEP-FRIDGE-01",
+              "kind": "ASSET",
+              "offset_start_mm": 2350.0,
+              "offset_end_mm": 3250.0,
+              "z_min_mm": 400,
+              "z_max_mm": 2180
+            },
+            {
+              "ref_id": "PA2-TRET-BEP-COUNTER-W",
+              "kind": "ASSET",
+              "offset_start_mm": 10.0,
+              "offset_end_mm": 2290.0,
+              "z_min_mm": 400,
+              "z_max_mm": 2900
+            }
+          ]
+        },
+        {
+          "segment_id": "PA2-R-TRET-BEP-AN-SEG-02",
+          "cad_side_tag": "AXIS_B_PARTY",
+          "boundary_kind": "SOLID_WALL",
+          "wall_id": "PA2-W-TRET-AXIS-B-PARTY",
+          "is_blind_party_wall": true,
+          "start_xy_mm": [
+            4500,
+            4850
+          ],
+          "end_xy_mm": [
+            5900,
+            4850
+          ],
+          "length_mm": 1400.0,
+          "left_to_right_unit_xy": [
+            1.0,
+            0.0
+          ],
+          "inward_normal_xy": [
+            0.0,
+            -1.0
+          ],
+          "elements_left_to_right": []
+        },
+        {
+          "segment_id": "PA2-R-TRET-BEP-AN-SEG-03",
+          "cad_side_tag": "PARTITION",
+          "boundary_kind": "SOLID_WALL",
+          "wall_id": "PA2-W-TRET-KHO-WEST",
+          "is_blind_party_wall": false,
+          "start_xy_mm": [
+            5900,
+            4850
+          ],
+          "end_xy_mm": [
+            5900,
+            3950
+          ],
+          "length_mm": 900.0,
+          "left_to_right_unit_xy": [
+            0.0,
+            -1.0
+          ],
+          "inward_normal_xy": [
+            -1.0,
+            -0.0
+          ],
+          "elements_left_to_right": [
+            {
+              "ref_id": "PA2-OP-TRET-KHO-DOOR",
+              "kind": "OPENING",
+              "offset_start_mm": 100.0,
+              "offset_end_mm": 800.0,
+              "z_min_mm": 400,
+              "z_max_mm": 2350
+            }
+          ]
+        },
+        {
+          "segment_id": "PA2-R-TRET-BEP-AN-SEG-04",
+          "cad_side_tag": "PARTITION",
+          "boundary_kind": "SOLID_WALL",
+          "wall_id": "PA2-W-TRET-KHO-SOUTH",
+          "is_blind_party_wall": false,
+          "start_xy_mm": [
+            5900,
+            3950
+          ],
+          "end_xy_mm": [
+            7550,
+            3950
+          ],
+          "length_mm": 1650.0,
+          "left_to_right_unit_xy": [
+            1.0,
+            0.0
+          ],
+          "inward_normal_xy": [
+            0.0,
+            -1.0
+          ],
+          "elements_left_to_right": []
+        },
+        {
+          "segment_id": "PA2-R-TRET-BEP-AN-SEG-05",
+          "cad_side_tag": "PARTITION",
+          "boundary_kind": "SOLID_WALL",
+          "wall_id": "PA2-W-TRET-KHO-EAST",
+          "is_blind_party_wall": false,
+          "start_xy_mm": [
+            7550,
+            3950
+          ],
+          "end_xy_mm": [
+            7550,
+            4850
+          ],
+          "length_mm": 900.0,
+          "left_to_right_unit_xy": [
+            0.0,
+            1.0
+          ],
+          "inward_normal_xy": [
+            1.0,
+            -0.0
+          ],
+          "elements_left_to_right": []
+        },
+        {
+          "segment_id": "PA2-R-TRET-BEP-AN-SEG-06",
+          "cad_side_tag": "AXIS_B_PARTY",
+          "boundary_kind": "SOLID_WALL",
+          "wall_id": "PA2-W-TRET-AXIS-B-PARTY",
+          "is_blind_party_wall": true,
+          "start_xy_mm": [
+            7550,
+            4850
+          ],
+          "end_xy_mm": [
+            9300,
+            4850
+          ],
+          "length_mm": 1750.0,
+          "left_to_right_unit_xy": [
+            1.0,
+            0.0
+          ],
+          "inward_normal_xy": [
+            0.0,
+            -1.0
+          ],
+          "elements_left_to_right": []
+        },
+        {
+          "segment_id": "PA2-R-TRET-BEP-AN-SEG-07",
+          "cad_side_tag": "PARTITION",
+          "boundary_kind": "SOLID_WALL",
+          "wall_id": "PA2-W-TRET-AXIS-2-ALTAR",
+          "is_blind_party_wall": false,
+          "start_xy_mm": [
+            9300,
+            4850
+          ],
+          "end_xy_mm": [
+            9300,
+            3350
+          ],
+          "length_mm": 1500.0,
+          "left_to_right_unit_xy": [
+            0.0,
+            -1.0
+          ],
+          "inward_normal_xy": [
+            -1.0,
+            -0.0
+          ],
+          "elements_left_to_right": []
+        },
+        {
+          "segment_id": "PA2-R-TRET-BEP-AN-SEG-08",
+          "cad_side_tag": "PARTITION",
+          "boundary_kind": "SOLID_WALL",
+          "wall_id": "PA2-W-TRET-AXIS-2-ALTAR",
+          "is_blind_party_wall": false,
+          "start_xy_mm": [
+            9300,
+            3350
+          ],
+          "end_xy_mm": [
+            9400,
+            3350
+          ],
+          "length_mm": 100.0,
+          "left_to_right_unit_xy": [
+            1.0,
+            0.0
+          ],
+          "inward_normal_xy": [
+            0.0,
+            -1.0
+          ],
+          "elements_left_to_right": []
+        },
+        {
+          "segment_id": "PA2-R-TRET-BEP-AN-SEG-09",
+          "cad_side_tag": "OPEN_ZONE_DIVIDER",
+          "boundary_kind": "VIRTUAL_OPEN_BOUNDARY",
+          "wall_id": null,
+          "is_blind_party_wall": false,
+          "start_xy_mm": [
+            9400,
+            3350
+          ],
+          "end_xy_mm": [
+            9400,
+            200
+          ],
+          "length_mm": 3150.0,
+          "left_to_right_unit_xy": [
+            0.0,
+            -1.0
+          ],
+          "inward_normal_xy": [
+            -1.0,
+            -0.0
+          ],
+          "elements_left_to_right": []
+        },
+        {
+          "segment_id": "PA2-R-TRET-BEP-AN-SEG-10",
+          "cad_side_tag": "AXIS_A_PARTY",
+          "boundary_kind": "SOLID_WALL",
+          "wall_id": "PA2-W-TRET-AXIS-A-PARTY",
+          "is_blind_party_wall": true,
+          "start_xy_mm": [
+            9400,
+            200
+          ],
+          "end_xy_mm": [
+            4500,
+            200
+          ],
+          "length_mm": 4900.0,
+          "left_to_right_unit_xy": [
+            -1.0,
+            0.0
+          ],
+          "inward_normal_xy": [
+            0.0,
+            1.0
+          ],
+          "elements_left_to_right": [
+            {
+              "ref_id": "PA2-TRET-BEP-COUNTER-S",
+              "kind": "ASSET",
+              "offset_start_mm": 1250.0,
+              "offset_end_mm": 4270.0,
+              "z_min_mm": 400,
+              "z_max_mm": 2900
+            }
+          ]
+        }
+      ]
+    },
+    "PA2-R-TRET-PHONG-KHACH": {
+      "name_vi": "Phòng Khách",
+      "local_floor_z_mm": 400,
+      "perimeter_segments_clockwise": [
+        {
+          "segment_id": "PA2-R-TRET-PHONG-KHACH-SEG-01",
+          "cad_side_tag": "PARTITION",
+          "boundary_kind": "SOLID_WALL",
+          "wall_id": null,
+          "is_blind_party_wall": false,
+          "start_xy_mm": [
+            9400,
+            200
+          ],
+          "end_xy_mm": [
+            9400,
+            4850
+          ],
+          "length_mm": 4650.0,
+          "left_to_right_unit_xy": [
+            0.0,
+            1.0
+          ],
+          "inward_normal_xy": [
+            1.0,
+            -0.0
+          ],
+          "elements_left_to_right": []
+        },
+        {
+          "segment_id": "PA2-R-TRET-PHONG-KHACH-SEG-02",
+          "cad_side_tag": "AXIS_B_PARTY",
+          "boundary_kind": "SOLID_WALL",
+          "wall_id": "PA2-W-TRET-AXIS-B-PARTY",
+          "is_blind_party_wall": true,
+          "start_xy_mm": [
+            9400,
+            4850
+          ],
+          "end_xy_mm": [
+            13800,
+            4850
+          ],
+          "length_mm": 4400.0,
+          "left_to_right_unit_xy": [
+            1.0,
+            0.0
+          ],
+          "inward_normal_xy": [
+            0.0,
+            -1.0
+          ],
+          "elements_left_to_right": [
+            {
+              "ref_id": "PA2-TRET-PK-TV-01",
+              "kind": "ASSET",
+              "offset_start_mm": 800.0,
+              "offset_end_mm": 3950.0,
+              "z_min_mm": 400,
+              "z_max_mm": 3300
+            }
+          ]
+        },
+        {
+          "segment_id": "PA2-R-TRET-PHONG-KHACH-SEG-03",
+          "cad_side_tag": "FRONT_FACADE",
+          "boundary_kind": "SOLID_WALL",
+          "wall_id": "PA2-W-TRET-AXIS-1-FRONT",
+          "is_blind_party_wall": false,
+          "start_xy_mm": [
+            13800,
+            4850
+          ],
+          "end_xy_mm": [
+            13800,
+            200
+          ],
+          "length_mm": 4650.0,
+          "left_to_right_unit_xy": [
+            0.0,
+            -1.0
+          ],
+          "inward_normal_xy": [
+            -1.0,
+            -0.0
+          ],
+          "elements_left_to_right": [
+            {
+              "ref_id": "PA2-OP-TRET-MAIN-DOOR",
+              "kind": "OPENING",
+              "offset_start_mm": 620.0,
+              "offset_end_mm": 4030.0,
+              "z_min_mm": 400,
+              "z_max_mm": 3200
+            },
+            {
+              "ref_id": "PA2-TRET-PK-CURTAIN-N",
+              "kind": "ASSET",
+              "offset_start_mm": 10.0,
+              "offset_end_mm": 620.0,
+              "z_min_mm": 400,
+              "z_max_mm": 3000
+            },
+            {
+              "ref_id": "PA2-TRET-PK-CURTAIN-S",
+              "kind": "ASSET",
+              "offset_start_mm": 4030.0,
+              "offset_end_mm": 4640.0,
+              "z_min_mm": 400,
+              "z_max_mm": 3000
+            }
+          ]
+        },
+        {
+          "segment_id": "PA2-R-TRET-PHONG-KHACH-SEG-04",
+          "cad_side_tag": "AXIS_A_PARTY",
+          "boundary_kind": "SOLID_WALL",
+          "wall_id": "PA2-W-TRET-AXIS-A-PARTY",
+          "is_blind_party_wall": true,
+          "start_xy_mm": [
+            13800,
+            200
+          ],
+          "end_xy_mm": [
+            9400,
+            200
+          ],
+          "length_mm": 4400.0,
+          "left_to_right_unit_xy": [
+            -1.0,
+            0.0
+          ],
+          "inward_normal_xy": [
+            0.0,
+            1.0
+          ],
+          "elements_left_to_right": [
+            {
+              "ref_id": "PA2-TRET-PK-SOFA-01",
+              "kind": "ASSET",
+              "offset_start_mm": 200.0,
+              "offset_end_mm": 4150.0,
+              "z_min_mm": 400,
+              "z_max_mm": 1180
+            }
+          ]
+        }
+      ]
+    },
+    "PA2-R-TRET-HIEN": {
+      "name_vi": "Hiên",
+      "local_floor_z_mm": 350,
+      "perimeter_segments_clockwise": [
+        {
+          "segment_id": "PA2-R-TRET-HIEN-SEG-01",
+          "cad_side_tag": "FRONT_FACADE",
+          "boundary_kind": "SOLID_WALL",
+          "wall_id": "PA2-W-TRET-AXIS-1-FRONT",
+          "is_blind_party_wall": false,
+          "start_xy_mm": [
+            14000,
+            200
+          ],
+          "end_xy_mm": [
+            14000,
+            4850
+          ],
+          "length_mm": 4650.0,
+          "left_to_right_unit_xy": [
+            0.0,
+            1.0
+          ],
+          "inward_normal_xy": [
+            1.0,
+            -0.0
+          ],
+          "elements_left_to_right": [
+            {
+              "ref_id": "PA2-OP-TRET-MAIN-DOOR",
+              "kind": "OPENING",
+              "offset_start_mm": 620.0,
+              "offset_end_mm": 4030.0,
+              "z_min_mm": 400,
+              "z_max_mm": 3200
+            }
+          ]
+        },
+        {
+          "segment_id": "PA2-R-TRET-HIEN-SEG-02",
+          "cad_side_tag": "AXIS_B_PARTY",
+          "boundary_kind": "SOLID_WALL",
+          "wall_id": null,
+          "is_blind_party_wall": true,
+          "start_xy_mm": [
+            14000,
+            4850
+          ],
+          "end_xy_mm": [
+            15200,
+            4850
+          ],
+          "length_mm": 1200.0,
+          "left_to_right_unit_xy": [
+            1.0,
+            0.0
+          ],
+          "inward_normal_xy": [
+            0.0,
+            -1.0
+          ],
+          "elements_left_to_right": []
+        },
+        {
+          "segment_id": "PA2-R-TRET-HIEN-SEG-03",
+          "cad_side_tag": "OPEN_ZONE_DIVIDER",
+          "boundary_kind": "VIRTUAL_OPEN_BOUNDARY",
+          "wall_id": null,
+          "is_blind_party_wall": false,
+          "start_xy_mm": [
+            15200,
+            4850
+          ],
+          "end_xy_mm": [
+            15200,
+            200
+          ],
+          "length_mm": 4650.0,
+          "left_to_right_unit_xy": [
+            0.0,
+            -1.0
+          ],
+          "inward_normal_xy": [
+            -1.0,
+            -0.0
+          ],
+          "elements_left_to_right": []
+        },
+        {
+          "segment_id": "PA2-R-TRET-HIEN-SEG-04",
+          "cad_side_tag": "AXIS_A_PARTY",
+          "boundary_kind": "SOLID_WALL",
+          "wall_id": null,
+          "is_blind_party_wall": true,
+          "start_xy_mm": [
+            15200,
+            200
+          ],
+          "end_xy_mm": [
+            14000,
+            200
+          ],
+          "length_mm": 1200.0,
+          "left_to_right_unit_xy": [
+            -1.0,
+            0.0
+          ],
+          "inward_normal_xy": [
+            0.0,
+            1.0
+          ],
+          "elements_left_to_right": []
+        }
+      ]
+    },
+    "PA2-R-TRET-SAN-TRUOC": {
+      "name_vi": "Sân Trước",
+      "local_floor_z_mm": 50,
+      "perimeter_segments_clockwise": [
+        {
+          "segment_id": "PA2-R-TRET-SAN-TRUOC-SEG-01",
+          "cad_side_tag": "OPEN_ZONE_DIVIDER",
+          "boundary_kind": "VIRTUAL_OPEN_BOUNDARY",
+          "wall_id": null,
+          "is_blind_party_wall": false,
+          "start_xy_mm": [
+            15200,
+            200
+          ],
+          "end_xy_mm": [
+            15200,
+            4850
+          ],
+          "length_mm": 4650.0,
+          "left_to_right_unit_xy": [
+            0.0,
+            1.0
+          ],
+          "inward_normal_xy": [
+            1.0,
+            -0.0
+          ],
+          "elements_left_to_right": []
+        },
+        {
+          "segment_id": "PA2-R-TRET-SAN-TRUOC-SEG-02",
+          "cad_side_tag": "AXIS_B_PARTY",
+          "boundary_kind": "SOLID_WALL",
+          "wall_id": null,
+          "is_blind_party_wall": true,
+          "start_xy_mm": [
+            15200,
+            4850
+          ],
+          "end_xy_mm": [
+            25130,
+            4850
+          ],
+          "length_mm": 9930.0,
+          "left_to_right_unit_xy": [
+            1.0,
+            0.0
+          ],
+          "inward_normal_xy": [
+            0.0,
+            -1.0
+          ],
+          "elements_left_to_right": []
+        },
+        {
+          "segment_id": "PA2-R-TRET-SAN-TRUOC-SEG-03",
+          "cad_side_tag": "FRONT_FACADE",
+          "boundary_kind": "FENCE_GATE",
+          "wall_id": "PA2-W-TRET-SANT-GATE-LINE",
+          "is_blind_party_wall": false,
+          "start_xy_mm": [
+            25130,
+            4850
+          ],
+          "end_xy_mm": [
+            25130,
+            200
+          ],
+          "length_mm": 4650.0,
+          "left_to_right_unit_xy": [
+            0.0,
+            -1.0
+          ],
+          "inward_normal_xy": [
+            -1.0,
+            -0.0
+          ],
+          "elements_left_to_right": [
+            {
+              "ref_id": "PA2-OP-TRET-FRONT-GATE",
+              "kind": "OPENING",
+              "offset_start_mm": 1110.0,
+              "offset_end_mm": 4190.0,
+              "z_min_mm": 50,
+              "z_max_mm": 2250
+            }
+          ]
+        },
+        {
+          "segment_id": "PA2-R-TRET-SAN-TRUOC-SEG-04",
+          "cad_side_tag": "AXIS_A_PARTY",
+          "boundary_kind": "SOLID_WALL",
+          "wall_id": null,
+          "is_blind_party_wall": true,
+          "start_xy_mm": [
+            25130,
+            200
+          ],
+          "end_xy_mm": [
+            15200,
+            200
+          ],
+          "length_mm": 9930.0,
+          "left_to_right_unit_xy": [
+            -1.0,
+            0.0
+          ],
+          "inward_normal_xy": [
+            0.0,
+            1.0
+          ],
+          "elements_left_to_right": []
+        }
+      ]
+    }
+  },
+  "sightline_matrix": [
+    {
+      "from_room_id": "PA2-R-TRET-PHONG-KHACH",
+      "to_room_id": "PA2-R-TRET-BEP-AN",
+      "via_id": "OPEN_PLAN_AXIS_2",
+      "via_kind": "VIRTUAL_OPEN_BOUNDARY",
+      "is_passable_sightline": true,
+      "visible_target_assets": [
+        "PA2-TRET-BEP-DINING-01",
+        "PA2-TRET-BEP-COUNTER-S",
+        "PA2-TRET-BEP-PLANTER-01",
+        "PA2-TRET-STAIR-RAIL-01"
+      ],
+      "occlusion_note": "Fully open south of X=9400 Y=200..3350; Axis 2 partition blocks only Y=3350..4850 behind tu tho."
+    },
+    {
+      "from_room_id": "PA2-R-TRET-PHONG-KHACH",
+      "to_room_id": "PA2-R-TRET-HIEN",
+      "via_id": "PA2-OP-TRET-MAIN-DOOR",
+      "via_kind": "OPENING",
+      "is_passable_sightline": true,
+      "visible_target_assets": [
+        "PA2-TRET-SANT-SEDAN-01",
+        "PA2-TRET-SANT-PERGOLA-01"
+      ],
+      "occlusion_note": "3410mm 4-panel glass door folded open outward east onto Hien."
+    },
+    {
+      "from_room_id": "PA2-R-TRET-BEP-AN",
+      "to_room_id": "PA2-R-TRET-HANH-LANG",
+      "via_id": "OPEN_CORRIDOR_AXIS_3",
+      "via_kind": "VIRTUAL_OPEN_BOUNDARY",
+      "is_passable_sightline": true,
+      "visible_target_assets": [],
+      "occlusion_note": "1100mm corridor opens directly west from stair/kitchen bay past rounded PN 1 NE corner."
+    },
+    {
+      "from_room_id": "PA2-R-TRET-HANH-LANG",
+      "to_room_id": "PA2-R-TRET-SAN-SAU",
+      "via_id": "PA2-OP-TRET-HALL-REAR-DOOR",
+      "via_kind": "OPENING",
+      "is_passable_sightline": true,
+      "visible_target_assets": [
+        "PA2-TRET-SANSAU-PLANT-01"
+      ],
+      "occlusion_note": "800mm rear door opens outward west onto San Sau."
+    },
+    {
+      "from_room_id": "PA2-R-TRET-SAN-SAU",
+      "to_room_id": "PA2-R-TRET-WC1",
+      "via_id": "PA2-OP-TRET-WC1-ARCH",
+      "via_kind": "OPENING",
+      "is_passable_sightline": true,
+      "visible_target_assets": [
+        "PA2-TRET-WC1-LAVABO-01"
+      ],
+      "occlusion_note": "Open central vanity bay connects directly to San Sau; side cubicles open inward via 700mm doors."
+    }
+  ],
+  "vertical_couplings": [
+    {
+      "coupling_id": "PA2-VC-TRET-STAIR",
+      "kind": "STAIR",
+      "other_floor_id": "lau_1",
+      "slab_opening_polygon_xy_mm": [
+        [
+          4500,
+          3450
+        ],
+        [
+          9300,
+          3450
+        ],
+        [
+          9300,
+          4850
+        ],
+        [
+          4500,
+          4850
+        ]
+      ],
+      "roof_skylight_cover_polygon_xy_mm": null,
+      "daylight_and_visual_note": "U-shaped 21-riser stair ascends from NE corner of K.V Bep-An up to Lau 1 Hanh lang."
+    },
+    {
+      "coupling_id": "PA2-VC-TRET-SOUTH-VOID",
+      "kind": "THONG_TANG",
+      "other_floor_id": "lau_1",
+      "slab_opening_polygon_xy_mm": [
+        [
+          8300,
+          200
+        ],
+        [
+          9300,
+          200
+        ],
+        [
+          9300,
+          2150
+        ],
+        [
+          8300,
+          2150
+        ]
+      ],
+      "roof_skylight_cover_polygon_xy_mm": null,
+      "daylight_and_visual_note": "South thong tang brings skylight directly down onto the SE kitchen planter box."
+    },
+    {
+      "coupling_id": "PA2-VC-TRET-REAR-VOID",
+      "kind": "GIENG_TROI",
+      "other_floor_id": "lau_1",
+      "slab_opening_polygon_xy_mm": [
+        [
+          -3160,
+          2600
+        ],
+        [
+          -1100,
+          2600
+        ],
+        [
+          -1100,
+          4850
+        ],
+        [
+          -3000,
+          4850
+        ]
+      ],
+      "roof_skylight_cover_polygon_xy_mm": null,
+      "daylight_and_visual_note": "Open sky cutout behind Axis 4 above San Sau planter and stepping stones."
+    }
+  ]
+}

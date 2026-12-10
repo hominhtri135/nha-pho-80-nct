@@ -1,0 +1,298 @@
+{
+  "schema_version": "2.0.0",
+  "option_id": "PA1",
+  "floor_id": "tang_mai",
+  "default_floor_cote_mm": 7800,
+  "rooms_local_cotes_mm": {
+    "PA1-R-MAI-ROOF-DECK": 7800
+  },
+  "room_elevation_maps": {
+    "PA1-R-MAI-ROOF-DECK": {
+      "room_name_vi": "SÂN THƯỢNG / TẦNG MÁI",
+      "local_floor_z_mm": 7800,
+      "perimeter_segments_clockwise": [
+        {
+          "segment_id": "PA1-R-MAI-ROOF-DECK-SEG-01",
+          "cad_side_tag": "PARTITION",
+          "boundary_kind": "VIRTUAL_OPEN_BOUNDARY",
+          "wall_id": null,
+          "is_blind_party_wall": false,
+          "start_xy_mm": [
+            0,
+            1150
+          ],
+          "end_xy_mm": [
+            -850,
+            1150
+          ],
+          "length_mm": 850.0,
+          "left_to_right_unit_xy": [
+            -1.0,
+            0.0
+          ],
+          "inward_normal_xy": [
+            -0.0,
+            -1.0
+          ],
+          "elements_left_to_right": []
+        },
+        {
+          "segment_id": "PA1-R-MAI-ROOF-DECK-SEG-02",
+          "cad_side_tag": "REAR_BOUNDARY",
+          "boundary_kind": "PARTIAL_WALL",
+          "wall_id": "PA1-W-MAI-REAR-PARAPET",
+          "is_blind_party_wall": false,
+          "start_xy_mm": [
+            -850,
+            1150
+          ],
+          "end_xy_mm": [
+            -850,
+            4850
+          ],
+          "length_mm": 3700.0,
+          "left_to_right_unit_xy": [
+            0.0,
+            1.0
+          ],
+          "inward_normal_xy": [
+            -1.0,
+            0.0
+          ],
+          "elements_left_to_right": []
+        },
+        {
+          "segment_id": "PA1-R-MAI-ROOF-DECK-SEG-03",
+          "cad_side_tag": "AXIS_B_PARTY",
+          "boundary_kind": "SOLID_WALL",
+          "wall_id": "PA1-W-MAI-AXIS-B-PARAPET",
+          "is_blind_party_wall": true,
+          "start_xy_mm": [
+            -850,
+            4850
+          ],
+          "end_xy_mm": [
+            14850,
+            4850
+          ],
+          "length_mm": 15700.0,
+          "left_to_right_unit_xy": [
+            1.0,
+            0.0
+          ],
+          "inward_normal_xy": [
+            -0.0,
+            1.0
+          ],
+          "elements_left_to_right": []
+        },
+        {
+          "segment_id": "PA1-R-MAI-ROOF-DECK-SEG-04",
+          "cad_side_tag": "PARTITION",
+          "boundary_kind": "VIRTUAL_OPEN_BOUNDARY",
+          "wall_id": null,
+          "is_blind_party_wall": false,
+          "start_xy_mm": [
+            14850,
+            4850
+          ],
+          "end_xy_mm": [
+            14850,
+            3700
+          ],
+          "length_mm": 1150.0,
+          "left_to_right_unit_xy": [
+            0.0,
+            -1.0
+          ],
+          "inward_normal_xy": [
+            1.0,
+            0.0
+          ],
+          "elements_left_to_right": []
+        },
+        {
+          "segment_id": "PA1-R-MAI-ROOF-DECK-SEG-05",
+          "cad_side_tag": "PARTITION",
+          "boundary_kind": "VIRTUAL_OPEN_BOUNDARY",
+          "wall_id": null,
+          "is_blind_party_wall": false,
+          "start_xy_mm": [
+            14850,
+            3700
+          ],
+          "end_xy_mm": [
+            16000,
+            3700
+          ],
+          "length_mm": 1150.0,
+          "left_to_right_unit_xy": [
+            1.0,
+            0.0
+          ],
+          "inward_normal_xy": [
+            -0.0,
+            1.0
+          ],
+          "elements_left_to_right": []
+        },
+        {
+          "segment_id": "PA1-R-MAI-ROOF-DECK-SEG-06",
+          "cad_side_tag": "FRONT_FACADE",
+          "boundary_kind": "PARTIAL_WALL",
+          "wall_id": "PA1-W-MAI-FRONT-PARAPET",
+          "is_blind_party_wall": false,
+          "start_xy_mm": [
+            16000,
+            3700
+          ],
+          "end_xy_mm": [
+            16000,
+            200
+          ],
+          "length_mm": 3500.0,
+          "left_to_right_unit_xy": [
+            0.0,
+            -1.0
+          ],
+          "inward_normal_xy": [
+            1.0,
+            0.0
+          ],
+          "elements_left_to_right": []
+        },
+        {
+          "segment_id": "PA1-R-MAI-ROOF-DECK-SEG-07",
+          "cad_side_tag": "AXIS_A_PARTY",
+          "boundary_kind": "SOLID_WALL",
+          "wall_id": "PA1-W-MAI-AXIS-A-PARAPET",
+          "is_blind_party_wall": true,
+          "start_xy_mm": [
+            16000,
+            200
+          ],
+          "end_xy_mm": [
+            0,
+            200
+          ],
+          "length_mm": 16000.0,
+          "left_to_right_unit_xy": [
+            -1.0,
+            0.0
+          ],
+          "inward_normal_xy": [
+            -0.0,
+            -1.0
+          ],
+          "elements_left_to_right": []
+        },
+        {
+          "segment_id": "PA1-R-MAI-ROOF-DECK-SEG-08",
+          "cad_side_tag": "PARTITION",
+          "boundary_kind": "VIRTUAL_OPEN_BOUNDARY",
+          "wall_id": null,
+          "is_blind_party_wall": false,
+          "start_xy_mm": [
+            0,
+            200
+          ],
+          "end_xy_mm": [
+            0,
+            1150
+          ],
+          "length_mm": 950.0,
+          "left_to_right_unit_xy": [
+            0.0,
+            1.0
+          ],
+          "inward_normal_xy": [
+            -1.0,
+            0.0
+          ],
+          "elements_left_to_right": []
+        }
+      ]
+    }
+  },
+  "sightline_matrix": [
+    {
+      "from_room_id": "PA1-R-MAI-ROOF-DECK",
+      "to_room_id": "PA1-R-LAU1-THONG-TANG",
+      "via_id": "PA1-VOID-THONG-TANG",
+      "via_kind": "VOID",
+      "is_passable_sightline": true,
+      "visible_target_assets": [
+        "PA1-MAI-SKYLIGHT-01"
+      ],
+      "occlusion_note": "Louvered glass skylight crowning Thong Tang shaft."
+    }
+  ],
+  "vertical_couplings": [
+    {
+      "coupling_id": "PA1-VC-MAI-SKYLIGHT",
+      "kind": "SKYLIGHT",
+      "other_floor_id": "lau_1",
+      "slab_opening_polygon_xy_mm": [
+        [
+          4200,
+          200
+        ],
+        [
+          5200,
+          200
+        ],
+        [
+          5200,
+          2000
+        ],
+        [
+          4200,
+          2000
+        ]
+      ],
+      "roof_skylight_cover_polygon_xy_mm": [
+        [
+          3800,
+          210
+        ],
+        [
+          6200,
+          210
+        ],
+        [
+          6200,
+          2300
+        ],
+        [
+          3800,
+          2300
+        ]
+      ],
+      "daylight_and_visual_note": "Overhanging skylight covers Thong Tang slab opening below."
+    },
+    {
+      "coupling_id": "PA1-VC-MAI-NE-VOID",
+      "kind": "ROOF_VOID",
+      "other_floor_id": "lau_1",
+      "slab_opening_polygon_xy_mm": [
+        [
+          15000,
+          3850
+        ],
+        [
+          16000,
+          3850
+        ],
+        [
+          16000,
+          4850
+        ],
+        [
+          15000,
+          4850
+        ]
+      ],
+      "daylight_and_visual_note": "Open sky cutout over Lau 1 front NE balcony shrub planter."
+    }
+  ]
+}

@@ -1,0 +1,1530 @@
+{
+  "schema_version": "2.0.0",
+  "option_id": "PA2",
+  "floor_id": "lau_1",
+  "default_floor_cote_mm": 4200,
+  "rooms_local_cotes_mm": {
+    "PA2-R-LAU1-REAR-ROOF-VOID": 3900,
+    "PA2-R-LAU1-PN2": 4200,
+    "PA2-R-LAU1-HANH-LANG": 4200,
+    "PA2-R-LAU1-WC2": 4200,
+    "PA2-R-LAU1-GIAT-SAY": 4200,
+    "PA2-R-LAU1-THONG-TANG-NAM": 4200,
+    "PA2-R-LAU1-PN3": 4200,
+    "PA2-R-LAU1-BCONG": 4200
+  },
+  "room_elevation_maps": {
+    "PA2-R-LAU1-REAR-ROOF-VOID": {
+      "name_vi": "Mái WC 1 / Mái Che / Thông Tầng Sau",
+      "local_floor_z_mm": 3900,
+      "perimeter_segments_clockwise": [
+        {
+          "segment_id": "PA2-R-LAU1-REAR-ROOF-VOID-SEG-01",
+          "cad_side_tag": "SKEWED_EDGE",
+          "boundary_kind": "SOLID_WALL",
+          "wall_id": null,
+          "is_blind_party_wall": false,
+          "start_xy_mm": [
+            -3435.1,
+            200
+          ],
+          "end_xy_mm": [
+            -3017.9,
+            4850
+          ],
+          "length_mm": 4668.7,
+          "left_to_right_unit_xy": [
+            0.0894,
+            0.996
+          ],
+          "inward_normal_xy": [
+            0.996,
+            -0.0894
+          ],
+          "elements_left_to_right": []
+        },
+        {
+          "segment_id": "PA2-R-LAU1-REAR-ROOF-VOID-SEG-02",
+          "cad_side_tag": "AXIS_B_PARTY",
+          "boundary_kind": "VIRTUAL_OPEN_BOUNDARY",
+          "wall_id": null,
+          "is_blind_party_wall": false,
+          "start_xy_mm": [
+            -3017.9,
+            4850
+          ],
+          "end_xy_mm": [
+            0,
+            4850
+          ],
+          "length_mm": 3017.9,
+          "left_to_right_unit_xy": [
+            1.0,
+            0.0
+          ],
+          "inward_normal_xy": [
+            0.0,
+            -1.0
+          ],
+          "elements_left_to_right": []
+        },
+        {
+          "segment_id": "PA2-R-LAU1-REAR-ROOF-VOID-SEG-03",
+          "cad_side_tag": "REAR_BOUNDARY",
+          "boundary_kind": "SOLID_WALL",
+          "wall_id": "PA2-W-LAU1-AXIS-4-REAR",
+          "is_blind_party_wall": false,
+          "start_xy_mm": [
+            0,
+            4850
+          ],
+          "end_xy_mm": [
+            0,
+            200
+          ],
+          "length_mm": 4650.0,
+          "left_to_right_unit_xy": [
+            0.0,
+            -1.0
+          ],
+          "inward_normal_xy": [
+            -1.0,
+            -0.0
+          ],
+          "elements_left_to_right": [
+            {
+              "ref_id": "PA2-OP-LAU1-PN2-WIN-S",
+              "kind": "OPENING",
+              "offset_start_mm": 1890.0,
+              "offset_end_mm": 3140.0,
+              "z_min_mm": 5000,
+              "z_max_mm": 6600
+            },
+            {
+              "ref_id": "PA2-OP-LAU1-PN2-WIN-N",
+              "kind": "OPENING",
+              "offset_start_mm": 405.0,
+              "offset_end_mm": 1185.0,
+              "z_min_mm": 5000,
+              "z_max_mm": 6600
+            }
+          ]
+        },
+        {
+          "segment_id": "PA2-R-LAU1-REAR-ROOF-VOID-SEG-04",
+          "cad_side_tag": "AXIS_A_PARTY",
+          "boundary_kind": "VIRTUAL_OPEN_BOUNDARY",
+          "wall_id": null,
+          "is_blind_party_wall": false,
+          "start_xy_mm": [
+            0,
+            200
+          ],
+          "end_xy_mm": [
+            -3435.1,
+            200
+          ],
+          "length_mm": 3435.1,
+          "left_to_right_unit_xy": [
+            -1.0,
+            0.0
+          ],
+          "inward_normal_xy": [
+            0.0,
+            1.0
+          ],
+          "elements_left_to_right": []
+        }
+      ]
+    },
+    "PA2-R-LAU1-PN2": {
+      "name_vi": "Phòng Ngủ 2",
+      "local_floor_z_mm": 4200,
+      "perimeter_segments_clockwise": [
+        {
+          "segment_id": "PA2-R-LAU1-PN2-SEG-01",
+          "cad_side_tag": "REAR_BOUNDARY",
+          "boundary_kind": "SOLID_WALL",
+          "wall_id": "PA2-W-LAU1-AXIS-4-REAR",
+          "is_blind_party_wall": false,
+          "start_xy_mm": [
+            200,
+            200
+          ],
+          "end_xy_mm": [
+            200,
+            4850
+          ],
+          "length_mm": 4650.0,
+          "left_to_right_unit_xy": [
+            0.0,
+            1.0
+          ],
+          "inward_normal_xy": [
+            1.0,
+            -0.0
+          ],
+          "elements_left_to_right": [
+            {
+              "ref_id": "PA2-OP-LAU1-PN2-WIN-S",
+              "kind": "OPENING",
+              "offset_start_mm": 1510.0,
+              "offset_end_mm": 2760.0,
+              "z_min_mm": 5000,
+              "z_max_mm": 6600
+            },
+            {
+              "ref_id": "PA2-OP-LAU1-PN2-WIN-N",
+              "kind": "OPENING",
+              "offset_start_mm": 3465.0,
+              "offset_end_mm": 4245.0,
+              "z_min_mm": 5000,
+              "z_max_mm": 6600
+            },
+            {
+              "ref_id": "PA2-LAU1-PN2-CURTAIN-S",
+              "kind": "ASSET",
+              "offset_start_mm": 1450.0,
+              "offset_end_mm": 2850.0,
+              "z_min_mm": 4200,
+              "z_max_mm": 6800
+            },
+            {
+              "ref_id": "PA2-LAU1-PN2-CURTAIN-N",
+              "kind": "ASSET",
+              "offset_start_mm": 3400.0,
+              "offset_end_mm": 4300.0,
+              "z_min_mm": 4200,
+              "z_max_mm": 6800
+            }
+          ]
+        },
+        {
+          "segment_id": "PA2-R-LAU1-PN2-SEG-02",
+          "cad_side_tag": "AXIS_B_PARTY",
+          "boundary_kind": "SOLID_WALL",
+          "wall_id": "PA2-W-LAU1-AXIS-B-PARTY",
+          "is_blind_party_wall": true,
+          "start_xy_mm": [
+            200,
+            4850
+          ],
+          "end_xy_mm": [
+            4400,
+            4850
+          ],
+          "length_mm": 4200.0,
+          "left_to_right_unit_xy": [
+            1.0,
+            0.0
+          ],
+          "inward_normal_xy": [
+            0.0,
+            -1.0
+          ],
+          "elements_left_to_right": [
+            {
+              "ref_id": "PA2-LAU1-PN2-WARDROBE-NE",
+              "kind": "ASSET",
+              "offset_start_mm": 2900.0,
+              "offset_end_mm": 4180.0,
+              "z_min_mm": 4200,
+              "z_max_mm": 6900
+            },
+            {
+              "ref_id": "PA2-LAU1-PN2-KETV-01",
+              "kind": "ASSET",
+              "offset_start_mm": 400.0,
+              "offset_end_mm": 2600.0,
+              "z_min_mm": 4200,
+              "z_max_mm": 5800
+            }
+          ]
+        },
+        {
+          "segment_id": "PA2-R-LAU1-PN2-SEG-03",
+          "cad_side_tag": "PARTITION",
+          "boundary_kind": "SOLID_WALL",
+          "wall_id": "PA2-W-LAU1-PN2-EAST",
+          "is_blind_party_wall": false,
+          "start_xy_mm": [
+            4400,
+            4850
+          ],
+          "end_xy_mm": [
+            4400,
+            200
+          ],
+          "length_mm": 4650.0,
+          "left_to_right_unit_xy": [
+            0.0,
+            -1.0
+          ],
+          "inward_normal_xy": [
+            -1.0,
+            -0.0
+          ],
+          "elements_left_to_right": [
+            {
+              "ref_id": "PA2-OP-LAU1-PN2-DOOR",
+              "kind": "OPENING",
+              "offset_start_mm": 1600.0,
+              "offset_end_mm": 2400.0,
+              "z_min_mm": 4200,
+              "z_max_mm": 6400
+            },
+            {
+              "ref_id": "PA2-LAU1-PN2-WARDROBE-SE",
+              "kind": "ASSET",
+              "offset_start_mm": 2500.0,
+              "offset_end_mm": 4640.0,
+              "z_min_mm": 4200,
+              "z_max_mm": 6900
+            }
+          ]
+        },
+        {
+          "segment_id": "PA2-R-LAU1-PN2-SEG-04",
+          "cad_side_tag": "AXIS_A_PARTY",
+          "boundary_kind": "SOLID_WALL",
+          "wall_id": "PA2-W-LAU1-AXIS-A-PARTY-W",
+          "is_blind_party_wall": true,
+          "start_xy_mm": [
+            4400,
+            200
+          ],
+          "end_xy_mm": [
+            200,
+            200
+          ],
+          "length_mm": 4200.0,
+          "left_to_right_unit_xy": [
+            -1.0,
+            0.0
+          ],
+          "inward_normal_xy": [
+            0.0,
+            1.0
+          ],
+          "elements_left_to_right": [
+            {
+              "ref_id": "PA2-LAU1-PN2-BED-01",
+              "kind": "ASSET",
+              "offset_start_mm": 1550.0,
+              "offset_end_mm": 3400.0,
+              "z_min_mm": 4200,
+              "z_max_mm": 5250
+            },
+            {
+              "ref_id": "PA2-LAU1-PN2-TAB-01",
+              "kind": "ASSET",
+              "offset_start_mm": 3470.0,
+              "offset_end_mm": 4020.0,
+              "z_min_mm": 4200,
+              "z_max_mm": 4720
+            },
+            {
+              "ref_id": "PA2-LAU1-PN2-TAB-02",
+              "kind": "ASSET",
+              "offset_start_mm": 930.0,
+              "offset_end_mm": 1480.0,
+              "z_min_mm": 4200,
+              "z_max_mm": 4720
+            }
+          ]
+        }
+      ]
+    },
+    "PA2-R-LAU1-HANH-LANG": {
+      "name_vi": "Hành Lang & Cầu Thang (Lầu 1)",
+      "local_floor_z_mm": 4200,
+      "perimeter_segments_clockwise": [
+        {
+          "segment_id": "PA2-R-LAU1-HANH-LANG-SEG-01",
+          "cad_side_tag": "PARTITION",
+          "boundary_kind": "SOLID_WALL",
+          "wall_id": "PA2-W-LAU1-PN2-EAST",
+          "is_blind_party_wall": false,
+          "start_xy_mm": [
+            4500,
+            2250
+          ],
+          "end_xy_mm": [
+            4500,
+            4850
+          ],
+          "length_mm": 2600.0,
+          "left_to_right_unit_xy": [
+            0.0,
+            1.0
+          ],
+          "inward_normal_xy": [
+            1.0,
+            -0.0
+          ],
+          "elements_left_to_right": [
+            {
+              "ref_id": "PA2-OP-LAU1-PN2-DOOR",
+              "kind": "OPENING",
+              "offset_start_mm": 200.0,
+              "offset_end_mm": 1000.0,
+              "z_min_mm": 4200,
+              "z_max_mm": 6400
+            }
+          ]
+        },
+        {
+          "segment_id": "PA2-R-LAU1-HANH-LANG-SEG-02",
+          "cad_side_tag": "AXIS_B_PARTY",
+          "boundary_kind": "SOLID_WALL",
+          "wall_id": "PA2-W-LAU1-AXIS-B-PARTY",
+          "is_blind_party_wall": true,
+          "start_xy_mm": [
+            4500,
+            4850
+          ],
+          "end_xy_mm": [
+            9300,
+            4850
+          ],
+          "length_mm": 4800.0,
+          "left_to_right_unit_xy": [
+            1.0,
+            0.0
+          ],
+          "inward_normal_xy": [
+            0.0,
+            -1.0
+          ],
+          "elements_left_to_right": []
+        },
+        {
+          "segment_id": "PA2-R-LAU1-HANH-LANG-SEG-03",
+          "cad_side_tag": "PARTITION",
+          "boundary_kind": "SOLID_WALL",
+          "wall_id": "PA2-W-LAU1-PN3-WEST",
+          "is_blind_party_wall": false,
+          "start_xy_mm": [
+            9300,
+            4850
+          ],
+          "end_xy_mm": [
+            9300,
+            2250
+          ],
+          "length_mm": 2600.0,
+          "left_to_right_unit_xy": [
+            0.0,
+            -1.0
+          ],
+          "inward_normal_xy": [
+            -1.0,
+            -0.0
+          ],
+          "elements_left_to_right": [
+            {
+              "ref_id": "PA2-OP-LAU1-PN3-DOOR",
+              "kind": "OPENING",
+              "offset_start_mm": 1600.0,
+              "offset_end_mm": 2400.0,
+              "z_min_mm": 4200,
+              "z_max_mm": 6400
+            }
+          ]
+        },
+        {
+          "segment_id": "PA2-R-LAU1-HANH-LANG-SEG-04",
+          "cad_side_tag": "PARTITION",
+          "boundary_kind": "SOLID_WALL",
+          "wall_id": "PA2-W-LAU1-WC2-NORTH",
+          "is_blind_party_wall": false,
+          "start_xy_mm": [
+            9300,
+            2250
+          ],
+          "end_xy_mm": [
+            4500,
+            2250
+          ],
+          "length_mm": 4800.0,
+          "left_to_right_unit_xy": [
+            -1.0,
+            0.0
+          ],
+          "inward_normal_xy": [
+            0.0,
+            1.0
+          ],
+          "elements_left_to_right": [
+            {
+              "ref_id": "PA2-OP-LAU1-WC2-DOOR",
+              "kind": "OPENING",
+              "offset_start_mm": 2750.0,
+              "offset_end_mm": 3450.0,
+              "z_min_mm": 4200,
+              "z_max_mm": 6300
+            }
+          ]
+        }
+      ]
+    },
+    "PA2-R-LAU1-WC2": {
+      "name_vi": "WC 2 (Lầu 1)",
+      "local_floor_z_mm": 4200,
+      "perimeter_segments_clockwise": [
+        {
+          "segment_id": "PA2-R-LAU1-WC2-SEG-01",
+          "cad_side_tag": "PARTITION",
+          "boundary_kind": "SOLID_WALL",
+          "wall_id": "PA2-W-LAU1-WC2-SHAFT",
+          "is_blind_party_wall": false,
+          "start_xy_mm": [
+            4750,
+            200
+          ],
+          "end_xy_mm": [
+            4750,
+            610
+          ],
+          "length_mm": 410.0,
+          "left_to_right_unit_xy": [
+            0.0,
+            1.0
+          ],
+          "inward_normal_xy": [
+            1.0,
+            -0.0
+          ],
+          "elements_left_to_right": []
+        },
+        {
+          "segment_id": "PA2-R-LAU1-WC2-SEG-02",
+          "cad_side_tag": "PARTITION",
+          "boundary_kind": "SOLID_WALL",
+          "wall_id": "PA2-W-LAU1-WC2-SHAFT",
+          "is_blind_party_wall": false,
+          "start_xy_mm": [
+            4750,
+            610
+          ],
+          "end_xy_mm": [
+            4500,
+            610
+          ],
+          "length_mm": 250.0,
+          "left_to_right_unit_xy": [
+            -1.0,
+            0.0
+          ],
+          "inward_normal_xy": [
+            0.0,
+            1.0
+          ],
+          "elements_left_to_right": []
+        },
+        {
+          "segment_id": "PA2-R-LAU1-WC2-SEG-03",
+          "cad_side_tag": "PARTITION",
+          "boundary_kind": "SOLID_WALL",
+          "wall_id": "PA2-W-LAU1-PN2-EAST",
+          "is_blind_party_wall": false,
+          "start_xy_mm": [
+            4500,
+            610
+          ],
+          "end_xy_mm": [
+            4500,
+            2150
+          ],
+          "length_mm": 1540.0,
+          "left_to_right_unit_xy": [
+            0.0,
+            1.0
+          ],
+          "inward_normal_xy": [
+            1.0,
+            -0.0
+          ],
+          "elements_left_to_right": [
+            {
+              "ref_id": "PA2-LAU1-WC2-SHOWER-01",
+              "kind": "ASSET",
+              "offset_start_mm": 490.0,
+              "offset_end_mm": 1520.0,
+              "z_min_mm": 4200,
+              "z_max_mm": 6300
+            }
+          ]
+        },
+        {
+          "segment_id": "PA2-R-LAU1-WC2-SEG-04",
+          "cad_side_tag": "PARTITION",
+          "boundary_kind": "SOLID_WALL",
+          "wall_id": "PA2-W-LAU1-WC2-NORTH",
+          "is_blind_party_wall": false,
+          "start_xy_mm": [
+            4500,
+            2150
+          ],
+          "end_xy_mm": [
+            6700,
+            2150
+          ],
+          "length_mm": 2200.0,
+          "left_to_right_unit_xy": [
+            1.0,
+            0.0
+          ],
+          "inward_normal_xy": [
+            0.0,
+            -1.0
+          ],
+          "elements_left_to_right": [
+            {
+              "ref_id": "PA2-OP-LAU1-WC2-DOOR",
+              "kind": "OPENING",
+              "offset_start_mm": 1350.0,
+              "offset_end_mm": 2050.0,
+              "z_min_mm": 4200,
+              "z_max_mm": 6300
+            }
+          ]
+        },
+        {
+          "segment_id": "PA2-R-LAU1-WC2-SEG-05",
+          "cad_side_tag": "PARTITION",
+          "boundary_kind": "SOLID_WALL",
+          "wall_id": "PA2-W-LAU1-WC2-EAST",
+          "is_blind_party_wall": false,
+          "start_xy_mm": [
+            6700,
+            2150
+          ],
+          "end_xy_mm": [
+            6700,
+            200
+          ],
+          "length_mm": 1950.0,
+          "left_to_right_unit_xy": [
+            0.0,
+            -1.0
+          ],
+          "inward_normal_xy": [
+            -1.0,
+            -0.0
+          ],
+          "elements_left_to_right": [
+            {
+              "ref_id": "PA2-OP-LAU1-WC2-EAST-WIN",
+              "kind": "OPENING",
+              "offset_start_mm": 870.0,
+              "offset_end_mm": 1380.0,
+              "z_min_mm": 5850,
+              "z_max_mm": 6400
+            }
+          ]
+        },
+        {
+          "segment_id": "PA2-R-LAU1-WC2-SEG-06",
+          "cad_side_tag": "AXIS_A_PARTY",
+          "boundary_kind": "SOLID_WALL",
+          "wall_id": "PA2-W-LAU1-AXIS-A-PARTY-E",
+          "is_blind_party_wall": true,
+          "start_xy_mm": [
+            6700,
+            200
+          ],
+          "end_xy_mm": [
+            5650,
+            200
+          ],
+          "length_mm": 1050.0,
+          "left_to_right_unit_xy": [
+            -1.0,
+            0.0
+          ],
+          "inward_normal_xy": [
+            0.0,
+            1.0
+          ],
+          "elements_left_to_right": [
+            {
+              "ref_id": "PA2-LAU1-WC2-LAVABO-01",
+              "kind": "ASSET",
+              "offset_start_mm": 20.0,
+              "offset_end_mm": 950.0,
+              "z_min_mm": 4200,
+              "z_max_mm": 5850
+            }
+          ]
+        },
+        {
+          "segment_id": "PA2-R-LAU1-WC2-SEG-07",
+          "cad_side_tag": "PARTITION",
+          "boundary_kind": "SOLID_WALL",
+          "wall_id": "PA2-W-LAU1-AXIS-A-PARTY-E",
+          "is_blind_party_wall": true,
+          "start_xy_mm": [
+            5650,
+            200
+          ],
+          "end_xy_mm": [
+            5650,
+            100
+          ],
+          "length_mm": 100.0,
+          "left_to_right_unit_xy": [
+            0.0,
+            -1.0
+          ],
+          "inward_normal_xy": [
+            -1.0,
+            -0.0
+          ],
+          "elements_left_to_right": []
+        },
+        {
+          "segment_id": "PA2-R-LAU1-WC2-SEG-08",
+          "cad_side_tag": "AXIS_A_PARTY",
+          "boundary_kind": "SOLID_WALL",
+          "wall_id": "PA2-W-LAU1-AXIS-A-PARTY-NICHE",
+          "is_blind_party_wall": true,
+          "start_xy_mm": [
+            5650,
+            100
+          ],
+          "end_xy_mm": [
+            4900,
+            100
+          ],
+          "length_mm": 750.0,
+          "left_to_right_unit_xy": [
+            -1.0,
+            0.0
+          ],
+          "inward_normal_xy": [
+            0.0,
+            1.0
+          ],
+          "elements_left_to_right": [
+            {
+              "ref_id": "PA2-LAU1-WC2-TOILET-01",
+              "kind": "ASSET",
+              "offset_start_mm": 20.0,
+              "offset_end_mm": 730.0,
+              "z_min_mm": 4200,
+              "z_max_mm": 4970
+            }
+          ]
+        },
+        {
+          "segment_id": "PA2-R-LAU1-WC2-SEG-09",
+          "cad_side_tag": "PARTITION",
+          "boundary_kind": "SOLID_WALL",
+          "wall_id": "PA2-W-LAU1-AXIS-A-PARTY-W",
+          "is_blind_party_wall": true,
+          "start_xy_mm": [
+            4900,
+            100
+          ],
+          "end_xy_mm": [
+            4900,
+            200
+          ],
+          "length_mm": 100.0,
+          "left_to_right_unit_xy": [
+            0.0,
+            1.0
+          ],
+          "inward_normal_xy": [
+            1.0,
+            -0.0
+          ],
+          "elements_left_to_right": []
+        },
+        {
+          "segment_id": "PA2-R-LAU1-WC2-SEG-10",
+          "cad_side_tag": "AXIS_A_PARTY",
+          "boundary_kind": "SOLID_WALL",
+          "wall_id": "PA2-W-LAU1-AXIS-A-PARTY-W",
+          "is_blind_party_wall": true,
+          "start_xy_mm": [
+            4900,
+            200
+          ],
+          "end_xy_mm": [
+            4750,
+            200
+          ],
+          "length_mm": 150.0,
+          "left_to_right_unit_xy": [
+            -1.0,
+            0.0
+          ],
+          "inward_normal_xy": [
+            0.0,
+            1.0
+          ],
+          "elements_left_to_right": []
+        }
+      ]
+    },
+    "PA2-R-LAU1-GIAT-SAY": {
+      "name_vi": "Giặt Sấy (Lầu 1)",
+      "local_floor_z_mm": 4200,
+      "perimeter_segments_clockwise": [
+        {
+          "segment_id": "PA2-R-LAU1-GIAT-SAY-SEG-01",
+          "cad_side_tag": "PARTITION",
+          "boundary_kind": "SOLID_WALL",
+          "wall_id": "PA2-W-LAU1-WC2-EAST",
+          "is_blind_party_wall": false,
+          "start_xy_mm": [
+            6800,
+            200
+          ],
+          "end_xy_mm": [
+            6800,
+            2250
+          ],
+          "length_mm": 2050.0,
+          "left_to_right_unit_xy": [
+            0.0,
+            1.0
+          ],
+          "inward_normal_xy": [
+            1.0,
+            -0.0
+          ],
+          "elements_left_to_right": [
+            {
+              "ref_id": "PA2-OP-LAU1-WC2-EAST-WIN",
+              "kind": "OPENING",
+              "offset_start_mm": 570.0,
+              "offset_end_mm": 1080.0,
+              "z_min_mm": 5850,
+              "z_max_mm": 6400
+            }
+          ]
+        },
+        {
+          "segment_id": "PA2-R-LAU1-GIAT-SAY-SEG-02",
+          "cad_side_tag": "OPEN_ZONE_DIVIDER",
+          "boundary_kind": "VIRTUAL_OPEN_BOUNDARY",
+          "wall_id": null,
+          "is_blind_party_wall": false,
+          "start_xy_mm": [
+            6800,
+            2250
+          ],
+          "end_xy_mm": [
+            8250,
+            2250
+          ],
+          "length_mm": 1450.0,
+          "left_to_right_unit_xy": [
+            1.0,
+            0.0
+          ],
+          "inward_normal_xy": [
+            0.0,
+            -1.0
+          ],
+          "elements_left_to_right": []
+        },
+        {
+          "segment_id": "PA2-R-LAU1-GIAT-SAY-SEG-03",
+          "cad_side_tag": "OPEN_ZONE_DIVIDER",
+          "boundary_kind": "RAIL_BALUSTRADE",
+          "wall_id": null,
+          "is_blind_party_wall": false,
+          "start_xy_mm": [
+            8250,
+            2250
+          ],
+          "end_xy_mm": [
+            8250,
+            200
+          ],
+          "length_mm": 2050.0,
+          "left_to_right_unit_xy": [
+            0.0,
+            -1.0
+          ],
+          "inward_normal_xy": [
+            -1.0,
+            -0.0
+          ],
+          "elements_left_to_right": []
+        },
+        {
+          "segment_id": "PA2-R-LAU1-GIAT-SAY-SEG-04",
+          "cad_side_tag": "AXIS_A_PARTY",
+          "boundary_kind": "SOLID_WALL",
+          "wall_id": "PA2-W-LAU1-AXIS-A-PARTY-E",
+          "is_blind_party_wall": true,
+          "start_xy_mm": [
+            8250,
+            200
+          ],
+          "end_xy_mm": [
+            6800,
+            200
+          ],
+          "length_mm": 1450.0,
+          "left_to_right_unit_xy": [
+            -1.0,
+            0.0
+          ],
+          "inward_normal_xy": [
+            0.0,
+            1.0
+          ],
+          "elements_left_to_right": [
+            {
+              "ref_id": "PA2-LAU1-GIATSAY-01",
+              "kind": "ASSET",
+              "offset_start_mm": 400.0,
+              "offset_end_mm": 1100.0,
+              "z_min_mm": 4200,
+              "z_max_mm": 5050
+            }
+          ]
+        }
+      ]
+    },
+    "PA2-R-LAU1-THONG-TANG-NAM": {
+      "name_vi": "Thông Tầng Nam (Lầu 1)",
+      "local_floor_z_mm": 4200,
+      "perimeter_segments_clockwise": [
+        {
+          "segment_id": "PA2-R-LAU1-THONG-TANG-NAM-SEG-01",
+          "cad_side_tag": "OPEN_ZONE_DIVIDER",
+          "boundary_kind": "RAIL_BALUSTRADE",
+          "wall_id": null,
+          "is_blind_party_wall": false,
+          "start_xy_mm": [
+            8250,
+            200
+          ],
+          "end_xy_mm": [
+            8250,
+            2250
+          ],
+          "length_mm": 2050.0,
+          "left_to_right_unit_xy": [
+            0.0,
+            1.0
+          ],
+          "inward_normal_xy": [
+            1.0,
+            -0.0
+          ],
+          "elements_left_to_right": []
+        },
+        {
+          "segment_id": "PA2-R-LAU1-THONG-TANG-NAM-SEG-02",
+          "cad_side_tag": "OPEN_ZONE_DIVIDER",
+          "boundary_kind": "RAIL_BALUSTRADE",
+          "wall_id": null,
+          "is_blind_party_wall": false,
+          "start_xy_mm": [
+            8250,
+            2250
+          ],
+          "end_xy_mm": [
+            9300,
+            2250
+          ],
+          "length_mm": 1050.0,
+          "left_to_right_unit_xy": [
+            1.0,
+            0.0
+          ],
+          "inward_normal_xy": [
+            0.0,
+            -1.0
+          ],
+          "elements_left_to_right": []
+        },
+        {
+          "segment_id": "PA2-R-LAU1-THONG-TANG-NAM-SEG-03",
+          "cad_side_tag": "PARTITION",
+          "boundary_kind": "SOLID_WALL",
+          "wall_id": "PA2-W-LAU1-PN3-WEST",
+          "is_blind_party_wall": false,
+          "start_xy_mm": [
+            9300,
+            2250
+          ],
+          "end_xy_mm": [
+            9300,
+            200
+          ],
+          "length_mm": 2050.0,
+          "left_to_right_unit_xy": [
+            0.0,
+            -1.0
+          ],
+          "inward_normal_xy": [
+            -1.0,
+            -0.0
+          ],
+          "elements_left_to_right": []
+        },
+        {
+          "segment_id": "PA2-R-LAU1-THONG-TANG-NAM-SEG-04",
+          "cad_side_tag": "AXIS_A_PARTY",
+          "boundary_kind": "SOLID_WALL",
+          "wall_id": "PA2-W-LAU1-AXIS-A-PARTY-E",
+          "is_blind_party_wall": true,
+          "start_xy_mm": [
+            9300,
+            200
+          ],
+          "end_xy_mm": [
+            8250,
+            200
+          ],
+          "length_mm": 1050.0,
+          "left_to_right_unit_xy": [
+            -1.0,
+            0.0
+          ],
+          "inward_normal_xy": [
+            0.0,
+            1.0
+          ],
+          "elements_left_to_right": []
+        }
+      ]
+    },
+    "PA2-R-LAU1-PN3": {
+      "name_vi": "Phòng Ngủ 3",
+      "local_floor_z_mm": 4200,
+      "perimeter_segments_clockwise": [
+        {
+          "segment_id": "PA2-R-LAU1-PN3-SEG-01",
+          "cad_side_tag": "PARTITION",
+          "boundary_kind": "SOLID_WALL",
+          "wall_id": "PA2-W-LAU1-PN3-WEST",
+          "is_blind_party_wall": false,
+          "start_xy_mm": [
+            9400,
+            200
+          ],
+          "end_xy_mm": [
+            9400,
+            4850
+          ],
+          "length_mm": 4650.0,
+          "left_to_right_unit_xy": [
+            0.0,
+            1.0
+          ],
+          "inward_normal_xy": [
+            1.0,
+            -0.0
+          ],
+          "elements_left_to_right": [
+            {
+              "ref_id": "PA2-OP-LAU1-PN3-DOOR",
+              "kind": "OPENING",
+              "offset_start_mm": 2250.0,
+              "offset_end_mm": 3050.0,
+              "z_min_mm": 4200,
+              "z_max_mm": 6400
+            },
+            {
+              "ref_id": "PA2-LAU1-PN3-WARDROBE-SW",
+              "kind": "ASSET",
+              "offset_start_mm": 10.0,
+              "offset_end_mm": 2150.0,
+              "z_min_mm": 4200,
+              "z_max_mm": 6900
+            }
+          ]
+        },
+        {
+          "segment_id": "PA2-R-LAU1-PN3-SEG-02",
+          "cad_side_tag": "AXIS_B_PARTY",
+          "boundary_kind": "SOLID_WALL",
+          "wall_id": "PA2-W-LAU1-AXIS-B-PARTY",
+          "is_blind_party_wall": true,
+          "start_xy_mm": [
+            9400,
+            4850
+          ],
+          "end_xy_mm": [
+            13800,
+            4850
+          ],
+          "length_mm": 4400.0,
+          "left_to_right_unit_xy": [
+            1.0,
+            0.0
+          ],
+          "inward_normal_xy": [
+            0.0,
+            -1.0
+          ],
+          "elements_left_to_right": [
+            {
+              "ref_id": "PA2-LAU1-PN3-WARDROBE-NW",
+              "kind": "ASSET",
+              "offset_start_mm": 10.0,
+              "offset_end_mm": 1400.0,
+              "z_min_mm": 4200,
+              "z_max_mm": 6900
+            },
+            {
+              "ref_id": "PA2-LAU1-PN3-KETV-01",
+              "kind": "ASSET",
+              "offset_start_mm": 1600.0,
+              "offset_end_mm": 4000.0,
+              "z_min_mm": 4200,
+              "z_max_mm": 5800
+            }
+          ]
+        },
+        {
+          "segment_id": "PA2-R-LAU1-PN3-SEG-03",
+          "cad_side_tag": "FRONT_FACADE",
+          "boundary_kind": "SOLID_WALL",
+          "wall_id": "PA2-W-LAU1-AXIS-1-FRONT",
+          "is_blind_party_wall": false,
+          "start_xy_mm": [
+            13800,
+            4850
+          ],
+          "end_xy_mm": [
+            13800,
+            200
+          ],
+          "length_mm": 4650.0,
+          "left_to_right_unit_xy": [
+            0.0,
+            -1.0
+          ],
+          "inward_normal_xy": [
+            -1.0,
+            -0.0
+          ],
+          "elements_left_to_right": [
+            {
+              "ref_id": "PA2-OP-LAU1-PN3-BCONG-DOOR",
+              "kind": "OPENING",
+              "offset_start_mm": 620.0,
+              "offset_end_mm": 4030.0,
+              "z_min_mm": 4200,
+              "z_max_mm": 6800
+            },
+            {
+              "ref_id": "PA2-LAU1-PN3-CURTAIN-N",
+              "kind": "ASSET",
+              "offset_start_mm": 10.0,
+              "offset_end_mm": 620.0,
+              "z_min_mm": 4200,
+              "z_max_mm": 6800
+            },
+            {
+              "ref_id": "PA2-LAU1-PN3-CURTAIN-S",
+              "kind": "ASSET",
+              "offset_start_mm": 4030.0,
+              "offset_end_mm": 4640.0,
+              "z_min_mm": 4200,
+              "z_max_mm": 6800
+            }
+          ]
+        },
+        {
+          "segment_id": "PA2-R-LAU1-PN3-SEG-04",
+          "cad_side_tag": "AXIS_A_PARTY",
+          "boundary_kind": "SOLID_WALL",
+          "wall_id": "PA2-W-LAU1-AXIS-A-PARTY-E",
+          "is_blind_party_wall": true,
+          "start_xy_mm": [
+            13800,
+            200
+          ],
+          "end_xy_mm": [
+            9400,
+            200
+          ],
+          "length_mm": 4400.0,
+          "left_to_right_unit_xy": [
+            -1.0,
+            0.0
+          ],
+          "inward_normal_xy": [
+            0.0,
+            1.0
+          ],
+          "elements_left_to_right": [
+            {
+              "ref_id": "PA2-LAU1-PN3-BED-01",
+              "kind": "ASSET",
+              "offset_start_mm": 1050.0,
+              "offset_end_mm": 2900.0,
+              "z_min_mm": 4200,
+              "z_max_mm": 5250
+            },
+            {
+              "ref_id": "PA2-LAU1-PN3-TAB-01",
+              "kind": "ASSET",
+              "offset_start_mm": 2970.0,
+              "offset_end_mm": 3520.0,
+              "z_min_mm": 4200,
+              "z_max_mm": 4720
+            },
+            {
+              "ref_id": "PA2-LAU1-PN3-TAB-02",
+              "kind": "ASSET",
+              "offset_start_mm": 430.0,
+              "offset_end_mm": 980.0,
+              "z_min_mm": 4200,
+              "z_max_mm": 4720
+            }
+          ]
+        }
+      ]
+    },
+    "PA2-R-LAU1-BCONG": {
+      "name_vi": "Ban Công (Trước Lầu 1)",
+      "local_floor_z_mm": 4200,
+      "perimeter_segments_clockwise": [
+        {
+          "segment_id": "PA2-R-LAU1-BCONG-SEG-01",
+          "cad_side_tag": "FRONT_FACADE",
+          "boundary_kind": "SOLID_WALL",
+          "wall_id": "PA2-W-LAU1-AXIS-1-FRONT",
+          "is_blind_party_wall": false,
+          "start_xy_mm": [
+            14000,
+            200
+          ],
+          "end_xy_mm": [
+            14000,
+            4850
+          ],
+          "length_mm": 4650.0,
+          "left_to_right_unit_xy": [
+            0.0,
+            1.0
+          ],
+          "inward_normal_xy": [
+            1.0,
+            -0.0
+          ],
+          "elements_left_to_right": [
+            {
+              "ref_id": "PA2-OP-LAU1-PN3-BCONG-DOOR",
+              "kind": "OPENING",
+              "offset_start_mm": 620.0,
+              "offset_end_mm": 4030.0,
+              "z_min_mm": 4200,
+              "z_max_mm": 6800
+            }
+          ]
+        },
+        {
+          "segment_id": "PA2-R-LAU1-BCONG-SEG-02",
+          "cad_side_tag": "AXIS_B_PARTY",
+          "boundary_kind": "RAIL_BALUSTRADE",
+          "wall_id": null,
+          "is_blind_party_wall": true,
+          "start_xy_mm": [
+            14000,
+            4850
+          ],
+          "end_xy_mm": [
+            15200,
+            4850
+          ],
+          "length_mm": 1200.0,
+          "left_to_right_unit_xy": [
+            1.0,
+            0.0
+          ],
+          "inward_normal_xy": [
+            0.0,
+            -1.0
+          ],
+          "elements_left_to_right": []
+        },
+        {
+          "segment_id": "PA2-R-LAU1-BCONG-SEG-03",
+          "cad_side_tag": "FRONT_FACADE",
+          "boundary_kind": "RAIL_BALUSTRADE",
+          "wall_id": null,
+          "is_blind_party_wall": false,
+          "start_xy_mm": [
+            15200,
+            4850
+          ],
+          "end_xy_mm": [
+            15200,
+            200
+          ],
+          "length_mm": 4650.0,
+          "left_to_right_unit_xy": [
+            0.0,
+            -1.0
+          ],
+          "inward_normal_xy": [
+            -1.0,
+            -0.0
+          ],
+          "elements_left_to_right": []
+        },
+        {
+          "segment_id": "PA2-R-LAU1-BCONG-SEG-04",
+          "cad_side_tag": "AXIS_A_PARTY",
+          "boundary_kind": "RAIL_BALUSTRADE",
+          "wall_id": null,
+          "is_blind_party_wall": true,
+          "start_xy_mm": [
+            15200,
+            200
+          ],
+          "end_xy_mm": [
+            14000,
+            200
+          ],
+          "length_mm": 1200.0,
+          "left_to_right_unit_xy": [
+            -1.0,
+            0.0
+          ],
+          "inward_normal_xy": [
+            0.0,
+            1.0
+          ],
+          "elements_left_to_right": []
+        }
+      ]
+    }
+  },
+  "sightline_matrix": [
+    {
+      "from_room_id": "PA2-R-LAU1-HANH-LANG",
+      "to_room_id": "PA2-R-LAU1-PN2",
+      "via_id": "PA2-OP-LAU1-PN2-DOOR",
+      "via_kind": "OPENING",
+      "is_passable_sightline": true,
+      "visible_target_assets": [
+        "PA2-LAU1-PN2-BED-01",
+        "PA2-LAU1-PN2-CURTAIN-S"
+      ],
+      "occlusion_note": "800mm door opens inward west into full-width PN 2."
+    },
+    {
+      "from_room_id": "PA2-R-LAU1-HANH-LANG",
+      "to_room_id": "PA2-R-LAU1-PN3",
+      "via_id": "PA2-OP-LAU1-PN3-DOOR",
+      "via_kind": "OPENING",
+      "is_passable_sightline": true,
+      "visible_target_assets": [
+        "PA2-LAU1-PN3-BED-01",
+        "PA2-LAU1-PN3-CURTAIN-S"
+      ],
+      "occlusion_note": "800mm door opens inward east into full-width PN 3."
+    },
+    {
+      "from_room_id": "PA2-R-LAU1-HANH-LANG",
+      "to_room_id": "PA2-R-LAU1-WC2",
+      "via_id": "PA2-OP-LAU1-WC2-DOOR",
+      "via_kind": "OPENING",
+      "is_passable_sightline": true,
+      "visible_target_assets": [
+        "PA2-LAU1-WC2-LAVABO-01",
+        "PA2-LAU1-WC2-SHOWER-01"
+      ],
+      "occlusion_note": "700mm door opens inward south into WC 2."
+    },
+    {
+      "from_room_id": "PA2-R-LAU1-HANH-LANG",
+      "to_room_id": "PA2-R-LAU1-GIAT-SAY",
+      "via_id": "OPEN_LAUNDRY_BAY",
+      "via_kind": "VIRTUAL_OPEN_BOUNDARY",
+      "is_passable_sightline": true,
+      "visible_target_assets": [
+        "PA2-LAU1-GIATSAY-01"
+      ],
+      "occlusion_note": "Open-front laundry alcove between WC 2 and south thong tang."
+    },
+    {
+      "from_room_id": "PA2-R-LAU1-THONG-TANG-NAM",
+      "to_room_id": "PA2-R-TRET-BEP-AN",
+      "via_id": "PA2-VOID-SOUTH-LIGHTWELL",
+      "via_kind": "VOID",
+      "is_passable_sightline": true,
+      "visible_target_assets": [
+        "PA2-TRET-BEP-PLANTER-01",
+        "PA2-TRET-BEP-DINING-01"
+      ],
+      "occlusion_note": "Open vertical shaft connects Lau 1 laundry/hall down to Tret SE kitchen planter."
+    }
+  ],
+  "vertical_couplings": [
+    {
+      "coupling_id": "PA2-VC-LAU1-STAIR",
+      "kind": "STAIR",
+      "other_floor_id": "tret",
+      "slab_opening_polygon_xy_mm": [
+        [
+          4500,
+          3450
+        ],
+        [
+          9300,
+          3450
+        ],
+        [
+          9300,
+          4850
+        ],
+        [
+          4500,
+          4850
+        ]
+      ],
+      "roof_skylight_cover_polygon_xy_mm": null,
+      "daylight_and_visual_note": "U-stair arrives at Lau 1 Hanh lang from Tret."
+    },
+    {
+      "coupling_id": "PA2-VC-LAU1-SOUTH-VOID",
+      "kind": "THONG_TANG",
+      "other_floor_id": "tret",
+      "slab_opening_polygon_xy_mm": [
+        [
+          8300,
+          200
+        ],
+        [
+          9300,
+          200
+        ],
+        [
+          9300,
+          2150
+        ],
+        [
+          8300,
+          2150
+        ]
+      ],
+      "roof_skylight_cover_polygon_xy_mm": null,
+      "daylight_and_visual_note": "Aligned south thong tang void above Tret kitchen planter."
+    },
+    {
+      "coupling_id": "PA2-VC-LAU1-REAR-VOID",
+      "kind": "GIENG_TROI",
+      "other_floor_id": "tret",
+      "slab_opening_polygon_xy_mm": [
+        [
+          -3160,
+          2600
+        ],
+        [
+          -1100,
+          2600
+        ],
+        [
+          -1100,
+          4850
+        ],
+        [
+          -3000,
+          4850
+        ]
+      ],
+      "roof_skylight_cover_polygon_xy_mm": null,
+      "daylight_and_visual_note": "Rear open sky cutout above San Sau."
+    },
+    {
+      "coupling_id": "PA2-VC-LAU1-TO-NORTH-SKYLIGHT",
+      "kind": "SKYLIGHT",
+      "other_floor_id": "tang_mai",
+      "slab_opening_polygon_xy_mm": [
+        [
+          5400,
+          3450
+        ],
+        [
+          8400,
+          3450
+        ],
+        [
+          8400,
+          3950
+        ],
+        [
+          5400,
+          3950
+        ]
+      ],
+      "roof_skylight_cover_polygon_xy_mm": [
+        [
+          5742,
+          3047
+        ],
+        [
+          8058,
+          3047
+        ],
+        [
+          8058,
+          4350
+        ],
+        [
+          5742,
+          4350
+        ]
+      ],
+      "daylight_and_visual_note": "Narrow stair thong tang slot receives morning light from Tang Mai north skylight."
+    },
+    {
+      "coupling_id": "PA2-VC-LAU1-TO-SOUTH-SKYLIGHT",
+      "kind": "SKYLIGHT",
+      "other_floor_id": "tang_mai",
+      "slab_opening_polygon_xy_mm": [
+        [
+          8300,
+          200
+        ],
+        [
+          9300,
+          200
+        ],
+        [
+          9300,
+          2150
+        ],
+        [
+          8300,
+          2150
+        ]
+      ],
+      "roof_skylight_cover_polygon_xy_mm": [
+        [
+          7896,
+          220
+        ],
+        [
+          9712,
+          220
+        ],
+        [
+          9712,
+          2561
+        ],
+        [
+          7896,
+          2561
+        ]
+      ],
+      "daylight_and_visual_note": "South thong tang receives morning light from Tang Mai overhanging south skylight."
+    }
+  ]
+}

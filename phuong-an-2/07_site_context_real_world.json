@@ -1,0 +1,73 @@
+{
+  "schema_version": "2.0.0",
+  "option_id": "PA2",
+  "site_gps": {
+    "lat": 15.12353,
+    "lon": 108.778218,
+    "provenance": {
+      "tag": "SITE_PHOTO_FACT",
+      "source_ref": "references/site_satellite_80nct.jpg"
+    }
+  },
+  "true_compass_mapping": {
+    "plus_x_rear_to_front_azimuth_deg": 77.5,
+    "plus_x_cardinal": "ENE (Nguyen Chi Thanh street)",
+    "minus_x_cardinal": "WSW (open tropical trees & rice fields)",
+    "axis_a_cardinal": "SOUTH",
+    "axis_b_cardinal": "NORTH",
+    "street_skew_deg": 14.69,
+    "provenance": {
+      "tag": "SITE_PHOTO_FACT",
+      "source_ref": "references/site_satellite_80nct.jpg"
+    }
+  },
+  "earthwork_and_grade_lock": {
+    "backfill_directive": "Plot MUST be rendered completely backfilled and level with neighboring South red house (nha mau do) and Nguyen Chi Thanh street curb/apron — NEVER sunken or downward-sloping.",
+    "cad_cote_correlation": "San Truoc +0.050, Hien/San Sau +0.350, Tret +0.400 sit on top of this leveled backfill plane.",
+    "provenance": {
+      "tag": "USER_SITE_REQUIREMENT",
+      "source_ref": "user_brief_2026-12-10:backfill_level_with_red_house"
+    }
+  },
+  "surrounding_context_by_cad_axis": {
+    "AXIS_A_SOUTH": {
+      "neighbor_id": "RED_HOUSE_AXIS_A",
+      "description": "Existing 2-story reddish/terracotta house (nha mau do) with red vertical slatted metal fence/gate, pink-red bougainvillea climbing the front gate pier, and 2F open front terrace under light corrugated metal awning.",
+      "provenance": {
+        "tag": "SITE_PHOTO_FACT",
+        "source_ref": "references/site_streetview_80nct.jpg"
+      }
+    },
+    "AXIS_B_NORTH": {
+      "neighbor_id": "GREEN_HOUSE_AXIS_B",
+      "description": "Existing 2-story pale-green / yellow-green townhouse with solid blind plaster side wall, white/light-grey perforated sliding metal gate, and dense green vine canopy overhead.",
+      "provenance": {
+        "tag": "SITE_PHOTO_FACT",
+        "source_ref": "references/site_streetview_80nct.jpg"
+      }
+    },
+    "FRONT_ENE": {
+      "description": "Two-lane asphalt Duong Nguyen Chi Thanh, concrete sidewalk apron, realistic overhead neighborhood utility wires, greenery across road.",
+      "provenance": {
+        "tag": "SITE_PHOTO_FACT",
+        "source_ref": "references/site_streetview_80nct.jpg"
+      }
+    },
+    "REAR_WSW": {
+      "description": "Open lush tropical banana and palm foliage opening onto expansive green agricultural/rice fields — NO dense urban buildings behind San Sau.",
+      "provenance": {
+        "tag": "SITE_PHOTO_FACT",
+        "source_ref": "references/site_satellite_80nct.jpg"
+      }
+    }
+  },
+  "front_tree_reconciliation": {
+    "streetview_existing_state": "Tall existing 'cay dao' sits near center-south of unbuilt sloping lot next to red house.",
+    "cad_planned_state": "CAD places the San Truoc tree inside a square planter pit at the front NE corner (Axis B side near gate) so the Axis A sedan driveway stays clear.",
+    "directive": "Follow CAD NE corner tree position while matching realistic mature broadleaf foliage scale.",
+    "provenance": {
+      "tag": "CAD_FACT",
+      "source_ref": "PA2:p5:san_truoc_ne_tree"
+    }
+  }
+}

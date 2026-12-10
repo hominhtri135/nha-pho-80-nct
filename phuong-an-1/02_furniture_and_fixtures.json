@@ -1,0 +1,2052 @@
+{
+  "schema_version": "2.0.0",
+  "option_id": "PA1",
+  "assets": [
+    {
+      "asset_id": "PA1-TRET-SANSAU-TEA-01",
+      "floor_id": "tret",
+      "host_room_id": "PA1-R-TRET-SAN-SAU",
+      "host_wall_id": null,
+      "category": "MOVABLE_FURNITURE",
+      "cad_symbol_present": true,
+      "bbox_mm": [
+        -1450,
+        1250,
+        350,
+        -550,
+        2650,
+        1080
+      ],
+      "anchor_center_mm": [
+        -1000,
+        1950,
+        715
+      ],
+      "facing_vector_xy": [
+        1,
+        0
+      ],
+      "sub_item_count": {
+        "table": 1,
+        "chairs": 2
+      },
+      "xy_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA1:p2:san_sau_ban_tra"
+      },
+      "z_provenance": {
+        "tag": "VISUAL_CANON_LOCK",
+        "source_ref": "canon:outdoor_tea_set_san_sau",
+        "customizable_by_homeowner": true
+      },
+      "canon_material_ref": "outdoor_tea_set_san_sau",
+      "frozen_visual_descriptor": "compact round matte-charcoal outdoor bistro tea table with two curved woven chairs on San Sau"
+    },
+    {
+      "asset_id": "PA1-TRET-PN1-BED-01",
+      "floor_id": "tret",
+      "host_room_id": "PA1-R-TRET-PN1",
+      "host_wall_id": "PA1-W-TRET-AXIS-A-PARTY-W",
+      "category": "MOVABLE_FURNITURE",
+      "cad_symbol_present": true,
+      "bbox_mm": [
+        1350,
+        220,
+        400,
+        3200,
+        2270,
+        1450
+      ],
+      "anchor_center_mm": [
+        2275,
+        1245,
+        925
+      ],
+      "facing_vector_xy": [
+        0,
+        1
+      ],
+      "sub_item_count": {
+        "bed": 1
+      },
+      "xy_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA1:p2:pn1_double_bed"
+      },
+      "z_provenance": {
+        "tag": "VISUAL_CANON_LOCK",
+        "source_ref": "canon:bed_2000x1800",
+        "customizable_by_homeowner": true
+      },
+      "canon_material_ref": "bed_2000x1800",
+      "frozen_visual_descriptor": "king-size (2000x1800mm) natural warm oak platform bed with upholstered oatmeal-beige headboard, crisp white cotton sheets, neutral warm-taupe duvet, flanked by two matching oak tab nightstands with warm linen drum lamps"
+    },
+    {
+      "asset_id": "PA1-TRET-PN1-TAB-01",
+      "floor_id": "tret",
+      "host_room_id": "PA1-R-TRET-PN1",
+      "host_wall_id": "PA1-W-TRET-AXIS-A-PARTY-W",
+      "category": "MOVABLE_FURNITURE",
+      "cad_symbol_present": true,
+      "bbox_mm": [
+        780,
+        220,
+        400,
+        1300,
+        620,
+        1020
+      ],
+      "anchor_center_mm": [
+        1040,
+        420,
+        710
+      ],
+      "facing_vector_xy": [
+        0,
+        1
+      ],
+      "sub_item_count": {
+        "nightstand": 1,
+        "lamp": 1
+      },
+      "xy_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA1:p2:pn1_west_tab"
+      },
+      "z_provenance": {
+        "tag": "VISUAL_CANON_LOCK",
+        "source_ref": "canon:bed_2000x1800",
+        "customizable_by_homeowner": true
+      },
+      "canon_material_ref": "bed_2000x1800",
+      "frozen_visual_descriptor": "matching natural warm oak tab nightstand with warm linen drum bedside lamp"
+    },
+    {
+      "asset_id": "PA1-TRET-PN1-TAB-02",
+      "floor_id": "tret",
+      "host_room_id": "PA1-R-TRET-PN1",
+      "host_wall_id": "PA1-W-TRET-AXIS-A-PARTY-W",
+      "category": "MOVABLE_FURNITURE",
+      "cad_symbol_present": true,
+      "bbox_mm": [
+        3250,
+        220,
+        400,
+        3770,
+        620,
+        1020
+      ],
+      "anchor_center_mm": [
+        3510,
+        420,
+        710
+      ],
+      "facing_vector_xy": [
+        0,
+        1
+      ],
+      "sub_item_count": {
+        "nightstand": 1,
+        "lamp": 1
+      },
+      "xy_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA1:p2:pn1_east_tab"
+      },
+      "z_provenance": {
+        "tag": "VISUAL_CANON_LOCK",
+        "source_ref": "canon:bed_2000x1800",
+        "customizable_by_homeowner": true
+      },
+      "canon_material_ref": "bed_2000x1800",
+      "frozen_visual_descriptor": "matching natural warm oak tab nightstand with warm linen drum bedside lamp"
+    },
+    {
+      "asset_id": "PA1-TRET-PN1-WARDROBE-01",
+      "floor_id": "tret",
+      "host_room_id": "PA1-R-TRET-PN1",
+      "host_wall_id": "PA1-W-TRET-PN1-NORTH",
+      "category": "FIXED_MILLWORK",
+      "cad_symbol_present": true,
+      "bbox_mm": [
+        400,
+        3120,
+        400,
+        4050,
+        3680,
+        3100
+      ],
+      "anchor_center_mm": [
+        2225,
+        3400,
+        1750
+      ],
+      "facing_vector_xy": [
+        0,
+        -1
+      ],
+      "sub_item_count": {
+        "wardrobe_sections": 2,
+        "tv_niche": 1
+      },
+      "xy_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA1:p2:pn1_north_tu_do_and_tv"
+      },
+      "z_provenance": {
+        "tag": "VISUAL_CANON_LOCK",
+        "source_ref": "canon:wardrobe_builtin",
+        "customizable_by_homeowner": true
+      },
+      "canon_material_ref": "wardrobe_builtin",
+      "frozen_visual_descriptor": "built-in matte warm off-white (#F0EDE6) and natural warm oak trimmed floor-to-ceiling wardrobe with flush vertical pulls"
+    },
+    {
+      "asset_id": "PA1-TRET-PN1-CURTAIN-S",
+      "floor_id": "tret",
+      "host_room_id": "PA1-R-TRET-PN1",
+      "host_wall_id": "PA1-W-TRET-AXIS-5-REAR",
+      "category": "MOVABLE_FURNITURE",
+      "cad_symbol_present": true,
+      "bbox_mm": [
+        215,
+        230,
+        400,
+        385,
+        700,
+        3000
+      ],
+      "anchor_center_mm": [
+        300,
+        465,
+        1700
+      ],
+      "facing_vector_xy": [
+        1,
+        0
+      ],
+      "sub_item_count": {
+        "curtain_panel": 1
+      },
+      "xy_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA1:p2:pn1_rear_curtain_south"
+      },
+      "z_provenance": {
+        "tag": "VISUAL_CANON_LOCK",
+        "source_ref": "canon:curtains_sheer_taupe",
+        "customizable_by_homeowner": true
+      },
+      "canon_material_ref": "curtains_sheer_taupe",
+      "frozen_visual_descriptor": "ceiling-recessed two-layer floor-length curtains pairing translucent white sheer voile with matte warm-taupe linen blackout drapery"
+    },
+    {
+      "asset_id": "PA1-TRET-PN1-CURTAIN-N",
+      "floor_id": "tret",
+      "host_room_id": "PA1-R-TRET-PN1",
+      "host_wall_id": "PA1-W-TRET-AXIS-5-REAR",
+      "category": "MOVABLE_FURNITURE",
+      "cad_symbol_present": true,
+      "bbox_mm": [
+        215,
+        2960,
+        400,
+        385,
+        3650,
+        3000
+      ],
+      "anchor_center_mm": [
+        300,
+        3305,
+        1700
+      ],
+      "facing_vector_xy": [
+        1,
+        0
+      ],
+      "sub_item_count": {
+        "curtain_panel": 1
+      },
+      "xy_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA1:p2:pn1_rear_curtain_north"
+      },
+      "z_provenance": {
+        "tag": "VISUAL_CANON_LOCK",
+        "source_ref": "canon:curtains_sheer_taupe",
+        "customizable_by_homeowner": true
+      },
+      "canon_material_ref": "curtains_sheer_taupe",
+      "frozen_visual_descriptor": "ceiling-recessed two-layer floor-length curtains pairing translucent white sheer voile with matte warm-taupe linen blackout drapery"
+    },
+    {
+      "asset_id": "PA1-TRET-LW-PLANT-01",
+      "floor_id": "tret",
+      "host_room_id": "PA1-R-TRET-LIGHTWELL",
+      "host_wall_id": null,
+      "category": "VEHICLE_LANDSCAPE",
+      "cad_symbol_present": true,
+      "bbox_mm": [
+        4240,
+        240,
+        400,
+        5160,
+        1940,
+        2100
+      ],
+      "anchor_center_mm": [
+        4700,
+        1090,
+        1250
+      ],
+      "facing_vector_xy": [
+        0,
+        1
+      ],
+      "sub_item_count": {
+        "planter_bed": 1,
+        "plant": 1
+      },
+      "xy_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA1:p2:lightwell_indoor_planter"
+      },
+      "z_provenance": {
+        "tag": "VISUAL_CANON_LOCK",
+        "source_ref": "canon:indoor_planter_curb_height_mm",
+        "customizable_by_homeowner": true
+      },
+      "canon_material_ref": "floor_porch_balcony_rear_yard",
+      "frozen_visual_descriptor": "indoor open-top lightwell planter box edged with a 350mm plaster curb filled with dark gravel and lush leafy tropical indoor foliage"
+    },
+    {
+      "asset_id": "PA1-TRET-HALL-LAVABO-01",
+      "floor_id": "tret",
+      "host_room_id": "PA1-R-TRET-HALL-LAUNDRY",
+      "host_wall_id": "PA1-W-TRET-AXIS-3-WALL",
+      "category": "FIXED_SANITARY",
+      "cad_symbol_present": true,
+      "bbox_mm": [
+        6340,
+        3090,
+        400,
+        6980,
+        3780,
+        1300
+      ],
+      "anchor_center_mm": [
+        6660,
+        3435,
+        850
+      ],
+      "facing_vector_xy": [
+        -1,
+        0
+      ],
+      "sub_item_count": {
+        "vanity_sink": 1
+      },
+      "xy_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA1:p2:tret_hall_lavabo"
+      },
+      "z_provenance": {
+        "tag": "VISUAL_CANON_LOCK",
+        "source_ref": "canon:sanitary_fixtures",
+        "customizable_by_homeowner": true
+      },
+      "canon_material_ref": "sanitary_fixtures",
+      "frozen_visual_descriptor": "wall-hung matte-white porcelain vanity lavabo basin with mirror and matte-black mixer faucet"
+    },
+    {
+      "asset_id": "PA1-TRET-HALL-LAUNDRY-01",
+      "floor_id": "tret",
+      "host_room_id": "PA1-R-TRET-HALL-LAUNDRY",
+      "host_wall_id": "PA1-W-TRET-AXIS-3-WALL",
+      "category": "APPLIANCE",
+      "cad_symbol_present": true,
+      "bbox_mm": [
+        6340,
+        2470,
+        400,
+        6960,
+        3070,
+        1250
+      ],
+      "anchor_center_mm": [
+        6650,
+        2770,
+        825
+      ],
+      "facing_vector_xy": [
+        -1,
+        0
+      ],
+      "sub_item_count": {
+        "washer_dryer": 1
+      },
+      "xy_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA1:p2:tret_giat_say"
+      },
+      "z_provenance": {
+        "tag": "VISUAL_CANON_LOCK",
+        "source_ref": "canon:laundry_giat_say",
+        "customizable_by_homeowner": true
+      },
+      "canon_material_ref": "laundry_giat_say",
+      "frozen_visual_descriptor": "clean matte-white front-loading washer-dryer unit (600x620mm footprint) with dark tinted glass door"
+    },
+    {
+      "asset_id": "PA1-TRET-WC1-TOILET-01",
+      "floor_id": "tret",
+      "host_room_id": "PA1-R-TRET-WC1",
+      "host_wall_id": "PA1-W-TRET-AXIS-3-WALL",
+      "category": "FIXED_SANITARY",
+      "cad_symbol_present": true,
+      "bbox_mm": [
+        6280,
+        1650,
+        400,
+        6980,
+        2100,
+        1180
+      ],
+      "anchor_center_mm": [
+        6630,
+        1875,
+        790
+      ],
+      "facing_vector_xy": [
+        -1,
+        0
+      ],
+      "sub_item_count": {
+        "toilet": 1
+      },
+      "xy_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA1:p2:wc1_toilet"
+      },
+      "z_provenance": {
+        "tag": "VISUAL_CANON_LOCK",
+        "source_ref": "canon:sanitary_fixtures",
+        "customizable_by_homeowner": true
+      },
+      "canon_material_ref": "sanitary_fixtures",
+      "frozen_visual_descriptor": "crisp white glazed ceramic one-piece toilet mounted against the stone-grey tiled wall"
+    },
+    {
+      "asset_id": "PA1-TRET-WC1-SHOWER-01",
+      "floor_id": "tret",
+      "host_room_id": "PA1-R-TRET-WC1",
+      "host_wall_id": "PA1-W-TRET-WC1-SHAFT-W",
+      "category": "FIXED_SANITARY",
+      "cad_symbol_present": true,
+      "bbox_mm": [
+        5850,
+        220,
+        400,
+        6630,
+        1120,
+        2500
+      ],
+      "anchor_center_mm": [
+        6240,
+        670,
+        1450
+      ],
+      "facing_vector_xy": [
+        -1,
+        0
+      ],
+      "sub_item_count": {
+        "shower_set": 1,
+        "glass_screen": 1
+      },
+      "xy_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA1:p2:wc1_shower_sen"
+      },
+      "z_provenance": {
+        "tag": "VISUAL_CANON_LOCK",
+        "source_ref": "canon:sanitary_fixtures",
+        "customizable_by_homeowner": true
+      },
+      "canon_material_ref": "sanitary_fixtures",
+      "frozen_visual_descriptor": "matte-black thermostatic rain shower enclosure with frameless clear tempered glass splash screen"
+    },
+    {
+      "asset_id": "PA1-TRET-KITCHEN-PURIFIER-01",
+      "floor_id": "tret",
+      "host_room_id": "PA1-R-TRET-BEP-AN",
+      "host_wall_id": "PA1-W-TRET-AXIS-3-WALL",
+      "category": "APPLIANCE",
+      "cad_symbol_present": true,
+      "bbox_mm": [
+        7120,
+        3220,
+        400,
+        7480,
+        3680,
+        1450
+      ],
+      "anchor_center_mm": [
+        7300,
+        3450,
+        925
+      ],
+      "facing_vector_xy": [
+        1,
+        0
+      ],
+      "sub_item_count": {
+        "water_purifier": 1
+      },
+      "xy_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA1:p2:kitchen_loc_nuoc"
+      },
+      "z_provenance": {
+        "tag": "VISUAL_CANON_LOCK",
+        "source_ref": "canon:water_purifier",
+        "customizable_by_homeowner": true
+      },
+      "canon_material_ref": "water_purifier",
+      "frozen_visual_descriptor": "slim white-and-silver upright RO drinking water purifier (320x400x1050mm)"
+    },
+    {
+      "asset_id": "PA1-TRET-KITCHEN-FRIDGE-01",
+      "floor_id": "tret",
+      "host_room_id": "PA1-R-TRET-BEP-AN",
+      "host_wall_id": "PA1-W-TRET-AXIS-3-WALL",
+      "category": "APPLIANCE",
+      "cad_symbol_present": true,
+      "bbox_mm": [
+        7120,
+        2220,
+        400,
+        7740,
+        3140,
+        2180
+      ],
+      "anchor_center_mm": [
+        7430,
+        2680,
+        1290
+      ],
+      "facing_vector_xy": [
+        1,
+        0
+      ],
+      "sub_item_count": {
+        "fridge": 1
+      },
+      "xy_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA1:p2:kitchen_tu_lanh"
+      },
+      "z_provenance": {
+        "tag": "VISUAL_CANON_LOCK",
+        "source_ref": "canon:fridge_double_door",
+        "customizable_by_homeowner": true
+      },
+      "canon_material_ref": "fridge_double_door",
+      "frozen_visual_descriptor": "matte brushed-silver side-by-side double-door refrigerator (900x700x1780mm)"
+    },
+    {
+      "asset_id": "PA1-TRET-KITCHEN-SINK-01",
+      "floor_id": "tret",
+      "host_room_id": "PA1-R-TRET-BEP-AN",
+      "host_wall_id": "PA1-W-TRET-AXIS-3-WALL",
+      "category": "FIXED_MILLWORK",
+      "cad_symbol_present": true,
+      "bbox_mm": [
+        7120,
+        820,
+        400,
+        7720,
+        2150,
+        1260
+      ],
+      "anchor_center_mm": [
+        7420,
+        1485,
+        830
+      ],
+      "facing_vector_xy": [
+        1,
+        0
+      ],
+      "sub_item_count": {
+        "sink_counter": 1
+      },
+      "xy_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA1:p2:kitchen_sink_leg"
+      },
+      "z_provenance": {
+        "tag": "VISUAL_CANON_LOCK",
+        "source_ref": "canon:kitchen_millwork",
+        "customizable_by_homeowner": true
+      },
+      "canon_material_ref": "kitchen_millwork",
+      "frozen_visual_descriptor": "lower cabinets in matte natural warm oak veneer (#B88B58), upper cabinets in matte warm off-white laminate (#F0EDE6), white quartz countertop with subtle grey veining (#F5F4F0), brushed stainless sink"
+    },
+    {
+      "asset_id": "PA1-TRET-KITCHEN-COOK-01",
+      "floor_id": "tret",
+      "host_room_id": "PA1-R-TRET-BEP-AN",
+      "host_wall_id": "PA1-W-TRET-AXIS-A-PARTY-E",
+      "category": "FIXED_MILLWORK",
+      "cad_symbol_present": true,
+      "bbox_mm": [
+        7120,
+        220,
+        400,
+        9750,
+        820,
+        2700
+      ],
+      "anchor_center_mm": [
+        8435,
+        520,
+        1550
+      ],
+      "facing_vector_xy": [
+        0,
+        1
+      ],
+      "sub_item_count": {
+        "dishwasher": 1,
+        "cooktop": 1,
+        "tall_pantry": 1
+      },
+      "xy_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA1:p2:kitchen_cooktop_and_pantry"
+      },
+      "z_provenance": {
+        "tag": "VISUAL_CANON_LOCK",
+        "source_ref": "canon:kitchen_counter_appliances",
+        "customizable_by_homeowner": true
+      },
+      "canon_material_ref": "kitchen_counter_appliances",
+      "frozen_visual_descriptor": "built-in black glass 2-zone induction cooktop, brushed stainless integrated under-counter dishwasher, and single-bowl stainless undermount sink with matte-black gooseneck tap set flush into white quartz countertop"
+    },
+    {
+      "asset_id": "PA1-TRET-DINING-01",
+      "floor_id": "tret",
+      "host_room_id": "PA1-R-TRET-BEP-AN",
+      "host_wall_id": null,
+      "category": "MOVABLE_FURNITURE",
+      "cad_symbol_present": true,
+      "bbox_mm": [
+        7900,
+        1950,
+        400,
+        9500,
+        3450,
+        1250
+      ],
+      "anchor_center_mm": [
+        8700,
+        2700,
+        825
+      ],
+      "facing_vector_xy": [
+        0,
+        1
+      ],
+      "sub_item_count": {
+        "table": 1,
+        "chairs": 6
+      },
+      "xy_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA1:p2:dining_table_6_chairs"
+      },
+      "z_provenance": {
+        "tag": "VISUAL_CANON_LOCK",
+        "source_ref": "canon:dining_set_6_person",
+        "customizable_by_homeowner": true
+      },
+      "canon_material_ref": "dining_set_6_person",
+      "frozen_visual_descriptor": "rectangular warm natural oak dining table (1600x850x750mm) paired with six matching natural oak chairs with light warm-grey fabric seats (three on north side, three on south side)"
+    },
+    {
+      "asset_id": "PA1-TRET-DINING-FAN-01",
+      "floor_id": "tret",
+      "host_room_id": "PA1-R-TRET-BEP-AN",
+      "host_wall_id": null,
+      "category": "APPLIANCE",
+      "cad_symbol_present": true,
+      "bbox_mm": [
+        8040,
+        2040,
+        3580,
+        9360,
+        3360,
+        3900
+      ],
+      "anchor_center_mm": [
+        8700,
+        2700,
+        3740
+      ],
+      "facing_vector_xy": [
+        0,
+        -1
+      ],
+      "sub_item_count": {
+        "ceiling_fan": 1
+      },
+      "xy_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA1:p2:dining_ceiling_fan"
+      },
+      "z_provenance": {
+        "tag": "VISUAL_CANON_LOCK",
+        "source_ref": "canon:ceiling_fan_4blade",
+        "customizable_by_homeowner": true
+      },
+      "canon_material_ref": "ceiling_fan_4blade",
+      "frozen_visual_descriptor": "4-blade modern matte-white and light-oak ceiling fan mounted flush-drop to ceiling"
+    },
+    {
+      "asset_id": "PA1-TRET-LIVING-SOFA-01",
+      "floor_id": "tret",
+      "host_room_id": "PA1-R-TRET-PHONG-KHACH",
+      "host_wall_id": "PA1-W-TRET-AXIS-A-PARTY-E",
+      "category": "MOVABLE_FURNITURE",
+      "cad_symbol_present": true,
+      "bbox_mm": [
+        10000,
+        220,
+        400,
+        14500,
+        1120,
+        1180
+      ],
+      "anchor_center_mm": [
+        12250,
+        670,
+        790
+      ],
+      "facing_vector_xy": [
+        0,
+        1
+      ],
+      "sub_item_count": {
+        "sofa": 1,
+        "cushions": 4
+      },
+      "xy_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA1:p2:living_sofa"
+      },
+      "z_provenance": {
+        "tag": "VISUAL_CANON_LOCK",
+        "source_ref": "canon:sofa_living",
+        "customizable_by_homeowner": true
+      },
+      "canon_material_ref": "sofa_living",
+      "frozen_visual_descriptor": "low-profile contemporary light warm-grey woven fabric sofa (#C8C3BA) with four neutral cream-taupe throw cushions and slim dark oak base legs"
+    },
+    {
+      "asset_id": "PA1-TRET-LIVING-TABLE-01",
+      "floor_id": "tret",
+      "host_room_id": "PA1-R-TRET-PHONG-KHACH",
+      "host_wall_id": null,
+      "category": "MOVABLE_FURNITURE",
+      "cad_symbol_present": true,
+      "bbox_mm": [
+        12150,
+        1550,
+        400,
+        12950,
+        2350,
+        820
+      ],
+      "anchor_center_mm": [
+        12550,
+        1950,
+        610
+      ],
+      "facing_vector_xy": [
+        0,
+        1
+      ],
+      "sub_item_count": {
+        "coffee_table": 1
+      },
+      "xy_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA1:p2:living_coffee_table"
+      },
+      "z_provenance": {
+        "tag": "VISUAL_CANON_LOCK",
+        "source_ref": "canon:coffee_table",
+        "customizable_by_homeowner": true
+      },
+      "canon_material_ref": "coffee_table",
+      "frozen_visual_descriptor": "round warm natural oak top coffee table (800mm diameter, 420mm height) on slim matte-black steel legs"
+    },
+    {
+      "asset_id": "PA1-TRET-LIVING-TV-01",
+      "floor_id": "tret",
+      "host_room_id": "PA1-R-TRET-PHONG-KHACH",
+      "host_wall_id": "PA1-W-TRET-STAIR-TV-WALL",
+      "category": "FIXED_MILLWORK",
+      "cad_symbol_present": true,
+      "bbox_mm": [
+        11200,
+        3470,
+        400,
+        13800,
+        3830,
+        2100
+      ],
+      "anchor_center_mm": [
+        12500,
+        3650,
+        1250
+      ],
+      "facing_vector_xy": [
+        0,
+        -1
+      ],
+      "sub_item_count": {
+        "tv": 1,
+        "console": 1
+      },
+      "xy_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA1:p2:living_ke_tu_and_tv"
+      },
+      "z_provenance": {
+        "tag": "VISUAL_CANON_LOCK",
+        "source_ref": "canon:tv_console_and_tv",
+        "customizable_by_homeowner": true
+      },
+      "canon_material_ref": "tv_console_and_tv",
+      "frozen_visual_descriptor": "floating slim natural oak media shelf (400mm height) beneath a 55-inch ultra-thin matte-black framed wall-mounted LED TV"
+    },
+    {
+      "asset_id": "PA1-TRET-LIVING-FAN-01",
+      "floor_id": "tret",
+      "host_room_id": "PA1-R-TRET-PHONG-KHACH",
+      "host_wall_id": null,
+      "category": "APPLIANCE",
+      "cad_symbol_present": true,
+      "bbox_mm": [
+        11890,
+        1390,
+        3580,
+        13210,
+        2710,
+        3900
+      ],
+      "anchor_center_mm": [
+        12550,
+        2050,
+        3740
+      ],
+      "facing_vector_xy": [
+        0,
+        -1
+      ],
+      "sub_item_count": {
+        "ceiling_fan": 1
+      },
+      "xy_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA1:p2:living_ceiling_fan"
+      },
+      "z_provenance": {
+        "tag": "VISUAL_CANON_LOCK",
+        "source_ref": "canon:ceiling_fan_4blade",
+        "customizable_by_homeowner": true
+      },
+      "canon_material_ref": "ceiling_fan_4blade",
+      "frozen_visual_descriptor": "4-blade modern matte-white and light-oak ceiling fan mounted flush-drop to ceiling"
+    },
+    {
+      "asset_id": "PA1-TRET-LIVING-CURTAIN-S",
+      "floor_id": "tret",
+      "host_room_id": "PA1-R-TRET-PHONG-KHACH",
+      "host_wall_id": "PA1-W-TRET-AXIS-1-FRONT",
+      "category": "MOVABLE_FURNITURE",
+      "cad_symbol_present": true,
+      "bbox_mm": [
+        14580,
+        220,
+        400,
+        14780,
+        540,
+        3200
+      ],
+      "anchor_center_mm": [
+        14680,
+        380,
+        1800
+      ],
+      "facing_vector_xy": [
+        -1,
+        0
+      ],
+      "sub_item_count": {
+        "curtain_panel": 1
+      },
+      "xy_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA1:p2:living_front_curtain_south"
+      },
+      "z_provenance": {
+        "tag": "VISUAL_CANON_LOCK",
+        "source_ref": "canon:curtains_sheer_taupe",
+        "customizable_by_homeowner": true
+      },
+      "canon_material_ref": "curtains_sheer_taupe",
+      "frozen_visual_descriptor": "ceiling-recessed two-layer floor-length curtains pairing translucent white sheer voile with matte warm-taupe linen blackout drapery"
+    },
+    {
+      "asset_id": "PA1-TRET-LIVING-CURTAIN-N",
+      "floor_id": "tret",
+      "host_room_id": "PA1-R-TRET-PHONG-KHACH",
+      "host_wall_id": "PA1-W-TRET-AXIS-1-FRONT",
+      "category": "MOVABLE_FURNITURE",
+      "cad_symbol_present": true,
+      "bbox_mm": [
+        14580,
+        3260,
+        400,
+        14780,
+        3830,
+        3200
+      ],
+      "anchor_center_mm": [
+        14680,
+        3545,
+        1800
+      ],
+      "facing_vector_xy": [
+        -1,
+        0
+      ],
+      "sub_item_count": {
+        "curtain_panel": 1
+      },
+      "xy_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA1:p2:living_front_curtain_north"
+      },
+      "z_provenance": {
+        "tag": "VISUAL_CANON_LOCK",
+        "source_ref": "canon:curtains_sheer_taupe",
+        "customizable_by_homeowner": true
+      },
+      "canon_material_ref": "curtains_sheer_taupe",
+      "frozen_visual_descriptor": "ceiling-recessed two-layer floor-length curtains pairing translucent white sheer voile with matte warm-taupe linen blackout drapery"
+    },
+    {
+      "asset_id": "PA1-TRET-STAIR-01",
+      "floor_id": "tret",
+      "host_room_id": "PA1-R-TRET-STAIRWELL",
+      "host_wall_id": "PA1-W-TRET-AXIS-B-PARTY",
+      "category": "STAIR_RAIL",
+      "cad_symbol_present": true,
+      "bbox_mm": [
+        9820,
+        3960,
+        400,
+        14780,
+        4840,
+        4200
+      ],
+      "anchor_center_mm": [
+        12300,
+        4400,
+        2300
+      ],
+      "facing_vector_xy": [
+        -1,
+        0
+      ],
+      "sub_item_count": {
+        "risers": 21
+      },
+      "xy_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA1:p2:l_stair_01_to_21"
+      },
+      "z_provenance": {
+        "tag": "VISUAL_CANON_LOCK",
+        "source_ref": "canon:stair_treads_and_risers",
+        "customizable_by_homeowner": true
+      },
+      "canon_material_ref": "stair_treads_and_risers",
+      "frozen_visual_descriptor": "solid natural warm oak wood stair treads (#B88B58, 28mm nosing) over crisp matte off-white vertical risers (#F4F2ED) — identical across PA1 and PA2"
+    },
+    {
+      "asset_id": "PA1-TRET-HIEN-PLANTER-01",
+      "floor_id": "tret",
+      "host_room_id": "PA1-R-TRET-HIEN",
+      "host_wall_id": "PA1-W-TRET-AXIS-1-FRONT",
+      "category": "VEHICLE_LANDSCAPE",
+      "cad_symbol_present": true,
+      "bbox_mm": [
+        15020,
+        3960,
+        350,
+        16200,
+        4830,
+        1300
+      ],
+      "anchor_center_mm": [
+        15610,
+        4395,
+        825
+      ],
+      "facing_vector_xy": [
+        1,
+        0
+      ],
+      "sub_item_count": {
+        "planter_box": 1
+      },
+      "xy_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA1:p2:hien_ne_planter"
+      },
+      "z_provenance": {
+        "tag": "VISUAL_CANON_LOCK",
+        "source_ref": "canon:indoor_planter_curb_height_mm",
+        "customizable_by_homeowner": true
+      },
+      "canon_material_ref": "floor_porch_balcony_rear_yard",
+      "frozen_visual_descriptor": "rectangular masonry porch planter at the Axis B north side of Hien filled with dark pebbles and lush low tropical shrubs"
+    },
+    {
+      "asset_id": "PA1-TRET-SYARD-MOTO-01",
+      "floor_id": "tret",
+      "host_room_id": "PA1-R-TRET-SAN-TRUOC",
+      "host_wall_id": null,
+      "category": "VEHICLE_LANDSCAPE",
+      "cad_symbol_present": true,
+      "bbox_mm": [
+        16850,
+        3450,
+        50,
+        18950,
+        4750,
+        1150
+      ],
+      "anchor_center_mm": [
+        17900,
+        4100,
+        600
+      ],
+      "facing_vector_xy": [
+        -0.6,
+        0.8
+      ],
+      "sub_item_count": {
+        "scooters": 2
+      },
+      "xy_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA1:p2:san_truoc_2_motorbikes"
+      },
+      "z_provenance": {
+        "tag": "VISUAL_CANON_LOCK",
+        "source_ref": "canon:motorbikes_2x",
+        "customizable_by_homeowner": true
+      },
+      "canon_material_ref": "motorbikes_2x",
+      "frozen_visual_descriptor": "two neutral dark-grey and silver modern scooters parked diagonally along the Axis B side yard wall"
+    },
+    {
+      "asset_id": "PA1-TRET-SYARD-CAR-01",
+      "floor_id": "tret",
+      "host_room_id": "PA1-R-TRET-SAN-TRUOC",
+      "host_wall_id": null,
+      "category": "VEHICLE_LANDSCAPE",
+      "cad_symbol_present": true,
+      "bbox_mm": [
+        17950,
+        900,
+        50,
+        22450,
+        2700,
+        1550
+      ],
+      "anchor_center_mm": [
+        20200,
+        1800,
+        800
+      ],
+      "facing_vector_xy": [
+        -1,
+        0
+      ],
+      "sub_item_count": {
+        "sedan": 1
+      },
+      "xy_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA1:p2:san_truoc_sedan"
+      },
+      "z_provenance": {
+        "tag": "VISUAL_CANON_LOCK",
+        "source_ref": "canon:sedan_car",
+        "customizable_by_homeowner": true
+      },
+      "canon_material_ref": "sedan_car",
+      "frozen_visual_descriptor": "neutral metallic-silver 5-seat compact sedan (4500x1800x1500mm) parked facing west (-X, nose toward Hien) in the Axis A front yard lane"
+    },
+    {
+      "asset_id": "PA1-TRET-SYARD-PERGOLA-01",
+      "floor_id": "tret",
+      "host_room_id": "PA1-R-TRET-SAN-TRUOC",
+      "host_wall_id": null,
+      "category": "VEHICLE_LANDSCAPE",
+      "cad_symbol_present": true,
+      "bbox_mm": [
+        19850,
+        3180,
+        50,
+        22750,
+        4800,
+        2650
+      ],
+      "anchor_center_mm": [
+        21300,
+        3990,
+        1350
+      ],
+      "facing_vector_xy": [
+        0,
+        -1
+      ],
+      "sub_item_count": {
+        "table": 1,
+        "armchairs": 4
+      },
+      "xy_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA1:p2:san_truoc_pergola_ban_tra"
+      },
+      "z_provenance": {
+        "tag": "VISUAL_CANON_LOCK",
+        "source_ref": "canon:pergola_ban_tra",
+        "customizable_by_homeowner": true
+      },
+      "canon_material_ref": "pergola_ban_tra",
+      "frozen_visual_descriptor": "slim matte-charcoal powder-coated steel pergola (2600mm clear height) with clear laminated glass canopy and spaced aluminum louvers shading a round outdoor teak-and-metal tea table with four woven dark-grey armchairs"
+    },
+    {
+      "asset_id": "PA1-TRET-SYARD-TREE-01",
+      "floor_id": "tret",
+      "host_room_id": "PA1-R-TRET-SAN-TRUOC",
+      "host_wall_id": null,
+      "category": "VEHICLE_LANDSCAPE",
+      "cad_symbol_present": true,
+      "bbox_mm": [
+        23700,
+        3550,
+        50,
+        25100,
+        4830,
+        4850
+      ],
+      "anchor_center_mm": [
+        24400,
+        4190,
+        2450
+      ],
+      "facing_vector_xy": [
+        0,
+        -1
+      ],
+      "sub_item_count": {
+        "tree": 1
+      },
+      "xy_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA1:p2:san_truoc_ne_tree"
+      },
+      "z_provenance": {
+        "tag": "VISUAL_CANON_LOCK",
+        "source_ref": "canon:courtyard_tree_san_truoc",
+        "customizable_by_homeowner": true
+      },
+      "canon_material_ref": "courtyard_tree_san_truoc",
+      "frozen_visual_descriptor": "single lush broadleaf tropical courtyard tree (~4.8m tall) planted in the square masonry pit at the Axis B (North) front gate corner per CAD"
+    },
+    {
+      "asset_id": "PA1-LAU1-PN2-BED-01",
+      "floor_id": "lau_1",
+      "host_room_id": "PA1-R-LAU1-PN2",
+      "host_wall_id": "PA1-W-LAU1-AXIS-A-PARTY-W",
+      "category": "MOVABLE_FURNITURE",
+      "cad_symbol_present": true,
+      "bbox_mm": [
+        1350,
+        220,
+        4200,
+        3200,
+        2270,
+        5250
+      ],
+      "anchor_center_mm": [
+        2275,
+        1245,
+        4725
+      ],
+      "facing_vector_xy": [
+        0,
+        1
+      ],
+      "sub_item_count": {
+        "bed": 1
+      },
+      "xy_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA1:p2:pn2_double_bed"
+      },
+      "z_provenance": {
+        "tag": "VISUAL_CANON_LOCK",
+        "source_ref": "canon:bed_2000x1800",
+        "customizable_by_homeowner": true
+      },
+      "canon_material_ref": "bed_2000x1800",
+      "frozen_visual_descriptor": "king-size (2000x1800mm) natural warm oak platform bed with upholstered oatmeal-beige headboard, crisp white cotton sheets, neutral warm-taupe duvet, flanked by two matching oak tab nightstands with warm linen drum lamps"
+    },
+    {
+      "asset_id": "PA1-LAU1-PN2-TAB-01",
+      "floor_id": "lau_1",
+      "host_room_id": "PA1-R-LAU1-PN2",
+      "host_wall_id": "PA1-W-LAU1-AXIS-A-PARTY-W",
+      "category": "MOVABLE_FURNITURE",
+      "cad_symbol_present": true,
+      "bbox_mm": [
+        780,
+        220,
+        4200,
+        1300,
+        620,
+        4820
+      ],
+      "anchor_center_mm": [
+        1040,
+        420,
+        4510
+      ],
+      "facing_vector_xy": [
+        0,
+        1
+      ],
+      "sub_item_count": {
+        "nightstand": 1,
+        "lamp": 1
+      },
+      "xy_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA1:p2:pn2_west_tab"
+      },
+      "z_provenance": {
+        "tag": "VISUAL_CANON_LOCK",
+        "source_ref": "canon:bed_2000x1800",
+        "customizable_by_homeowner": true
+      },
+      "canon_material_ref": "bed_2000x1800",
+      "frozen_visual_descriptor": "matching natural warm oak tab nightstand with warm linen drum bedside lamp"
+    },
+    {
+      "asset_id": "PA1-LAU1-PN2-TAB-02",
+      "floor_id": "lau_1",
+      "host_room_id": "PA1-R-LAU1-PN2",
+      "host_wall_id": "PA1-W-LAU1-AXIS-A-PARTY-W",
+      "category": "MOVABLE_FURNITURE",
+      "cad_symbol_present": true,
+      "bbox_mm": [
+        3250,
+        220,
+        4200,
+        3770,
+        620,
+        4820
+      ],
+      "anchor_center_mm": [
+        3510,
+        420,
+        4510
+      ],
+      "facing_vector_xy": [
+        0,
+        1
+      ],
+      "sub_item_count": {
+        "nightstand": 1,
+        "lamp": 1
+      },
+      "xy_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA1:p2:pn2_east_tab"
+      },
+      "z_provenance": {
+        "tag": "VISUAL_CANON_LOCK",
+        "source_ref": "canon:bed_2000x1800",
+        "customizable_by_homeowner": true
+      },
+      "canon_material_ref": "bed_2000x1800",
+      "frozen_visual_descriptor": "matching natural warm oak tab nightstand with warm linen drum bedside lamp"
+    },
+    {
+      "asset_id": "PA1-LAU1-PN2-WARDROBE-01",
+      "floor_id": "lau_1",
+      "host_room_id": "PA1-R-LAU1-PN2",
+      "host_wall_id": "PA1-W-LAU1-PN2-NORTH",
+      "category": "FIXED_MILLWORK",
+      "cad_symbol_present": true,
+      "bbox_mm": [
+        400,
+        3120,
+        4200,
+        4050,
+        3680,
+        6900
+      ],
+      "anchor_center_mm": [
+        2225,
+        3400,
+        5550
+      ],
+      "facing_vector_xy": [
+        0,
+        -1
+      ],
+      "sub_item_count": {
+        "wardrobe_sections": 2,
+        "tv_niche": 1
+      },
+      "xy_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA1:p2:pn2_north_tu_do_and_tv"
+      },
+      "z_provenance": {
+        "tag": "VISUAL_CANON_LOCK",
+        "source_ref": "canon:wardrobe_builtin",
+        "customizable_by_homeowner": true
+      },
+      "canon_material_ref": "wardrobe_builtin",
+      "frozen_visual_descriptor": "built-in matte warm off-white (#F0EDE6) and natural warm oak trimmed floor-to-ceiling wardrobe with flush vertical pulls"
+    },
+    {
+      "asset_id": "PA1-LAU1-PN2-CURTAIN-S",
+      "floor_id": "lau_1",
+      "host_room_id": "PA1-R-LAU1-PN2",
+      "host_wall_id": "PA1-W-LAU1-AXIS-5-REAR",
+      "category": "MOVABLE_FURNITURE",
+      "cad_symbol_present": true,
+      "bbox_mm": [
+        215,
+        230,
+        4200,
+        385,
+        700,
+        6800
+      ],
+      "anchor_center_mm": [
+        300,
+        465,
+        5500
+      ],
+      "facing_vector_xy": [
+        1,
+        0
+      ],
+      "sub_item_count": {
+        "curtain_panel": 1
+      },
+      "xy_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA1:p2:pn2_rear_curtain_south"
+      },
+      "z_provenance": {
+        "tag": "VISUAL_CANON_LOCK",
+        "source_ref": "canon:curtains_sheer_taupe",
+        "customizable_by_homeowner": true
+      },
+      "canon_material_ref": "curtains_sheer_taupe",
+      "frozen_visual_descriptor": "ceiling-recessed two-layer floor-length curtains pairing translucent white sheer voile with matte warm-taupe linen blackout drapery"
+    },
+    {
+      "asset_id": "PA1-LAU1-PN2-CURTAIN-N",
+      "floor_id": "lau_1",
+      "host_room_id": "PA1-R-LAU1-PN2",
+      "host_wall_id": "PA1-W-LAU1-AXIS-5-REAR",
+      "category": "MOVABLE_FURNITURE",
+      "cad_symbol_present": true,
+      "bbox_mm": [
+        215,
+        2960,
+        4200,
+        385,
+        3650,
+        6800
+      ],
+      "anchor_center_mm": [
+        300,
+        3305,
+        5500
+      ],
+      "facing_vector_xy": [
+        1,
+        0
+      ],
+      "sub_item_count": {
+        "curtain_panel": 1
+      },
+      "xy_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA1:p2:pn2_rear_curtain_north"
+      },
+      "z_provenance": {
+        "tag": "VISUAL_CANON_LOCK",
+        "source_ref": "canon:curtains_sheer_taupe",
+        "customizable_by_homeowner": true
+      },
+      "canon_material_ref": "curtains_sheer_taupe",
+      "frozen_visual_descriptor": "ceiling-recessed two-layer floor-length curtains pairing translucent white sheer voile with matte warm-taupe linen blackout drapery"
+    },
+    {
+      "asset_id": "PA1-LAU1-HALL-LAVABO-01",
+      "floor_id": "lau_1",
+      "host_room_id": "PA1-R-LAU1-GIAT-SAY",
+      "host_wall_id": "PA1-W-LAU1-AXIS-3-WALL",
+      "category": "FIXED_SANITARY",
+      "cad_symbol_present": true,
+      "bbox_mm": [
+        6340,
+        3090,
+        4200,
+        6980,
+        3780,
+        5100
+      ],
+      "anchor_center_mm": [
+        6660,
+        3435,
+        4650
+      ],
+      "facing_vector_xy": [
+        -1,
+        0
+      ],
+      "sub_item_count": {
+        "vanity_sink": 1
+      },
+      "xy_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA1:p2:lau1_lavabo"
+      },
+      "z_provenance": {
+        "tag": "VISUAL_CANON_LOCK",
+        "source_ref": "canon:sanitary_fixtures",
+        "customizable_by_homeowner": true
+      },
+      "canon_material_ref": "sanitary_fixtures",
+      "frozen_visual_descriptor": "wall-hung matte-white porcelain vanity lavabo basin with mirror and matte-black mixer faucet"
+    },
+    {
+      "asset_id": "PA1-LAU1-HALL-LAUNDRY-01",
+      "floor_id": "lau_1",
+      "host_room_id": "PA1-R-LAU1-GIAT-SAY",
+      "host_wall_id": "PA1-W-LAU1-AXIS-3-WALL",
+      "category": "APPLIANCE",
+      "cad_symbol_present": true,
+      "bbox_mm": [
+        6340,
+        2470,
+        4200,
+        6960,
+        3070,
+        5050
+      ],
+      "anchor_center_mm": [
+        6650,
+        2770,
+        4625
+      ],
+      "facing_vector_xy": [
+        -1,
+        0
+      ],
+      "sub_item_count": {
+        "washer_dryer": 1
+      },
+      "xy_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA1:p2:lau1_giat_say"
+      },
+      "z_provenance": {
+        "tag": "VISUAL_CANON_LOCK",
+        "source_ref": "canon:laundry_giat_say",
+        "customizable_by_homeowner": true
+      },
+      "canon_material_ref": "laundry_giat_say",
+      "frozen_visual_descriptor": "clean matte-white front-loading washer-dryer unit (600x620mm footprint) with dark tinted glass door"
+    },
+    {
+      "asset_id": "PA1-LAU1-TT-RAIL-01",
+      "floor_id": "lau_1",
+      "host_room_id": "PA1-R-LAU1-GIAT-SAY",
+      "host_wall_id": null,
+      "category": "STAIR_RAIL",
+      "cad_symbol_present": true,
+      "bbox_mm": [
+        4220,
+        2020,
+        4200,
+        5180,
+        2100,
+        5250
+      ],
+      "anchor_center_mm": [
+        4700,
+        2060,
+        4725
+      ],
+      "facing_vector_xy": [
+        0,
+        1
+      ],
+      "sub_item_count": {
+        "balustrade_panel": 1
+      },
+      "xy_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA1:p2:thong_tang_north_balustrade"
+      },
+      "z_provenance": {
+        "tag": "VISUAL_CANON_LOCK",
+        "source_ref": "canon:balcony_and_void_railing_height_mm",
+        "customizable_by_homeowner": true
+      },
+      "canon_material_ref": "balustrade_glass_steel",
+      "frozen_visual_descriptor": "12mm clear tempered glass balustrade panels with slim matte-black powder-coated steel posts and handrail (#232527)"
+    },
+    {
+      "asset_id": "PA1-LAU1-WC2-TOILET-01",
+      "floor_id": "lau_1",
+      "host_room_id": "PA1-R-LAU1-WC2",
+      "host_wall_id": "PA1-W-LAU1-AXIS-3-WALL",
+      "category": "FIXED_SANITARY",
+      "cad_symbol_present": true,
+      "bbox_mm": [
+        6280,
+        1650,
+        4200,
+        6980,
+        2100,
+        4980
+      ],
+      "anchor_center_mm": [
+        6630,
+        1875,
+        4590
+      ],
+      "facing_vector_xy": [
+        -1,
+        0
+      ],
+      "sub_item_count": {
+        "toilet": 1
+      },
+      "xy_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA1:p2:wc2_toilet"
+      },
+      "z_provenance": {
+        "tag": "VISUAL_CANON_LOCK",
+        "source_ref": "canon:sanitary_fixtures",
+        "customizable_by_homeowner": true
+      },
+      "canon_material_ref": "sanitary_fixtures",
+      "frozen_visual_descriptor": "crisp white glazed ceramic one-piece toilet mounted against the stone-grey tiled wall"
+    },
+    {
+      "asset_id": "PA1-LAU1-WC2-SHOWER-01",
+      "floor_id": "lau_1",
+      "host_room_id": "PA1-R-LAU1-WC2",
+      "host_wall_id": "PA1-W-LAU1-WC2-SHAFT-W",
+      "category": "FIXED_SANITARY",
+      "cad_symbol_present": true,
+      "bbox_mm": [
+        5850,
+        220,
+        4200,
+        6630,
+        1120,
+        6300
+      ],
+      "anchor_center_mm": [
+        6240,
+        670,
+        5250
+      ],
+      "facing_vector_xy": [
+        -1,
+        0
+      ],
+      "sub_item_count": {
+        "shower_set": 1,
+        "glass_screen": 1
+      },
+      "xy_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA1:p2:wc2_shower_sen"
+      },
+      "z_provenance": {
+        "tag": "VISUAL_CANON_LOCK",
+        "source_ref": "canon:sanitary_fixtures",
+        "customizable_by_homeowner": true
+      },
+      "canon_material_ref": "sanitary_fixtures",
+      "frozen_visual_descriptor": "matte-black thermostatic rain shower enclosure with frameless clear tempered glass splash screen"
+    },
+    {
+      "asset_id": "PA1-LAU1-PN3-BED-01",
+      "floor_id": "lau_1",
+      "host_room_id": "PA1-R-LAU1-PN3",
+      "host_wall_id": "PA1-W-LAU1-PN3-EAST",
+      "category": "MOVABLE_FURNITURE",
+      "cad_symbol_present": true,
+      "bbox_mm": [
+        9750,
+        220,
+        4200,
+        11780,
+        2220,
+        5250
+      ],
+      "anchor_center_mm": [
+        10765,
+        1220,
+        4725
+      ],
+      "facing_vector_xy": [
+        -1,
+        0
+      ],
+      "sub_item_count": {
+        "bed": 1
+      },
+      "xy_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA1:p2:pn3_giuong_2x1.8"
+      },
+      "z_provenance": {
+        "tag": "VISUAL_CANON_LOCK",
+        "source_ref": "canon:bed_2000x1800",
+        "customizable_by_homeowner": true
+      },
+      "canon_material_ref": "bed_2000x1800",
+      "frozen_visual_descriptor": "king-size (2000x1800mm) natural warm oak platform bed with upholstered oatmeal-beige headboard, crisp white cotton sheets, neutral warm-taupe duvet, flanked by two matching oak tab nightstands with warm linen drum lamps"
+    },
+    {
+      "asset_id": "PA1-LAU1-PN3-WARDROBE-01",
+      "floor_id": "lau_1",
+      "host_room_id": "PA1-R-LAU1-PN3",
+      "host_wall_id": "PA1-W-LAU1-AXIS-A-PARTY-E",
+      "category": "FIXED_MILLWORK",
+      "cad_symbol_present": true,
+      "bbox_mm": [
+        8200,
+        220,
+        4200,
+        9730,
+        800,
+        6900
+      ],
+      "anchor_center_mm": [
+        8965,
+        510,
+        5550
+      ],
+      "facing_vector_xy": [
+        0,
+        1
+      ],
+      "sub_item_count": {
+        "wardrobe": 1
+      },
+      "xy_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA1:p2:pn3_axis_a_wardrobe"
+      },
+      "z_provenance": {
+        "tag": "VISUAL_CANON_LOCK",
+        "source_ref": "canon:wardrobe_builtin",
+        "customizable_by_homeowner": true
+      },
+      "canon_material_ref": "wardrobe_builtin",
+      "frozen_visual_descriptor": "built-in matte warm off-white (#F0EDE6) and natural warm oak trimmed floor-to-ceiling wardrobe with flush vertical pulls"
+    },
+    {
+      "asset_id": "PA1-LAU1-PN3-DESK-01",
+      "floor_id": "lau_1",
+      "host_room_id": "PA1-R-LAU1-PN3",
+      "host_wall_id": "PA1-W-LAU1-AXIS-3-WALL",
+      "category": "MOVABLE_FURNITURE",
+      "cad_symbol_present": true,
+      "bbox_mm": [
+        7120,
+        650,
+        4200,
+        8150,
+        1550,
+        4950
+      ],
+      "anchor_center_mm": [
+        7635,
+        1100,
+        4575
+      ],
+      "facing_vector_xy": [
+        -1,
+        0
+      ],
+      "sub_item_count": {
+        "desk": 1,
+        "chair": 1
+      },
+      "xy_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA1:p2:pn3_ban_giay"
+      },
+      "z_provenance": {
+        "tag": "VISUAL_CANON_LOCK",
+        "source_ref": "canon:study_desk_chair",
+        "customizable_by_homeowner": true
+      },
+      "canon_material_ref": "study_desk_chair",
+      "frozen_visual_descriptor": "compact natural warm oak writing desk (750mm height) with a minimalist light-grey fabric task chair"
+    },
+    {
+      "asset_id": "PA1-LAU1-STAIR-RAIL-01",
+      "floor_id": "lau_1",
+      "host_room_id": "PA1-R-LAU1-STAIRWELL",
+      "host_wall_id": "PA1-W-LAU1-STAIR-CURB",
+      "category": "STAIR_RAIL",
+      "cad_symbol_present": true,
+      "bbox_mm": [
+        9820,
+        3960,
+        4350,
+        14780,
+        4040,
+        5250
+      ],
+      "anchor_center_mm": [
+        12300,
+        4000,
+        4800
+      ],
+      "facing_vector_xy": [
+        0,
+        -1
+      ],
+      "sub_item_count": {
+        "balustrade_run": 1
+      },
+      "xy_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA1:p2:lau1_stair_glass_rail"
+      },
+      "z_provenance": {
+        "tag": "VISUAL_CANON_LOCK",
+        "source_ref": "canon:balcony_and_void_railing_height_mm",
+        "customizable_by_homeowner": true
+      },
+      "canon_material_ref": "balustrade_glass_steel",
+      "frozen_visual_descriptor": "12mm clear tempered glass balustrade panels with slim matte-black powder-coated steel posts and handrail (#232527)"
+    },
+    {
+      "asset_id": "PA1-LAU1-ALTAR-01",
+      "floor_id": "lau_1",
+      "host_room_id": "PA1-R-LAU1-GIAN-THO",
+      "host_wall_id": "PA1-W-LAU1-PN3-EAST",
+      "category": "FIXED_MILLWORK",
+      "cad_symbol_present": true,
+      "bbox_mm": [
+        11920,
+        1180,
+        4200,
+        12520,
+        2450,
+        5470
+      ],
+      "anchor_center_mm": [
+        12220,
+        1815,
+        4835
+      ],
+      "facing_vector_xy": [
+        1,
+        0
+      ],
+      "sub_item_count": {
+        "altar_cabinet": 1,
+        "vases": 2
+      },
+      "xy_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA1:p2:gian_tho_ban_tho"
+      },
+      "z_provenance": {
+        "tag": "VISUAL_CANON_LOCK",
+        "source_ref": "canon:altar_tu_tho",
+        "customizable_by_homeowner": true
+      },
+      "canon_material_ref": "altar_tu_tho",
+      "frozen_visual_descriptor": "refined contemporary-traditional Vietnamese dark walnut-oak upright altar cabinet (1270mm height) with understated brass incense burner, twin porcelain vases, and soft warm indirect amber backlight (no excessive gold gilding)"
+    },
+    {
+      "asset_id": "PA1-LAU1-GT-CURTAIN-S",
+      "floor_id": "lau_1",
+      "host_room_id": "PA1-R-LAU1-GIAN-THO",
+      "host_wall_id": "PA1-W-LAU1-AXIS-1-FRONT",
+      "category": "MOVABLE_FURNITURE",
+      "cad_symbol_present": true,
+      "bbox_mm": [
+        14580,
+        220,
+        4200,
+        14780,
+        540,
+        6800
+      ],
+      "anchor_center_mm": [
+        14680,
+        380,
+        5500
+      ],
+      "facing_vector_xy": [
+        -1,
+        0
+      ],
+      "sub_item_count": {
+        "curtain_panel": 1
+      },
+      "xy_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA1:p2:gian_tho_curtain_south"
+      },
+      "z_provenance": {
+        "tag": "VISUAL_CANON_LOCK",
+        "source_ref": "canon:curtains_sheer_taupe",
+        "customizable_by_homeowner": true
+      },
+      "canon_material_ref": "curtains_sheer_taupe",
+      "frozen_visual_descriptor": "ceiling-recessed two-layer floor-length curtains pairing translucent white sheer voile with matte warm-taupe linen blackout drapery"
+    },
+    {
+      "asset_id": "PA1-LAU1-GT-CURTAIN-N",
+      "floor_id": "lau_1",
+      "host_room_id": "PA1-R-LAU1-GIAN-THO",
+      "host_wall_id": "PA1-W-LAU1-AXIS-1-FRONT",
+      "category": "MOVABLE_FURNITURE",
+      "cad_symbol_present": true,
+      "bbox_mm": [
+        14580,
+        3260,
+        4200,
+        14780,
+        3830,
+        6800
+      ],
+      "anchor_center_mm": [
+        14680,
+        3545,
+        5500
+      ],
+      "facing_vector_xy": [
+        -1,
+        0
+      ],
+      "sub_item_count": {
+        "curtain_panel": 1
+      },
+      "xy_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA1:p2:gian_tho_curtain_north"
+      },
+      "z_provenance": {
+        "tag": "VISUAL_CANON_LOCK",
+        "source_ref": "canon:curtains_sheer_taupe",
+        "customizable_by_homeowner": true
+      },
+      "canon_material_ref": "curtains_sheer_taupe",
+      "frozen_visual_descriptor": "ceiling-recessed two-layer floor-length curtains pairing translucent white sheer voile with matte warm-taupe linen blackout drapery"
+    },
+    {
+      "asset_id": "PA1-LAU1-BCONG-PLANTER-01",
+      "floor_id": "lau_1",
+      "host_room_id": "PA1-R-LAU1-BCONG-TRUOC",
+      "host_wall_id": null,
+      "category": "VEHICLE_LANDSCAPE",
+      "cad_symbol_present": true,
+      "bbox_mm": [
+        15020,
+        3870,
+        4200,
+        16080,
+        4830,
+        5550
+      ],
+      "anchor_center_mm": [
+        15550,
+        4350,
+        4875
+      ],
+      "facing_vector_xy": [
+        1,
+        0
+      ],
+      "sub_item_count": {
+        "shrub": 1
+      },
+      "xy_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA1:p2:bcong_truoc_ne_shrub"
+      },
+      "z_provenance": {
+        "tag": "VISUAL_CANON_LOCK",
+        "source_ref": "canon:indoor_planter_curb_height_mm",
+        "customizable_by_homeowner": true
+      },
+      "canon_material_ref": "courtyard_tree_san_truoc",
+      "frozen_visual_descriptor": "rectangular balcony masonry planter at the Axis B north-east corner holding a lush upright ornamental green shrub open to the sky"
+    },
+    {
+      "asset_id": "PA1-MAI-SKYLIGHT-01",
+      "floor_id": "tang_mai",
+      "host_room_id": "PA1-R-MAI-ROOF-DECK",
+      "host_wall_id": null,
+      "category": "ROOF_MEP",
+      "cad_symbol_present": true,
+      "bbox_mm": [
+        3800,
+        220,
+        7800,
+        6200,
+        2300,
+        8450
+      ],
+      "anchor_center_mm": [
+        5000,
+        1260,
+        8125
+      ],
+      "facing_vector_xy": [
+        0,
+        1
+      ],
+      "sub_item_count": {
+        "skylight_canopy": 1
+      },
+      "xy_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA1:p3:tang_mai_skylight_overhang"
+      },
+      "z_provenance": {
+        "tag": "VISUAL_CANON_LOCK",
+        "source_ref": "canon:roof_deck_and_skylights",
+        "customizable_by_homeowner": true
+      },
+      "canon_material_ref": "roof_deck_and_skylights",
+      "frozen_visual_descriptor": "matte-charcoal steel skylight and aluminum sun-louver canopy over clear laminated glass crowning the Thong Tang shaft"
+    },
+    {
+      "asset_id": "PA1-MAI-TANK-1000L-01",
+      "floor_id": "tang_mai",
+      "host_room_id": "PA1-R-MAI-ROOF-DECK",
+      "host_wall_id": null,
+      "category": "ROOF_MEP",
+      "cad_symbol_present": true,
+      "bbox_mm": [
+        6250,
+        1340,
+        7800,
+        7040,
+        2860,
+        9150
+      ],
+      "anchor_center_mm": [
+        6645,
+        2100,
+        8475
+      ],
+      "facing_vector_xy": [
+        0,
+        1
+      ],
+      "sub_item_count": {
+        "water_tank": 1
+      },
+      "xy_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA1:p3:tang_mai_1000L_tank"
+      },
+      "z_provenance": {
+        "tag": "VISUAL_CANON_LOCK",
+        "source_ref": "canon:roof_tank_1000l",
+        "customizable_by_homeowner": true
+      },
+      "canon_material_ref": "roof_tank_1000l",
+      "frozen_visual_descriptor": "1000L horizontal cylindrical SUS 304 brushed stainless steel water tank mounted on a galvanized steel cradle frame"
+    },
+    {
+      "asset_id": "PA1-MAI-NLMT-01",
+      "floor_id": "tang_mai",
+      "host_room_id": "PA1-R-MAI-ROOF-DECK",
+      "host_wall_id": null,
+      "category": "ROOF_MEP",
+      "cad_symbol_present": true,
+      "bbox_mm": [
+        5800,
+        220,
+        7800,
+        7255,
+        1490,
+        9150
+      ],
+      "anchor_center_mm": [
+        6528,
+        855,
+        8475
+      ],
+      "facing_vector_xy": [
+        1,
+        0
+      ],
+      "sub_item_count": {
+        "solar_heater": 1
+      },
+      "xy_provenance": {
+        "tag": "CAD_FACT",
+        "source_ref": "PA1:p3:tang_mai_nlmt"
+      },
+      "z_provenance": {
+        "tag": "VISUAL_CANON_LOCK",
+        "source_ref": "canon:solar_water_heater_nlmt",
+        "customizable_by_homeowner": true
+      },
+      "canon_material_ref": "solar_water_heater_nlmt",
+      "frozen_visual_descriptor": "rooftop vacuum-tube solar water heater (NLMT) with horizontal insulated stainless cylinder on west end and dark glass collector tubes angled toward the east-southeast sun"
+    }
+  ]
+}

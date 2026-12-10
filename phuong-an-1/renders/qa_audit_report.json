@@ -1,0 +1,567 @@
+{
+  "schema_version": "1.0.0",
+  "option_id": "PA1",
+  "status": "COMPLETED_21_OF_21",
+  "qa_director": "visual-qa",
+  "qa_calibration_policy": "HARD_REJECT on spatial/neighbor swaps, party-wall windows, major CAD structural errors (no Living/Kitchen wall, L-stair climbing West not U-stair, zero stair to Tang Mai, zero roof penthouse, lavabo/giat say outside WC 1/2, PN 3 door on North hall wall with solid Axis 3), sunken/blocked site context, or severe text/CAD bleed; PASS_WITH_MINOR_NOTE logged transparently for minor secondary sub-counts.",
+  "summary_counts": {
+    "total_planned_shots": 21,
+    "official_manifest_shots": 19,
+    "bonus_cutaways": 2,
+    "approved_count": 21,
+    "pass_count": 13,
+    "pass_with_minor_note_count": 8,
+    "pending_not_yet_generated_count": 0,
+    "rejected_files_archived_count": 15
+  },
+  "approved_shots": [
+    {
+      "shot_id": "PA1-S01-TRET-ANCHOR-EXTERIOR",
+      "floor_id": "tret",
+      "is_bonus": false,
+      "raw_file": "renders/raw/PA1-S01-TRET-ANCHOR-EXTERIOR.png",
+      "annotated_file": "renders/annotated/01_PA1-S01-TRET-ANCHOR-EXTERIOR.png",
+      "final_attempt": 3,
+      "rejected_prior_attempts": 2,
+      "verdict": "PASS_WITH_MINOR_NOTE",
+      "scorecard_summary": {
+        "1_left_right_spatial_and_neighbor_parity": "PASS — Red House Axis A left, Pale-Green House Axis B right, West-facing silver sedan left, pergola/2 scooters/NE broadleaf tree right, 4-panel folding gate.",
+        "2_blind_party_walls_zero_windows": "PASS — Zero windows on blind Axis A and Axis B masonry party walls.",
+        "3_cad_architectural_accuracy": "PASS_WITH_MINOR_NOTE — Full-width wall-to-wall townhouse, flat parapet (0 penthouse), 1.0x1.2m NE roof void above planter. Minor note: 1F stair window reads wider than 600mm and 30cm Hien projection beyond 2F balcony is subtle.",
+        "4_visual_canon_compliance": "PASS — Light-sand stucco, matte-charcoal aluminum, oak soffits, glass+black rail, 09:45 AM sunlight.",
+        "5_real_world_backfill_and_context": "PASS — Lot leveled flush with Red House & street apron; sunken slope/pallets/shed/mid-south cay dao removed.",
+        "6_zero_text_cad_watermark": "PASS — Blank car plate, blank pillars, neighbor '11' scrubbed, zero CAD overlays.",
+        "7_photorealistic_natural_look": "PASS",
+        "8_final_verdict": "PASS_WITH_MINOR_NOTE"
+      }
+    },
+    {
+      "shot_id": "PA1-S02-TRET-ANCHOR-LIVING-KITCHEN",
+      "floor_id": "tret",
+      "is_bonus": false,
+      "raw_file": "renders/raw/PA1-S02-TRET-ANCHOR-LIVING-KITCHEN.png",
+      "annotated_file": "renders/annotated/02_PA1-S02-TRET-ANCHOR-LIVING-KITCHEN.png",
+      "final_attempt": 2,
+      "rejected_prior_attempts": 1,
+      "verdict": "PASS",
+      "scorecard_summary": {
+        "1_left_right_spatial_and_neighbor_parity": "PASS — Axis A left (sofa, pantry, L-kitchen, fridge/RO); Axis B right (slatted oak TV wall, oak/white L-stair climbing West overhead, rear hall).",
+        "2_blind_party_walls_zero_windows": "PASS — 0 windows on both blind party walls.",
+        "3_cad_architectural_accuracy": "PASS — Zero Living/Kitchen partition, exact L-kitchen sequence, L-stair turns cleanly with open under-stair space, 4-blade ceiling fan fixed. Minor movable staging note: 4 dining chairs rendered vs 6 in CAD.",
+        "4_visual_canon_compliance": "PASS",
+        "5_real_world_backfill_and_context": "PASS",
+        "6_zero_text_cad_watermark": "PASS",
+        "7_photorealistic_natural_look": "PASS",
+        "8_final_verdict": "PASS"
+      }
+    },
+    {
+      "shot_id": "PA1-S03-TRET-REVERSE-KITCHEN-TO-YARD",
+      "floor_id": "tret",
+      "is_bonus": false,
+      "raw_file": "renders/raw/PA1-S03-TRET-REVERSE-KITCHEN-TO-YARD.png",
+      "annotated_file": "renders/annotated/03_PA1-S03-TRET-REVERSE-KITCHEN-TO-YARD.png",
+      "final_attempt": 2,
+      "rejected_prior_attempts": 1,
+      "verdict": "PASS",
+      "scorecard_summary": {
+        "1_left_right_spatial_and_neighbor_parity": "PASS — Axis B left (slatted TV wall, single sloped L-stair climbing East->West overhead with open tile floor underneath), Axis A right (pantry/kitchen/sofa), Green House left & Red House right seen outside.",
+        "2_blind_party_walls_zero_windows": "PASS",
+        "3_cad_architectural_accuracy": "PASS — Ground-floor U-stair hallucination from Attempt 1 removed; 4-panel folding front door opens wide onto West-facing sedan & pergola.",
+        "4_visual_canon_compliance": "PASS",
+        "5_real_world_backfill_and_context": "PASS",
+        "6_zero_text_cad_watermark": "PASS",
+        "7_photorealistic_natural_look": "PASS",
+        "8_final_verdict": "PASS"
+      }
+    },
+    {
+      "shot_id": "PA1-S04-TRET-TRANSITION-YARD-TO-HIEN",
+      "floor_id": "tret",
+      "is_bonus": false,
+      "raw_file": "renders/raw/PA1-S04-TRET-TRANSITION-YARD-TO-HIEN.png",
+      "annotated_file": "renders/annotated/04_PA1-S04-TRET-TRANSITION-YARD-TO-HIEN.png",
+      "final_attempt": 3,
+      "rejected_prior_attempts": 2,
+      "verdict": "PASS_WITH_MINOR_NOTE",
+      "scorecard_summary": {
+        "1_left_right_spatial_and_neighbor_parity": "PASS — Wall-to-wall townhouse spanning Red House (left) to Pale-Green House (right), NE tree front right, pergola + 2 scooters right, Hien steps & 4-panel entry door.",
+        "2_blind_party_walls_zero_windows": "PASS — 0 windows on Axis A and Axis B walls.",
+        "3_cad_architectural_accuracy": "PASS_WITH_MINOR_NOTE — Ground-floor right wall encloses stair behind 3-pane window matching S01; minor note: subtle roof parapet step near right NE cutout.",
+        "4_visual_canon_compliance": "PASS",
+        "5_real_world_backfill_and_context": "PASS",
+        "6_zero_text_cad_watermark": "PASS",
+        "7_photorealistic_natural_look": "PASS",
+        "8_final_verdict": "PASS_WITH_MINOR_NOTE"
+      }
+    },
+    {
+      "shot_id": "PA1-S05-TRET-TRANSITION-HALL-LIGHTWELL-WC1",
+      "floor_id": "tret",
+      "is_bonus": false,
+      "raw_file": "renders/raw/PA1-S05-TRET-TRANSITION-HALL-LIGHTWELL-WC1.png",
+      "annotated_file": "renders/annotated/05_PA1-S05-TRET-TRANSITION-HALL-LIGHTWELL-WC1.png",
+      "final_attempt": 1,
+      "rejected_prior_attempts": 0,
+      "verdict": "PASS_WITH_MINOR_NOTE",
+      "scorecard_summary": {
+        "1_left_right_spatial_and_neighbor_parity": "PASS — Left: wall-hung lavabo + mirror and white washer-dryer both OUTSIDE WC 1, open oak WC 1 door showing toilet; Right: open-top 1.0x1.8m Gieng Troi lightwell garden.",
+        "2_blind_party_walls_zero_windows": "PASS",
+        "3_cad_architectural_accuracy": "PASS_WITH_MINOR_NOTE — Open north lightwell edge and exterior lavabo/giat say pass; minor note: WC 1 door swings outward into hall and privacy wing wall sits between lavabo and washer-dryer.",
+        "4_visual_canon_compliance": "PASS",
+        "5_real_world_backfill_and_context": "PASS",
+        "6_zero_text_cad_watermark": "PASS",
+        "7_photorealistic_natural_look": "PASS",
+        "8_final_verdict": "PASS_WITH_MINOR_NOTE"
+      }
+    },
+    {
+      "shot_id": "PA1-S06-TRET-DETAIL-WC1",
+      "floor_id": "tret",
+      "is_bonus": false,
+      "raw_file": "renders/raw/PA1-S06-TRET-DETAIL-WC1.png",
+      "annotated_file": "renders/annotated/06_PA1-S06-TRET-DETAIL-WC1.png",
+      "final_attempt": 1,
+      "rejected_prior_attempts": 0,
+      "verdict": "PASS",
+      "scorecard_summary": {
+        "1_left_right_spatial_and_neighbor_parity": "PASS — Toilet left, SE plumbing shaft corner + matte-black rain shower + frameless glass screen + high frosted window overlooking Gieng Troi right.",
+        "2_blind_party_walls_zero_windows": "PASS — Zero windows on blind Axis A wall.",
+        "3_cad_architectural_accuracy": "PASS — Strictly ONLY toilet + shower inside WC 1 (zero interior lavabo).",
+        "4_visual_canon_compliance": "PASS",
+        "5_real_world_backfill_and_context": "PASS",
+        "6_zero_text_cad_watermark": "PASS",
+        "7_photorealistic_natural_look": "PASS",
+        "8_final_verdict": "PASS"
+      }
+    },
+    {
+      "shot_id": "PA1-S07-TRET-ANCHOR-PN1-SAN-SAU",
+      "floor_id": "tret",
+      "is_bonus": false,
+      "raw_file": "renders/raw/PA1-S07-TRET-ANCHOR-PN1-SAN-SAU.png",
+      "annotated_file": "renders/annotated/07_PA1-S07-TRET-ANCHOR-PN1-SAN-SAU.png",
+      "final_attempt": 1,
+      "rejected_prior_attempts": 0,
+      "verdict": "PASS",
+      "scorecard_summary": {
+        "1_left_right_spatial_and_neighbor_parity": "PASS — Left (Axis A) oak king bed + nightstands; Right (Axis B partition) full-height wardrobe + TV niche; Center French doors opening to San Sau.",
+        "2_blind_party_walls_zero_windows": "PASS — Left Axis A wall 100% solid.",
+        "3_cad_architectural_accuracy": "PASS — Outward French doors, granite San Sau, bistro table + 2 chairs, stepping stones, ~2.4m rear privacy wall.",
+        "4_visual_canon_compliance": "PASS",
+        "5_real_world_backfill_and_context": "PASS — Lush banana & coconut palm foliage beyond rear wall (0 dense urban blocks).",
+        "6_zero_text_cad_watermark": "PASS",
+        "7_photorealistic_natural_look": "PASS",
+        "8_final_verdict": "PASS"
+      }
+    },
+    {
+      "shot_id": "PA1-B01-CUTAWAY-TRET",
+      "floor_id": "tret",
+      "is_bonus": true,
+      "raw_file": "renders/raw/PA1-B01-CUTAWAY-TRET.png",
+      "annotated_file": "renders/annotated/08_PA1-B01-CUTAWAY-TRET.png",
+      "final_attempt": 5,
+      "rejected_prior_attempts": 4,
+      "verdict": "PASS_WITH_MINOR_NOTE",
+      "scorecard_summary": {
+        "1_left_right_spatial_and_neighbor_parity": "PASS — Exact SE isometric floor cutaway with blind Axis A & Axis B walls, skewed front apron, sedan, pergola+2 scooters, NE tree.",
+        "2_blind_party_walls_zero_windows": "PASS",
+        "3_cad_architectural_accuracy": "PASS_WITH_MINOR_NOTE — Surgical fix verified: open 700mm oak WC 1 door onto corridor, ONLY toilet + glass shower inside WC 1, BOTH vanity lavabo + mirror and white washer-dryer OUTSIDE WC 1 on Axis 3 wall, open Living/Kitchen, L-stair climbing West, Gieng Troi West of WC 1, continuous North corridor to rear 800mm door, PN 1, San Sau. Minor notes: 4 dining chairs vs 6 CAD (matches S02), and exterior lavabo + washer sit openly facing East along Axis 3 transition rather than inside a separate recessed niche.",
+        "4_visual_canon_compliance": "PASS",
+        "5_real_world_backfill_and_context": "PASS — Clean white architectural cutaway studio stage.",
+        "6_zero_text_cad_watermark": "PASS",
+        "7_photorealistic_natural_look": "PASS",
+        "8_final_verdict": "PASS_WITH_MINOR_NOTE"
+      }
+    },
+    {
+      "shot_id": "PA1-S08-LAU1-ANCHOR-GIAN-THO-BCONG",
+      "floor_id": "lau_1",
+      "is_bonus": false,
+      "raw_file": "renders/raw/PA1-S08-LAU1-ANCHOR-GIAN-THO-BCONG.png",
+      "annotated_file": "renders/annotated/09_PA1-S08-LAU1-ANCHOR-GIAN-THO-BCONG.png",
+      "final_attempt": 2,
+      "rejected_prior_attempts": 1,
+      "verdict": "PASS_WITH_MINOR_NOTE",
+      "scorecard_summary": {
+        "1_left_right_spatial_and_neighbor_parity": "PASS — Balcony looking East->West; Gian Tho walnut altar on Axis 2 slatted oak wall, Red House awning left, Pale-Green House right.",
+        "2_blind_party_walls_zero_windows": "PASS",
+        "3_cad_architectural_accuracy": "PASS_WITH_MINOR_NOTE — Stairwell descends cleanly East below +4.2m slab (0 stairs rising to Tang Mai) and solid roof slab ceiling above (0 skylight cutout). Minor note: stair drop depth looks slightly shallower than 3.8m with glass west-end return.",
+        "4_visual_canon_compliance": "PASS",
+        "5_real_world_backfill_and_context": "PASS",
+        "6_zero_text_cad_watermark": "PASS",
+        "7_photorealistic_natural_look": "PASS",
+        "8_final_verdict": "PASS_WITH_MINOR_NOTE"
+      }
+    },
+    {
+      "shot_id": "PA1-S09-LAU1-REVERSE-GIAN-THO-TO-BCONG",
+      "floor_id": "lau_1",
+      "is_bonus": false,
+      "raw_file": "renders/raw/PA1-S09-LAU1-REVERSE-GIAN-THO-TO-BCONG.png",
+      "annotated_file": "renders/annotated/10_PA1-S09-LAU1-REVERSE-GIAN-THO-TO-BCONG.png",
+      "final_attempt": 1,
+      "rejected_prior_attempts": 0,
+      "verdict": "PASS",
+      "scorecard_summary": {
+        "1_left_right_spatial_and_neighbor_parity": "PASS — Pale-Green House left, Red House right across Nguyen Chi Thanh.",
+        "2_blind_party_walls_zero_windows": "PASS",
+        "3_cad_architectural_accuracy": "PASS — L-stair opening on left with ZERO stairs climbing upward, 4-panel folding glass doors open onto B.Cong Truoc + NE planter receiving sky light via 1.0x1.2m NE roof void.",
+        "4_visual_canon_compliance": "PASS",
+        "5_real_world_backfill_and_context": "PASS",
+        "6_zero_text_cad_watermark": "PASS",
+        "7_photorealistic_natural_look": "PASS",
+        "8_final_verdict": "PASS"
+      }
+    },
+    {
+      "shot_id": "PA1-S10-LAU1-TRANSITION-STAIR-HALL-PN3",
+      "floor_id": "lau_1",
+      "is_bonus": false,
+      "raw_file": "renders/raw/PA1-S10-LAU1-TRANSITION-STAIR-HALL-PN3.png",
+      "annotated_file": "renders/annotated/11_PA1-S10-LAU1-TRANSITION-STAIR-HALL-PN3.png",
+      "final_attempt": 2,
+      "rejected_prior_attempts": 1,
+      "verdict": "PASS",
+      "scorecard_summary": {
+        "1_left_right_spatial_and_neighbor_parity": "PASS — Left: PN 3 850mm sliding interior window + oak bedroom doorway opening into 900mm corridor; Right: Axis B blind wall; Ahead: Giặt Sấy + Thông Tầng.",
+        "2_blind_party_walls_zero_windows": "PASS",
+        "3_cad_architectural_accuracy": "PASS — Hallucinated ceiling skylight from Attempt 1 completely removed (solid white flat gypsum ceiling above stair landing, matching CAD).",
+        "4_visual_canon_compliance": "PASS",
+        "5_real_world_backfill_and_context": "PASS",
+        "6_zero_text_cad_watermark": "PASS",
+        "7_photorealistic_natural_look": "PASS",
+        "8_final_verdict": "PASS"
+      }
+    },
+    {
+      "shot_id": "PA1-S11-LAU1-DETAIL-PN3",
+      "floor_id": "lau_1",
+      "is_bonus": false,
+      "raw_file": "renders/raw/PA1-S11-LAU1-DETAIL-PN3.png",
+      "annotated_file": "renders/annotated/12_PA1-S11-LAU1-DETAIL-PN3.png",
+      "final_attempt": 1,
+      "rejected_prior_attempts": 1,
+      "verdict": "PASS_WITH_MINOR_NOTE",
+      "scorecard_summary": {
+        "1_left_right_spatial_and_neighbor_parity": "PASS — Compact 2.65m PN 3 width, Left wardrobe, Center solid Axis 3 desk wall, Right oak door + matte-charcoal sliding window onto North corridor.",
+        "2_blind_party_walls_zero_windows": "PASS — Axis A blind South wall 100% window-free.",
+        "3_cad_architectural_accuracy": "PASS_WITH_MINOR_NOTE — Strictly honors 600 DPI CAD errata: SOLID Axis 3 desk wall (0 door showing washer) and BOTH door & sliding window on North corridor wall. Minor note: bed headboard is placed along blind South Axis A wall rather than East wall behind camera.",
+        "4_visual_canon_compliance": "PASS",
+        "5_real_world_backfill_and_context": "PASS",
+        "6_zero_text_cad_watermark": "PASS",
+        "7_photorealistic_natural_look": "PASS",
+        "8_final_verdict": "PASS_WITH_MINOR_NOTE"
+      }
+    },
+    {
+      "shot_id": "PA1-S12-LAU1-TRANSITION-GIATSAY-THONGTANG-WC2",
+      "floor_id": "lau_1",
+      "is_bonus": false,
+      "raw_file": "renders/raw/PA1-S12-LAU1-TRANSITION-GIATSAY-THONGTANG-WC2.png",
+      "annotated_file": "renders/annotated/13_PA1-S12-LAU1-TRANSITION-GIATSAY-THONGTANG-WC2.png",
+      "final_attempt": 1,
+      "rejected_prior_attempts": 0,
+      "verdict": "PASS_WITH_MINOR_NOTE",
+      "scorecard_summary": {
+        "1_left_right_spatial_and_neighbor_parity": "PASS — Left: exterior lavabo + mirror + white washer-dryer OUTSIDE WC 2, open oak WC 2 door showing toilet; Right: glass/black-steel balustrade around open Thông Tầng shaft looking down to Trệt greenery.",
+        "2_blind_party_walls_zero_windows": "PASS",
+        "3_cad_architectural_accuracy": "PASS_WITH_MINOR_NOTE — Vertical shaft alignment and exterior lavabo/giat say pass; minor note matches S05 (outward door leaf & privacy wing wall position).",
+        "4_visual_canon_compliance": "PASS",
+        "5_real_world_backfill_and_context": "PASS",
+        "6_zero_text_cad_watermark": "PASS",
+        "7_photorealistic_natural_look": "PASS",
+        "8_final_verdict": "PASS_WITH_MINOR_NOTE"
+      }
+    },
+    {
+      "shot_id": "PA1-S13-LAU1-DETAIL-WC2",
+      "floor_id": "lau_1",
+      "is_bonus": false,
+      "raw_file": "renders/raw/PA1-S13-LAU1-DETAIL-WC2.png",
+      "annotated_file": "renders/annotated/14_PA1-S13-LAU1-DETAIL-WC2.png",
+      "final_attempt": 1,
+      "rejected_prior_attempts": 0,
+      "verdict": "PASS",
+      "scorecard_summary": {
+        "1_left_right_spatial_and_neighbor_parity": "PASS — Exact vertical twin to S06 (WC 1): toilet + SE shaft rain shower + glass partition + high frosted window overlooking Thông Tầng, 0 interior lavabo.",
+        "2_blind_party_walls_zero_windows": "PASS",
+        "3_cad_architectural_accuracy": "PASS",
+        "4_visual_canon_compliance": "PASS",
+        "5_real_world_backfill_and_context": "PASS",
+        "6_zero_text_cad_watermark": "PASS",
+        "7_photorealistic_natural_look": "PASS",
+        "8_final_verdict": "PASS"
+      }
+    },
+    {
+      "shot_id": "PA1-S14-LAU1-ANCHOR-PN2-BCONG-SAU",
+      "floor_id": "lau_1",
+      "is_bonus": false,
+      "raw_file": "renders/raw/PA1-S14-LAU1-ANCHOR-PN2-BCONG-SAU.png",
+      "annotated_file": "renders/annotated/15_PA1-S14-LAU1-ANCHOR-PN2-BCONG-SAU.png",
+      "final_attempt": 1,
+      "rejected_prior_attempts": 0,
+      "verdict": "PASS",
+      "scorecard_summary": {
+        "1_left_right_spatial_and_neighbor_parity": "PASS — Vertical twin to S07: Axis A king bed left, wardrobe+TV partition right, outward French doors onto bare dark granite B.Công Sau + glass/black-steel balustrade.",
+        "2_blind_party_walls_zero_windows": "PASS",
+        "3_cad_architectural_accuracy": "PASS",
+        "4_visual_canon_compliance": "PASS",
+        "5_real_world_backfill_and_context": "PASS — Open lush tropical foliage and green rice fields beyond rear lot.",
+        "6_zero_text_cad_watermark": "PASS",
+        "7_photorealistic_natural_look": "PASS",
+        "8_final_verdict": "PASS"
+      }
+    },
+    {
+      "shot_id": "PA1-B02-CUTAWAY-LAU1",
+      "floor_id": "lau_1",
+      "is_bonus": true,
+      "raw_file": "renders/raw/PA1-B02-CUTAWAY-LAU1.png",
+      "annotated_file": "renders/annotated/16_PA1-B02-CUTAWAY-LAU1.png",
+      "final_attempt": 3,
+      "rejected_prior_attempts": 2,
+      "verdict": "PASS",
+      "scorecard_summary": {
+        "1_left_right_spatial_and_neighbor_parity": "PASS — Exact isometric parity with B01: B.Công Trước + NE planter, Gian Thờ altar facing East on slatted partition, L-stair stopping cleanly at +4.2m (0 stairs rising to Tang Mai).",
+        "2_blind_party_walls_zero_windows": "PASS",
+        "3_cad_architectural_accuracy": "PASS — Attempt 3 surgical fix verified: solid opaque drywall encloses WC 2 (toilet + shower ONLY), exterior vanity lavabo + mirror + white washer-dryer sit openly in North corridor alcove OUTSIDE WC 2, glass safety rail edges Thông Tầng void over Trệt foliage, PN 3 keeps SOLID Axis 3 desk wall + North hallway door & sliding window, continuous North corridor exits via 800mm door onto bare granite B.Công Sau, PN 2 clean.",
+        "4_visual_canon_compliance": "PASS",
+        "5_real_world_backfill_and_context": "PASS — Clean white architectural cutaway studio stage.",
+        "6_zero_text_cad_watermark": "PASS",
+        "7_photorealistic_natural_look": "PASS",
+        "8_final_verdict": "PASS"
+      }
+    },
+    {
+      "shot_id": "PA1-S15-MAI-ANCHOR-OBLIQUE-SW",
+      "floor_id": "tang_mai",
+      "is_bonus": false,
+      "raw_file": "renders/raw/PA1-S15-MAI-ANCHOR-OBLIQUE-SW.png",
+      "annotated_file": "renders/annotated/17_PA1-S15-MAI-ANCHOR-OBLIQUE-SW.png",
+      "final_attempt": 1,
+      "rejected_prior_attempts": 0,
+      "verdict": "PASS_WITH_MINOR_NOTE",
+      "scorecard_summary": {
+        "1_left_right_spatial_and_neighbor_parity": "PASS — Looking NE from SW: Pale-Green House left (Axis B), Red House right (Axis A), zero blind party-wall windows.",
+        "2_blind_party_walls_zero_windows": "PASS",
+        "3_cad_architectural_accuracy": "PASS_WITH_MINOR_NOTE — Flat concrete roof at +7.800 with ZERO stair penthouse/hatch, N-S 1000L stainless tank straddling Axis 3, East-tilted NLMT collector south of tank, dark louver+glass skylight over Thông Tầng, 800x1000mm SW rear cutout, 1000x1200mm NE front void. Minor note: rear Axis 5 facade below roof slab compresses B.Công Sau width into a narrower SW balcony recess in oblique high view.",
+        "4_visual_canon_compliance": "PASS",
+        "5_real_world_backfill_and_context": "PASS — Banana/coconut palms at rear foreground + authentic Nghia Lo urban context ahead.",
+        "6_zero_text_cad_watermark": "PASS",
+        "7_photorealistic_natural_look": "PASS",
+        "8_final_verdict": "PASS_WITH_MINOR_NOTE"
+      }
+    },
+    {
+      "shot_id": "PA1-S16-MAI-OBLIQUE-NE",
+      "floor_id": "tang_mai",
+      "is_bonus": false,
+      "raw_file": "renders/raw/PA1-S16-MAI-OBLIQUE-NE.png",
+      "annotated_file": "renders/annotated/18_PA1-S16-MAI-OBLIQUE-NE.png",
+      "final_attempt": 1,
+      "rejected_prior_attempts": 0,
+      "verdict": "PASS",
+      "scorecard_summary": {
+        "1_left_right_spatial_and_neighbor_parity": "PASS — Looking SW from NE front: Red House left (Axis A), Pale-Green House right (Axis B), green front street veranda/NE tree.",
+        "2_blind_party_walls_zero_windows": "PASS",
+        "3_cad_architectural_accuracy": "PASS — Clear 1000x1200mm NE void cutout framed by continuing Axis B perimeter beam, flat roof with zero stair penthouse, exact N-S 1000L tank + East-tilted NLMT + central louver skylight + SW rear cutout.",
+        "4_visual_canon_compliance": "PASS",
+        "5_real_world_backfill_and_context": "PASS — Open lush palms and green rice fields beyond rear WSW horizon.",
+        "6_zero_text_cad_watermark": "PASS",
+        "7_photorealistic_natural_look": "PASS",
+        "8_final_verdict": "PASS"
+      }
+    },
+    {
+      "shot_id": "PA1-S17-MAI-DETAIL-MEP-SKYLIGHT",
+      "floor_id": "tang_mai",
+      "is_bonus": false,
+      "raw_file": "renders/raw/PA1-S17-MAI-DETAIL-MEP-SKYLIGHT.png",
+      "annotated_file": "renders/annotated/19_PA1-S17-MAI-DETAIL-MEP-SKYLIGHT.png",
+      "final_attempt": 1,
+      "rejected_prior_attempts": 0,
+      "verdict": "PASS",
+      "scorecard_summary": {
+        "1_left_right_spatial_and_neighbor_parity": "PASS — Clean eye-level roof detail looking WSW along roof parapet (0 penthouse).",
+        "2_blind_party_walls_zero_windows": "PASS",
+        "3_cad_architectural_accuracy": "PASS — Horizontal stainless 1000L tank oriented N-S on steel frame, vacuum-tube NLMT tilting East immediately south, dark grey steel louver+glass skylight west over Thông Tầng.",
+        "4_visual_canon_compliance": "PASS",
+        "5_real_world_backfill_and_context": "PASS",
+        "6_zero_text_cad_watermark": "PASS",
+        "7_photorealistic_natural_look": "PASS",
+        "8_final_verdict": "PASS"
+      }
+    },
+    {
+      "shot_id": "PA1-S18-MAI-DETAIL-REAR-CUTOUT",
+      "floor_id": "tang_mai",
+      "is_bonus": false,
+      "raw_file": "renders/raw/PA1-S18-MAI-DETAIL-REAR-CUTOUT.png",
+      "annotated_file": "renders/annotated/20_PA1-S18-MAI-DETAIL-REAR-CUTOUT.png",
+      "final_attempt": 1,
+      "rejected_prior_attempts": 0,
+      "verdict": "PASS",
+      "scorecard_summary": {
+        "1_left_right_spatial_and_neighbor_parity": "PASS — Standing on Tầng Mái SW corner looking WSW past Pale-Green roof (right) & Red roof (left edge) over rear banana/coconut palms & open rice fields.",
+        "2_blind_party_walls_zero_windows": "PASS",
+        "3_cad_architectural_accuracy": "PASS — Open 800x1000mm SW corner roof cutout framed by perimeter roof beam directly over B.Công Sau floor below, clean waterproofed concrete deck + corner drain.",
+        "4_visual_canon_compliance": "PASS",
+        "5_real_world_backfill_and_context": "PASS — Open tropical foliage & rice fields behind house.",
+        "6_zero_text_cad_watermark": "PASS",
+        "7_photorealistic_natural_look": "PASS",
+        "8_final_verdict": "PASS"
+      }
+    },
+    {
+      "shot_id": "PA1-S19-MAI-DETAIL-FRONT-VOID",
+      "floor_id": "tang_mai",
+      "is_bonus": false,
+      "raw_file": "renders/raw/PA1-S19-MAI-DETAIL-FRONT-VOID.png",
+      "annotated_file": "renders/annotated/21_PA1-S19-MAI-DETAIL-FRONT-VOID.png",
+      "final_attempt": 1,
+      "rejected_prior_attempts": 0,
+      "verdict": "PASS",
+      "scorecard_summary": {
+        "1_left_right_spatial_and_neighbor_parity": "PASS — Looking ENE out to Nguyen Chi Thanh: Pale-Green House left, Red House right, 1000L stainless tank edge foreground right.",
+        "2_blind_party_walls_zero_windows": "PASS",
+        "3_cad_architectural_accuracy": "PASS — Crisp open 1000x1200mm NE roof cutout revealing shrub canopy in Lầu 1 NE corner balcony planter directly below, framed by clean parapet.",
+        "4_visual_canon_compliance": "PASS",
+        "5_real_world_backfill_and_context": "PASS — Authentic Nguyen Chi Thanh streetscape.",
+        "6_zero_text_cad_watermark": "PASS",
+        "7_photorealistic_natural_look": "PASS",
+        "8_final_verdict": "PASS"
+      }
+    }
+  ],
+  "archived_rejected_attempts": [
+    {
+      "shot_id": "PA1-S01-TRET-ANCHOR-EXTERIOR",
+      "file": "/home/chot-nhanh/.gemini/antigravity/brain/0e065fab-d9e9-4c75-94ea-9e92fb4985a5/scratch/pa1_rejected/PA1-S01_attempt1.png",
+      "reason": "Narrow townhouse with right side alley, stray 3rd gate wing, roof parapet step, minor signage text"
+    },
+    {
+      "shot_id": "PA1-S01-TRET-ANCHOR-EXTERIOR",
+      "file": "/home/chot-nhanh/.gemini/antigravity/brain/0e065fab-d9e9-4c75-94ea-9e92fb4985a5/scratch/pa1_rejected/PA1-S01_attempt2.png",
+      "reason": "Open right side alley, East-facing sedan, scooters outside on street apron, stepped roof box, 2F soffit light dot"
+    },
+    {
+      "shot_id": "PA1-S02-TRET-ANCHOR-LIVING-KITCHEN",
+      "file": "/home/chot-nhanh/.gemini/antigravity/brain/0e065fab-d9e9-4c75-94ea-9e92fb4985a5/scratch/pa1_rejected/PA1-S02_attempt1.png",
+      "reason": "5-blade dining fan, stray vertical steel post on TV wall & straight stair start"
+    },
+    {
+      "shot_id": "PA1-S03-TRET-REVERSE-KITCHEN-TO-YARD",
+      "file": "/home/chot-nhanh/.gemini/antigravity/brain/0e065fab-d9e9-4c75-94ea-9e92fb4985a5/scratch/pa1_rejected/PA1-S03_attempt1.png",
+      "reason": "Hallucinated U-stair switchback steps climbing East at Axis 2 instead of open under-stair floor"
+    },
+    {
+      "shot_id": "PA1-S04-TRET-TRANSITION-YARD-TO-HIEN",
+      "file": "/home/chot-nhanh/.gemini/antigravity/brain/0e065fab-d9e9-4c75-94ea-9e92fb4985a5/scratch/pa1_rejected/PA1-S04_attempt1.png",
+      "reason": "Open right side alley, window in blind Axis B wall, missing 1F right stairwell wall"
+    },
+    {
+      "shot_id": "PA1-S04-TRET-TRANSITION-YARD-TO-HIEN",
+      "file": "/home/chot-nhanh/.gemini/antigravity/brain/0e065fab-d9e9-4c75-94ea-9e92fb4985a5/scratch/pa1_rejected/PA1-S04_attempt2.png",
+      "reason": "Stepped-down right 2F terrace & extra vertical window breaking S01 facade parity; extra 3rd scooter"
+    },
+    {
+      "shot_id": "PA1-S08-LAU1-ANCHOR-GIAN-THO-BCONG",
+      "file": "/home/chot-nhanh/.gemini/antigravity/brain/0e065fab-d9e9-4c75-94ea-9e92fb4985a5/scratch/pa1_rejected/PA1-S08_attempt1.png",
+      "reason": "Impossible Escher stair climbing upward East->West from +4.2m floor + hallucinated stairwell skylight cutout"
+    },
+    {
+      "shot_id": "PA1-S10-LAU1-TRANSITION-STAIR-HALL-PN3",
+      "file": "/home/chot-nhanh/.gemini/antigravity/brain/0e065fab-d9e9-4c75-94ea-9e92fb4985a5/scratch/pa1_rejected/PA1-S10_attempt1.png",
+      "reason": "Hallucinated stairwell ceiling skylight over +4.2m stair landing"
+    },
+    {
+      "shot_id": "PA1-S11-LAU1-DETAIL-PN3",
+      "file": "/home/chot-nhanh/.gemini/antigravity/brain/0e065fab-d9e9-4c75-94ea-9e92fb4985a5/scratch/pa1_rejected/PA1-S11_alt_v2.jpg",
+      "reason": "Unused alternate generation archived in favor of canonical PA1-S11-LAU1-DETAIL-PN3.png"
+    },
+    {
+      "shot_id": "PA1-B01-CUTAWAY-TRET",
+      "file": "/home/chot-nhanh/.gemini/antigravity/brain/0e065fab-d9e9-4c75-94ea-9e92fb4985a5/scratch/pa1_rejected/PA1-B01_attempt1.jpg",
+      "reason": "Pre-screened cutaway attempt archived prior to QA submission"
+    },
+    {
+      "shot_id": "PA1-B01-CUTAWAY-TRET",
+      "file": "/home/chot-nhanh/.gemini/antigravity/brain/0e065fab-d9e9-4c75-94ea-9e92fb4985a5/scratch/pa1_rejected/PA1-B01_attempt2.jpg",
+      "reason": "Pre-screened cutaway attempt archived prior to QA submission"
+    },
+    {
+      "shot_id": "PA1-B01-CUTAWAY-TRET",
+      "file": "/home/chot-nhanh/.gemini/antigravity/brain/0e065fab-d9e9-4c75-94ea-9e92fb4985a5/scratch/pa1_rejected/PA1-B01_attempt3.jpg",
+      "reason": "Pre-screened cutaway attempt archived prior to QA submission"
+    },
+    {
+      "shot_id": "PA1-B01-CUTAWAY-TRET",
+      "file": "/home/chot-nhanh/.gemini/antigravity/brain/0e065fab-d9e9-4c75-94ea-9e92fb4985a5/scratch/pa1_rejected/PA1-B01_attempt4.png",
+      "reason": "HARD REJECT: Lavabo + mirror inside enclosed 4-walled WC 1 (no North door, only washer outside); stray red slat in South living corner"
+    },
+    {
+      "shot_id": "PA1-B02-CUTAWAY-LAU1",
+      "file": "/home/chot-nhanh/.gemini/antigravity/brain/0e065fab-d9e9-4c75-94ea-9e92fb4985a5/scratch/pa1_rejected/PA1-B02_attempt1.jpg",
+      "reason": "Coordinator pre-screen reject: altar on South wall, PN3 West door instead of North wall, inverted Thong Tang slab cutout"
+    },
+    {
+      "shot_id": "PA1-B02-CUTAWAY-LAU1",
+      "file": "/home/chot-nhanh/.gemini/antigravity/brain/0e065fab-d9e9-4c75-94ea-9e92fb4985a5/scratch/pa1_rejected/PA1-B02_attempt2.png",
+      "reason": "HARD REJECT: Washer-dryer behind blocking North wall & lavabo inside single WC 2 enclosure separated only by clear glass"
+    }
+  ],
+  "presentation_and_docs_verification": {
+    "status": "PASS",
+    "raw_png_count": 21,
+    "annotated_png_count": 21,
+    "representative_annotated_cards_visually_verified": [
+      "renders/annotated/01_PA1-S01-TRET-ANCHOR-EXTERIOR.png",
+      "renders/annotated/02_PA1-S02-TRET-ANCHOR-LIVING-KITCHEN.png",
+      "renders/annotated/03_PA1-S03-TRET-REVERSE-KITCHEN-TO-YARD.png",
+      "renders/annotated/05_PA1-S05-TRET-TRANSITION-HALL-LIGHTWELL-WC1.png",
+      "renders/annotated/07_PA1-S07-TRET-ANCHOR-PN1-SAN-SAU.png",
+      "renders/annotated/08_PA1-B01-CUTAWAY-TRET.png",
+      "renders/annotated/12_PA1-S11-LAU1-DETAIL-PN3.png",
+      "renders/annotated/13_PA1-S12-LAU1-TRANSITION-GIATSAY-THONGTANG-WC2.png",
+      "renders/annotated/16_PA1-B02-CUTAWAY-LAU1.png",
+      "renders/annotated/17_PA1-S15-MAI-ANCHOR-OBLIQUE-SW.png",
+      "renders/annotated/21_PA1-S19-MAI-DETAIL-FRONT-VOID.png"
+    ],
+    "html_lookbook": {
+      "path": "PA1_TRINH_CHIEU_CHU_NHA.html",
+      "shots_total": 21,
+      "is_rendered_true": 21,
+      "unique_local_media_refs": 46,
+      "broken_refs": 0,
+      "inline_js_node_check": "PASS (exit 0)",
+      "no_interim_pause_banner": true,
+      "mobile_senior_zoom_verified": "18-19px base, sticky A-/A/A+ font controls, touch-action:none 1x-4x pinch/pan/tap zoom lightbox, zoomable 3-floor CAD maps, Before/After slider"
+    },
+    "github_pages_docs_bundle": {
+      "path": "/home/chot-nhanh/Downloads/demo/docs",
+      "nojekyll_present": true,
+      "index_html": "/home/chot-nhanh/Downloads/demo/docs/index.html",
+      "docs_shots_total": 21,
+      "docs_is_rendered_true": 21,
+      "docs_unique_local_media_refs": 46,
+      "docs_broken_refs": 0,
+      "docs_inline_js_node_check": "PASS (exit 0)",
+      "raw_webp_count": 21,
+      "annotated_webp_count": 21,
+      "maps_webp_count": 3,
+      "site_photo_jpg_count": 2,
+      "bundle_size": "9.2M"
+    },
+    "catalog_markdown": {
+      "path": "renders/DANH_MUC_ANH_PA1.md",
+      "links_checked": 45,
+      "broken_links": 0,
+      "shot_mentions": 42
+    },
+    "data_validator_cmd": "python3 -B /home/chot-nhanh/Downloads/demo/validate_data.py",
+    "data_validator_result": "PASSED: 0 errors, 0 warning(s)."
+  }
+}
