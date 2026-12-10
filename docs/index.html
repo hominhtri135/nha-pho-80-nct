@@ -563,6 +563,7 @@
       box-shadow: 0 3px 12px rgba(24, 30, 38, 0.05);
       display: flex;
       flex-direction: column;
+      scroll-margin-top: 96px;
       transition: transform 0.16s ease, box-shadow 0.16s ease;
     }
     .shot-card:hover {
@@ -750,6 +751,7 @@
     .card-act-btn:hover { opacity: 0.92; }
 
     /* Interactive 3-Floor Camera Maps */
+    #camera-maps-section { scroll-margin-top: 96px; }
     .maps-box {
       background: var(--card);
       border: 1px solid var(--border);
@@ -799,16 +801,16 @@
       display: block;
     }
     .map-zoom-hint {
-      position: absolute;
-      right: 6px;
-      bottom: 6px;
-      background: rgba(18, 23, 29, 0.84);
-      color: #fff;
-      padding: 4px 8px;
-      border-radius: 5px;
-      font-size: 10.5px;
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+      gap: 5px;
+      background: #1B222A;
+      color: #F2F5F8;
+      padding: 5px 10px;
+      font-size: 11px;
       font-weight: 700;
-      max-width: calc(100% - 12px);
+      border-top: 1px solid var(--border);
     }
     .map-jump-header {
       margin: 10px 0 8px;
@@ -1351,6 +1353,12 @@
       .lb-nav { display: none !important; }
       .lb-info-drawer { bottom: 42px; max-height: 55dvh; }
       .lb-toast { top: 38px; bottom: auto; }
+      .ba-img-box { max-height: calc(100dvh - 110px); }
+      .ba-compare-stage {
+        max-width: min(100%, calc((100dvh - 88px) * 1.5));
+        max-height: calc(100dvh - 88px);
+      }
+      #camera-maps-section, .shot-card { scroll-margin-top: 12px; }
     }
   </style>
 </head>
@@ -1859,8 +1867,7 @@
       }).join('');
 
       if (SHOTS.length > 0 && SHOTS[0].is_rendered) {
-        const s0Src = globalMode === 'annotated' ? SHOTS[0].annotated_src : SHOTS[0].raw_src;
-        if (baAfterImg) baAfterImg.src = s0Src;
+        if (baAfterImg) baAfterImg.src = SHOTS[0].raw_src;
         if (baSliderAfter) baSliderAfter.src = SHOTS[0].raw_src;
       }
     }
@@ -2031,6 +2038,7 @@
       lbInfoOpen = Boolean(open);
       lbInfoDrawer.classList.toggle('open', lbInfoOpen);
       lbCapToggle.classList.toggle('active', lbInfoOpen);
+      if (lbInfoOpen) lbToast.classList.remove('show');
       if (lbInfoOpen && lbHudHidden) setHudHidden(false);
     }
 
