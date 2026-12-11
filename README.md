@@ -1,7 +1,8 @@
 # Bộ Dữ Liệu Lõi Kiến Trúc & Trình Chiếu 3D — Nhà Ở Gia Đình 80 Nguyễn Chí Thanh, Quảng Ngãi
 
 - **Trang trình chiếu trực tuyến cho Chủ đầu tư (Tối ưu điện thoại & người lớn tuổi):**  
-  - **Phương án 1 (`PA1` — `25/25` góc đã kiểm duyệt QA/QC):** 👉 **[https://hominhtri135.github.io/nha-pho-80-nct/](https://hominhtri135.github.io/nha-pho-80-nct/)** *(bản ngoại tuyến: [`phuong-an-1/PA1_TRINH_CHIEU_CHU_NHA.html`](phuong-an-1/PA1_TRINH_CHIEU_CHU_NHA.html))*
+  - **Cổng xem tổng hợp (1 link duy nhất cho cả 2 phương án):** 👉 **[https://hominhtri135.github.io/nha-pho-80-nct/](https://hominhtri135.github.io/nha-pho-80-nct/)** *(bản ngoại tuyến: [`TRINH_CHIEU_TONG_80_NCT.html`](TRINH_CHIEU_TONG_80_NCT.html))*
+  - **Phương án 1 (`PA1` — `25/25` góc đã kiểm duyệt QA/QC):** 👉 **[https://hominhtri135.github.io/nha-pho-80-nct/phuong-an-1/](https://hominhtri135.github.io/nha-pho-80-nct/phuong-an-1/)** *(bản ngoại tuyến: [`phuong-an-1/PA1_TRINH_CHIEU_CHU_NHA.html`](phuong-an-1/PA1_TRINH_CHIEU_CHU_NHA.html))*
   - **Phương án 2 (`PA2` — `21/21` góc dựng nhanh chờ rà soát QA/QC):** 👉 **[https://hominhtri135.github.io/nha-pho-80-nct/phuong-an-2/](https://hominhtri135.github.io/nha-pho-80-nct/phuong-an-2/)** *(bản ngoại tuyến: [`phuong-an-2/PA2_TRINH_CHIEU_CHU_NHA.html`](phuong-an-2/PA2_TRINH_CHIEU_CHU_NHA.html))*
 - **Chủ đầu tư:** Ông Hồ Kỳ Nhân
 - **Địa điểm xây dựng:** 80 Nguyễn Chí Thanh, P. Nghĩa Lộ, Tỉnh Quảng Ngãi (`15.123530, 108.778218`)
@@ -32,12 +33,15 @@ nha-pho-80-nct/
 ├── .gitignore                               # Bỏ qua file tạm Python/OS (__pycache__, *.pyc, *.tmp, *.log)
 ├── 122026.HSTK CO SO -  PHUONG AN - 80 NCT.pdf  # Hồ sơ thiết kế cơ sở gốc (6 trang A3)
 ├── SO_SANH_2_PHUONG_AN.md                   # Bảng so sánh dễ hiểu PA1 vs PA2 cho Chủ nhà
+├── TRINH_CHIEU_TONG_80_NCT.html             # Trang cổng tổng hợp ngoại tuyến (trỏ tới PA1 & PA2)
 ├── DATA_ARCHITECTURE_ADR.md                 # Kiến trúc dữ liệu lõi, 5 cấp nguồn gốc & quy chuẩn toán học
 ├── validate_data.py                         # Script kiểm định toán học tự động (Python 3 chuẩn)
 ├── docs/                                    # Gói web tĩnh nhẹ cho GitHub Pages (WebP tối ưu di động)
 │   ├── .nojekyll
-│   ├── index.html                           # Lookbook di động tương tác 25/25 góc PA1 (có nút chuyển PA2)
+│   ├── index.html                           # Trang cổng xem chung duy nhất (chọn PA1, PA2 & so sánh nhanh)
 │   ├── assets/                              # WebP 25 ảnh gốc, 25 thẻ 3200px, 3 bản đồ CAD PA1
+│   ├── phuong-an-1/                         # Lookbook di động 25/25 góc PA1 (dùng chung ../assets/)
+│   │   └── index.html
 │   └── phuong-an-2/                         # Lookbook di động 21/21 góc PA2 (bản dựng nhanh chờ QA/QC)
 │       ├── index.html
 │       └── assets/{raw,annotated,maps}/*.webp
@@ -75,8 +79,9 @@ nha-pho-80-nct/
 
 ## 3. Tài Liệu Kiến Trúc Dành Cho Chủ Nhà
 
-1. **Xem trực tiếp bộ ảnh hoàn thiện PA1 & dựng nhanh PA2:**  
-   - PA1: [`https://hominhtri135.github.io/nha-pho-80-nct/`](https://hominhtri135.github.io/nha-pho-80-nct/) · [`phuong-an-1/renders/DANH_MUC_ANH_PA1.md`](phuong-an-1/renders/DANH_MUC_ANH_PA1.md)  
+1. **Xem trực tiếp cổng tổng hợp & từng phương án:**  
+   - Cổng tổng hợp (gốc): [`https://hominhtri135.github.io/nha-pho-80-nct/`](https://hominhtri135.github.io/nha-pho-80-nct/) · [`TRINH_CHIEU_TONG_80_NCT.html`](TRINH_CHIEU_TONG_80_NCT.html)
+   - PA1 (Đã kiểm duyệt QA/QC): [`https://hominhtri135.github.io/nha-pho-80-nct/phuong-an-1/`](https://hominhtri135.github.io/nha-pho-80-nct/phuong-an-1/) · [`phuong-an-1/renders/DANH_MUC_ANH_PA1.md`](phuong-an-1/renders/DANH_MUC_ANH_PA1.md)  
    - PA2 (Bản dựng nhanh): [`https://hominhtri135.github.io/nha-pho-80-nct/phuong-an-2/`](https://hominhtri135.github.io/nha-pho-80-nct/phuong-an-2/) · [`phuong-an-2/renders/DANH_MUC_ANH_PA2.md`](phuong-an-2/renders/DANH_MUC_ANH_PA2.md)
 2. **So sánh 2 phương án:** Xem [`SO_SANH_2_PHUONG_AN.md`](SO_SANH_2_PHUONG_AN.md) để đối chiếu nhanh từng tầng, điểm mạnh/đánh đổi thực tế giữa PA1 và PA2.
 3. **Đọc chi tiết từng phương án:** [`phuong-an-1/00_TONG_QUAN_CHO_CHU_NHA.md`](phuong-an-1/00_TONG_QUAN_CHO_CHU_NHA.md) và [`phuong-an-2/00_TONG_QUAN_CHO_CHU_NHA.md`](phuong-an-2/00_TONG_QUAN_CHO_CHU_NHA.md). Mỗi tài liệu tách rõ:

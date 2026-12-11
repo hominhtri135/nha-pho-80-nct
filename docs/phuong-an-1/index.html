@@ -1,0 +1,2386 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Trình chiếu Phương Án 1 (PA1) — Nhà ở gia đình Ông Hồ Kỳ Nhân</title>
+  <style>
+    :root {
+      --slate: #1E242B;
+      --slate-2: #2A323C;
+      --gold: #C29B6C;
+      --gold-dark: #8C6432;
+      --gold-soft: #F3E8D8;
+      --cream: #FAF9F6;
+      --card: #FFFFFF;
+      --border: #DCD5C7;
+      --text: #1A1F26;
+      --muted: #4B535D;
+      --teal: #1E5449;
+      --bronze: #7A542E;
+      --text-scale: 1;
+      --shadow: 0 6px 20px rgba(20, 26, 33, 0.06);
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html {
+      font-size: 16px;
+      scroll-behavior: smooth;
+      -webkit-text-size-adjust: 100%;
+      max-width: 100%;
+      overflow-x: clip;
+    }
+    body {
+      margin: 0;
+      max-width: 100%;
+      overflow-x: clip;
+      font-family: 'Noto Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
+      background: var(--cream);
+      color: var(--text);
+      font-size: 15px;
+      line-height: 1.58;
+      overflow-wrap: break-word;
+    }
+    a { color: inherit; }
+    button {
+      font-family: inherit;
+      touch-action: manipulation;
+    }
+    img, svg {
+      max-width: 100%;
+      height: auto;
+    }
+    code { overflow-wrap: anywhere; }
+    section, header, footer, .container,
+    .hero-kpis > *, .tiers-grid > *, .ba-grid > *, .ba-notes > *,
+    .gallery-grid > *, .shot-card, .shot-body, .spec-row > *,
+    .map-chips-grid > *, .map-shot-chip, .toolbar > *, .tabs,
+    .lb-title-wrap, .lb-title {
+      min-width: 0;
+      max-width: 100%;
+    }
+
+    /* Mobile-First Base Container (0px+ / 320px+) */
+    .container {
+      width: 100%;
+      margin: 0 auto;
+      padding: 0 12px;
+    }
+
+    /* Hero */
+    .hero {
+      background: linear-gradient(135deg, #171C22 0%, #242C36 100%);
+      color: #fff;
+      border-bottom: 3px solid var(--gold);
+      padding: 14px 0 12px;
+    }
+    .hero-top {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 10px;
+    }
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(194, 155, 108, 0.2);
+      border: 1px solid rgba(194, 155, 108, 0.55);
+      color: #F7DFBC;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 10.5px;
+      font-weight: 700;
+      letter-spacing: 0.3px;
+      text-transform: uppercase;
+      line-height: 1.35;
+    }
+    .hero-top-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+    .plan-switch-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: rgba(194, 155, 108, 0.16);
+      border: 1px solid rgba(194, 155, 108, 0.72);
+      color: #F7DFBC;
+      font-size: 12px;
+      font-weight: 800;
+      text-decoration: none;
+      white-space: nowrap;
+      transition: background 0.15s ease, transform 0.15s ease;
+    }
+    .plan-switch-pill:hover {
+      background: rgba(194, 155, 108, 0.32);
+    }
+    .hero h1 {
+      margin: 8px 0 5px;
+      font-size: clamp(19px, 5vw, 28px);
+      line-height: 1.28;
+      font-weight: 800;
+    }
+    .hero-sub {
+      margin: 0;
+      color: #DCE3EB;
+      font-size: calc(13.5px * var(--text-scale));
+      line-height: 1.48;
+    }
+    .hero-kpis {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 8px;
+      margin-top: 12px;
+    }
+    .kpi {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: 10px;
+      padding: 8px 10px;
+    }
+    .kpi-label {
+      font-size: 10px;
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
+      color: #E7C99C;
+      font-weight: 700;
+    }
+    .kpi-val {
+      margin-top: 2px;
+      font-size: calc(13px * var(--text-scale));
+      font-weight: 800;
+      color: #fff;
+      line-height: 1.28;
+    }
+    .kpi-note {
+      font-size: calc(11.5px * var(--text-scale));
+      color: #C9D2DC;
+      margin-top: 2px;
+      line-height: 1.32;
+    }
+
+    /* Sections */
+    .section { padding: 14px 0; }
+    .section-title {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 17px;
+      font-weight: 800;
+      margin: 0 0 6px;
+      color: var(--slate);
+      line-height: 1.3;
+    }
+    .section-title::before {
+      content: "";
+      width: 4px;
+      height: 1.15em;
+      border-radius: 2px;
+      background: var(--gold);
+      display: inline-block;
+      flex-shrink: 0;
+    }
+    .section-desc {
+      margin: 0 0 12px;
+      color: var(--muted);
+      font-size: calc(13.5px * var(--text-scale));
+      line-height: 1.48;
+    }
+
+    /* 3-Tier Transparency Banner */
+    .tiers-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      gap: 10px;
+    }
+    .tier-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 11px;
+      padding: 13px 14px;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.04);
+      border-top: 3px solid var(--gold);
+    }
+    .tier-card.tier-1 { border-top-color: #2A5C53; }
+    .tier-card.tier-2 { border-top-color: #C29B6C; }
+    .tier-card.tier-3 { border-top-color: #9A4A3A; }
+    .tier-badge {
+      display: inline-block;
+      font-size: 10px;
+      font-weight: 800;
+      padding: 3px 7px;
+      border-radius: 5px;
+      margin-bottom: 5px;
+    }
+    .tier-1 .tier-badge { background: #E3F1ED; color: #19443C; }
+    .tier-2 .tier-badge { background: #F5ECE0; color: #65451E; }
+    .tier-3 .tier-badge { background: #F7E8E5; color: #752B1E; }
+    .tier-card h3 {
+      margin: 0 0 5px;
+      font-size: calc(15px * var(--text-scale));
+      line-height: 1.34;
+    }
+    .tier-card ul {
+      margin: 0;
+      padding-left: 16px;
+      font-size: calc(13.2px * var(--text-scale));
+      color: #262E36;
+      line-height: 1.5;
+    }
+    .tier-card li { margin-bottom: 4px; }
+
+    /* Before / After Section + Touch Slider */
+    .ba-wrapper {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 11px;
+      padding: 12px;
+      box-shadow: var(--shadow);
+    }
+    .ba-header-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+    .ba-view-switch {
+      display: inline-flex;
+      background: #EAE4D8;
+      padding: 2px;
+      border-radius: 9px;
+      border: 1px solid var(--border);
+      gap: 2px;
+    }
+    .ba-switch-btn {
+      border: none;
+      background: transparent;
+      height: 32px;
+      padding: 0 11px;
+      border-radius: 7px;
+      font-size: 12px;
+      font-weight: 700;
+      color: #463E34;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+    .ba-switch-btn.active {
+      background: var(--slate);
+      color: #fff;
+    }
+    .ba-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      gap: 12px;
+      align-items: stretch;
+    }
+    .ba-card {
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      overflow: hidden;
+      background: #FAF9F6;
+      display: flex;
+      flex-direction: column;
+    }
+    .ba-head {
+      padding: 8px 10px;
+      font-weight: 800;
+      font-size: 11.5px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 4px 8px;
+    }
+    .ba-head.before { background: #EAE4DA; color: #3B342B; }
+    .ba-head.after { background: var(--slate); color: #fff; }
+    .ba-img-box {
+      position: relative;
+      background: #14181D;
+      aspect-ratio: 3 / 2;
+      overflow: hidden;
+      cursor: zoom-in;
+    }
+    .ba-img-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .ba-tap-badge {
+      position: absolute;
+      right: 8px;
+      bottom: 8px;
+      background: rgba(18, 23, 29, 0.84);
+      color: #fff;
+      font-size: 11px;
+      font-weight: 700;
+      padding: 4px 8px;
+      border-radius: 6px;
+      pointer-events: none;
+    }
+    .ba-body {
+      padding: 10px 12px;
+      font-size: calc(13.2px * var(--text-scale));
+      color: #242B33;
+      line-height: 1.48;
+    }
+    .ba-slider-panel { display: none; }
+    .ba-slider-panel.active { display: block; }
+    .ba-side-panel { display: none; }
+    .ba-side-panel.active { display: block; }
+    .ba-compare-stage {
+      position: relative;
+      width: 100%;
+      max-width: 960px;
+      margin: 0 auto;
+      aspect-ratio: 3 / 2;
+      border-radius: 10px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      background: #14181D;
+      user-select: none;
+    }
+    .ba-compare-stage img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      pointer-events: none;
+    }
+    .ba-before-clip {
+      position: absolute;
+      inset: 0;
+      clip-path: inset(0 50% 0 0);
+      pointer-events: none;
+    }
+    .ba-divider {
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      left: 50%;
+      width: 3px;
+      background: #fff;
+      box-shadow: 0 0 8px rgba(0,0,0,0.65);
+      transform: translateX(-50%);
+      pointer-events: none;
+      z-index: 3;
+    }
+    .ba-handle {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      background: var(--slate);
+      color: #fff;
+      border: 2.5px solid #fff;
+      box-shadow: 0 4px 14px rgba(0,0,0,0.45);
+      transform: translate(-50%, -50%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 15px;
+      font-weight: 800;
+      pointer-events: none;
+      z-index: 4;
+    }
+    .ba-range-input {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      margin: 0;
+      opacity: 0;
+      cursor: ew-resize;
+      z-index: 5;
+      touch-action: pan-y;
+    }
+    .ba-stage-tag {
+      position: absolute;
+      top: 8px;
+      z-index: 2;
+      background: rgba(20, 25, 31, 0.85);
+      color: #fff;
+      font-size: 10.5px;
+      font-weight: 700;
+      padding: 3px 7px;
+      border-radius: 5px;
+      pointer-events: none;
+    }
+    .ba-stage-tag.left { left: 8px; }
+    .ba-stage-tag.right { right: 8px; background: rgba(140, 100, 50, 0.92); }
+    .ba-slider-actions {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 8px;
+      margin-top: 10px;
+    }
+    .ba-zoom-btn {
+      height: 34px;
+      padding: 0 12px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: #F7F4EE;
+      color: var(--slate);
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .ba-zoom-btn.primary {
+      background: var(--slate);
+      color: #fff;
+      border-color: var(--slate);
+    }
+    .ba-notes {
+      margin-top: 10px;
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      gap: 8px;
+    }
+    .ba-note-pill {
+      background: #F4EFE6;
+      border-left: 3px solid var(--gold);
+      padding: 8px 11px;
+      border-radius: 7px;
+      font-size: calc(12.8px * var(--text-scale));
+      line-height: 1.44;
+    }
+
+    /* Sticky Compact Mobile-First Toolbar (~76px on portrait) */
+    .toolbar-wrap {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(250, 249, 246, 0.97);
+      backdrop-filter: blur(8px);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+      padding: 6px 0;
+      box-shadow: 0 3px 10px rgba(0, 0, 0, 0.04);
+    }
+    .toolbar {
+      display: flex;
+      flex-direction: column;
+      align-items: stretch;
+      gap: 6px;
+    }
+    .tabs {
+      display: flex;
+      flex-wrap: nowrap;
+      overflow-x: auto;
+      scrollbar-width: none;
+      -webkit-overflow-scrolling: touch;
+      gap: 6px;
+      align-items: center;
+      padding-bottom: 1px;
+    }
+    .tabs::-webkit-scrollbar { display: none; }
+    .tab-btn {
+      border: 1px solid var(--border);
+      background: #fff;
+      color: var(--text);
+      height: 32px;
+      padding: 0 11px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+      white-space: nowrap;
+      flex-shrink: 0;
+      transition: all 0.14s ease;
+    }
+    .tab-btn:hover { border-color: var(--gold); }
+    .tab-btn.active {
+      background: var(--slate);
+      color: #fff;
+      border-color: var(--slate);
+    }
+    .toolbar-right {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+      width: 100%;
+    }
+    .font-ctl {
+      display: inline-flex;
+      align-items: center;
+      background: #EDE8DE;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 2px;
+      gap: 2px;
+      flex-shrink: 0;
+    }
+    .font-ctl-lbl {
+      display: none;
+      font-size: 11px;
+      font-weight: 800;
+      color: #463D32;
+      padding: 0 5px;
+    }
+    .font-btn {
+      border: none;
+      background: transparent;
+      height: 30px;
+      min-width: 30px;
+      padding: 0 6px;
+      border-radius: 6px;
+      font-size: 12px;
+      font-weight: 800;
+      color: var(--slate);
+      cursor: pointer;
+    }
+    .font-btn.active {
+      background: var(--slate);
+      color: #fff;
+    }
+    .mode-switch {
+      display: inline-flex;
+      background: #E8E2D6;
+      padding: 2px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      gap: 2px;
+      flex-shrink: 0;
+    }
+    .mode-btn {
+      border: none;
+      background: transparent;
+      height: 30px;
+      padding: 0 9px;
+      border-radius: 6px;
+      font-size: 11.5px;
+      font-weight: 700;
+      color: #463E34;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: all 0.14s ease;
+    }
+    .mode-btn.active {
+      background: var(--slate);
+      color: #fff;
+      box-shadow: 0 1px 4px rgba(0, 0, 0, 0.14);
+    }
+
+    /* Gallery Grid & Editorial Shot Cards */
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      gap: 14px;
+      margin-top: 8px;
+    }
+    .shot-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 3px 12px rgba(24, 30, 38, 0.05);
+      display: flex;
+      flex-direction: column;
+      scroll-margin-top: 96px;
+      transition: transform 0.16s ease, box-shadow 0.16s ease;
+    }
+    .shot-card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 24px rgba(24, 30, 38, 0.09);
+    }
+    .shot-media {
+      position: relative;
+      background: #161B21;
+      cursor: zoom-in;
+      overflow: hidden;
+    }
+    .shot-media img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+    .shot-idx-badge {
+      display: none;
+      position: absolute;
+      left: 8px;
+      top: 8px;
+      background: rgba(18, 23, 29, 0.84);
+      border: 1px solid rgba(246, 223, 192, 0.35);
+      color: #F7DFBC;
+      font-size: 11px;
+      font-weight: 800;
+      padding: 3px 8px;
+      border-radius: 6px;
+      pointer-events: none;
+    }
+    .shot-zoom-badge {
+      display: none;
+      position: absolute;
+      right: 8px;
+      bottom: 8px;
+      background: rgba(18, 23, 29, 0.84);
+      color: #fff;
+      font-size: 11px;
+      font-weight: 700;
+      padding: 4px 8px;
+      border-radius: 6px;
+      align-items: center;
+      gap: 4px;
+      pointer-events: none;
+    }
+    .shot-media.is-clean .shot-idx-badge { display: block; }
+    .shot-media.is-clean .shot-zoom-badge { display: inline-flex; }
+    .shot-body {
+      padding: 12px 13px 13px;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+      flex: 1;
+    }
+    .shot-meta-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 5px;
+    }
+    .shot-crumb {
+      font-size: 10.5px;
+      font-weight: 800;
+      letter-spacing: 0.25px;
+      text-transform: uppercase;
+      color: var(--bronze);
+    }
+    .shot-badges-r {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      flex-shrink: 0;
+    }
+    .pill-bonus {
+      background: #FCEFD9;
+      color: #7D4B0F;
+      border: 1px solid #E5C185;
+      font-size: 10px;
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-weight: 800;
+    }
+    .pill-status-ok {
+      background: #E2F2EC;
+      color: #195140;
+      border: 1px solid #B3DACB;
+      font-size: 10px;
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-weight: 700;
+    }
+    .pill-status-wait {
+      background: #EEF1F4;
+      color: #424E5B;
+      border: 1px solid #D3DAE1;
+      font-size: 10px;
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-weight: 700;
+    }
+    .shot-title {
+      margin: 0;
+      font-size: calc(15.5px * var(--text-scale));
+      font-weight: 800;
+      color: #1A2027;
+      line-height: 1.34;
+    }
+    .shot-specs {
+      background: #F7F4EE;
+      border: 1px solid #EAE3D6;
+      border-radius: 8px;
+      padding: 7px 9px;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+    .spec-row {
+      display: grid;
+      grid-template-columns: 72px minmax(0, 1fr);
+      gap: 6px;
+      align-items: baseline;
+    }
+    .spec-k {
+      font-size: 11px;
+      font-weight: 700;
+      color: #6B6257;
+    }
+    .spec-v {
+      font-size: calc(12.8px * var(--text-scale));
+      color: #242B33;
+      line-height: 1.38;
+      font-weight: 600;
+    }
+    .shot-caption {
+      margin: 1px 0;
+      font-size: calc(13.8px * var(--text-scale));
+      color: #283038;
+      line-height: 1.52;
+    }
+    .shot-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 4px;
+    }
+    .shot-tag {
+      font-size: 10.5px;
+      background: #F1ECE2;
+      color: #3F372B;
+      border: 1px solid #DFD6C5;
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-weight: 700;
+    }
+    .shot-actions {
+      margin-top: auto;
+      padding-top: 8px;
+      border-top: 1px solid #EDE7DA;
+      display: flex;
+      gap: 6px;
+    }
+    .card-act-btn {
+      height: 34px;
+      padding: 0 10px;
+      border-radius: 7px;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 4px;
+      border: 1px solid var(--border);
+      background: #FAF8F3;
+      color: var(--slate);
+      white-space: nowrap;
+    }
+    .card-act-btn.primary {
+      flex: 1;
+      background: var(--slate);
+      border-color: var(--slate);
+      color: #fff;
+    }
+    .card-act-btn:hover { opacity: 0.92; }
+
+    /* Interactive 3-Floor Camera Maps */
+    #camera-maps-section { scroll-margin-top: 96px; }
+    .maps-box {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 11px;
+      padding: 12px;
+      box-shadow: var(--shadow);
+    }
+    .map-tabs {
+      display: flex;
+      flex-wrap: nowrap;
+      overflow-x: auto;
+      scrollbar-width: none;
+      gap: 6px;
+      margin-bottom: 10px;
+    }
+    .map-tabs::-webkit-scrollbar { display: none; }
+    .map-tab-btn {
+      border: 1px solid var(--border);
+      background: #FAF8F4;
+      height: 34px;
+      padding: 0 11px;
+      border-radius: 8px;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .map-tab-btn.active {
+      background: var(--slate);
+      color: #fff;
+      border-color: var(--slate);
+    }
+    .map-panel { display: none; }
+    .map-panel.active { display: block; }
+    .map-img-wrap {
+      position: relative;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      overflow: hidden;
+      background: #fff;
+      cursor: zoom-in;
+    }
+    .map-img-wrap img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+    .map-zoom-hint {
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+      gap: 5px;
+      background: #1B222A;
+      color: #F2F5F8;
+      padding: 5px 10px;
+      font-size: 11px;
+      font-weight: 700;
+      border-top: 1px solid var(--border);
+    }
+    .map-jump-header {
+      margin: 10px 0 8px;
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--slate);
+    }
+    .map-chips-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      gap: 7px;
+    }
+    .map-shot-chip {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      text-align: left;
+      min-height: 36px;
+      background: #F9F7F2;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 6px 9px;
+      cursor: pointer;
+      transition: all 0.14s ease;
+    }
+    .map-shot-chip:hover {
+      border-color: var(--gold);
+      background: #F4EDE1;
+    }
+    .chip-num {
+      background: var(--slate);
+      color: #fff;
+      font-size: 10.5px;
+      font-weight: 800;
+      width: 23px;
+      height: 23px;
+      border-radius: 5px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .chip-code {
+      font-weight: 800;
+      font-size: 11.5px;
+      color: var(--bronze);
+      flex-shrink: 0;
+    }
+    .chip-title {
+      font-size: 12px;
+      color: var(--text);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      flex: 1;
+      min-width: 0;
+    }
+    .chip-badge {
+      margin-left: auto;
+      font-size: 10px;
+      font-weight: 700;
+      padding: 2px 6px;
+      border-radius: 4px;
+      flex-shrink: 0;
+    }
+    .chip-badge.ok { background: #E2F2EC; color: #195140; }
+    .chip-badge.wait { background: #ECEEF0; color: #505A63; }
+
+    /* Edge-to-Edge Floating Fullscreen Lightbox */
+    .lightbox {
+      display: none;
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100dvh;
+      z-index: 1000;
+      background: #0B0E12;
+      overflow: hidden;
+    }
+    .lightbox.open { display: block; }
+    .lb-top {
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 42px;
+      padding: 0 max(8px, env(safe-area-inset-right)) 0 max(8px, env(safe-area-inset-left));
+      background: linear-gradient(180deg, rgba(11, 14, 18, 0.9) 0%, rgba(11, 14, 18, 0.52) 70%, transparent 100%);
+      display: flex;
+      flex-wrap: nowrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+      color: #fff;
+      z-index: 20;
+      transition: opacity 0.2s ease;
+    }
+    .lb-title-wrap {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex: 1;
+      min-width: 0;
+    }
+    .lb-counter {
+      background: rgba(194, 155, 108, 0.22);
+      border: 1px solid rgba(194, 155, 108, 0.65);
+      color: #F7DFBC;
+      padding: 2px 7px;
+      border-radius: 999px;
+      font-size: 10.5px;
+      font-weight: 800;
+      flex-shrink: 0;
+      white-space: nowrap;
+    }
+    .lb-title {
+      font-size: 12.5px;
+      font-weight: 700;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      min-width: 0;
+    }
+    .lb-top-actions {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      flex-shrink: 0;
+    }
+    .lb-btn {
+      background: rgba(255, 255, 255, 0.14);
+      color: #fff;
+      border: 1px solid rgba(255, 255, 255, 0.24);
+      border-radius: 999px;
+      height: 32px;
+      min-width: 32px;
+      padding: 0 9px;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 4px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .lb-btn:hover { background: rgba(255, 255, 255, 0.24); }
+    .lb-btn.active {
+      background: var(--gold);
+      color: var(--slate);
+      border-color: var(--gold);
+    }
+    .lb-close-btn {
+      width: 32px;
+      padding: 0;
+      background: rgba(184, 58, 40, 0.9);
+      border-color: rgba(224, 104, 86, 0.8);
+      color: #fff;
+      font-weight: 800;
+      font-size: 14px;
+    }
+    .lb-cap-lbl { display: none; }
+    .lb-stage {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 46px 6px 54px;
+      overflow: hidden;
+      touch-action: none;
+      overscroll-behavior: contain;
+      user-select: none;
+      -webkit-user-select: none;
+      cursor: zoom-in;
+      transition: padding 0.2s ease;
+    }
+    .lb-stage.is-zoomed { cursor: grab; }
+    .lb-stage.is-dragging { cursor: grabbing; }
+    .lb-stage img {
+      max-width: 100%;
+      max-height: 100%;
+      width: auto;
+      height: auto;
+      object-fit: contain;
+      flex-shrink: 0;
+      border-radius: 3px;
+      box-shadow: 0 14px 40px rgba(0, 0, 0, 0.65);
+      transform-origin: center center;
+      user-select: none;
+      -webkit-user-drag: none;
+    }
+    .lb-nav {
+      display: none;
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      background: rgba(20, 25, 31, 0.72);
+      color: #fff;
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      width: 40px;
+      height: 52px;
+      border-radius: 10px;
+      font-size: 24px;
+      cursor: pointer;
+      align-items: center;
+      justify-content: center;
+      z-index: 15;
+    }
+    .lb-nav:hover { background: var(--gold); color: var(--slate); }
+    .lb-prev { left: 10px; }
+    .lb-next { right: 10px; }
+    .lb-bottom-dock {
+      position: absolute;
+      bottom: max(8px, env(safe-area-inset-bottom));
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 20;
+      display: inline-flex;
+      flex-wrap: nowrap;
+      align-items: center;
+      gap: 3px;
+      height: 40px;
+      padding: 3px 5px;
+      border-radius: 999px;
+      background: rgba(18, 23, 30, 0.9);
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      max-width: calc(100% - 12px);
+      overflow-x: auto;
+      scrollbar-width: none;
+      box-shadow: 0 8px 26px rgba(0, 0, 0, 0.45);
+      transition: opacity 0.2s ease;
+    }
+    .lb-bottom-dock::-webkit-scrollbar { display: none; }
+    .lb-dock-sep {
+      width: 1px;
+      height: 16px;
+      background: rgba(255, 255, 255, 0.18);
+      margin: 0 1px;
+      flex-shrink: 0;
+    }
+    .lb-zoom-reset {
+      min-width: 44px;
+      padding: 0 7px;
+      font-size: 11.5px;
+      background: rgba(194, 155, 108, 0.22);
+      border-color: rgba(194, 155, 108, 0.6);
+      color: #F9E3C2;
+    }
+    .lb-mode-btn {
+      padding: 0 9px;
+      font-size: 11.5px;
+    }
+    .lb-info-drawer {
+      display: none;
+      position: absolute;
+      bottom: 56px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: min(640px, calc(100% - 20px));
+      max-height: 46dvh;
+      overflow-y: auto;
+      z-index: 25;
+      background: rgba(16, 21, 27, 0.94);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      border-radius: 12px;
+      padding: 12px 14px;
+      color: #E8EDF2;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.55);
+    }
+    .lb-info-drawer.open { display: block; }
+    .lb-orient {
+      color: #F4D7AE;
+      font-weight: 700;
+      font-size: calc(12.5px * var(--text-scale));
+      margin-bottom: 4px;
+      line-height: 1.4;
+    }
+    .lb-caption {
+      font-size: calc(13.5px * var(--text-scale));
+      line-height: 1.5;
+    }
+    .lb-toast {
+      position: absolute;
+      top: 48px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 18;
+      background: rgba(16, 21, 27, 0.88);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      color: #F0F4F8;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 11px;
+      font-weight: 600;
+      white-space: nowrap;
+      max-width: calc(100% - 24px);
+      overflow: hidden;
+      text-overflow: ellipsis;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.25s ease;
+    }
+    .lb-toast.show { opacity: 1; }
+    .lightbox.is-static .lb-nav,
+    .lightbox.hud-hidden .lb-nav {
+      display: none !important;
+    }
+    .lightbox.hud-hidden .lb-top,
+    .lightbox.hud-hidden .lb-bottom-dock {
+      opacity: 0;
+      pointer-events: none;
+    }
+    .lightbox.hud-hidden .lb-stage { padding: 4px; }
+
+    /* Interim & Queued Banners */
+    .interim-banner-wrap { padding: 14px 0 4px; }
+    .interim-banner {
+      background: linear-gradient(135deg, #FFF9EE 0%, #FBF3E4 100%);
+      border: 1px solid #DFC498;
+      border-left: 5px solid #C67C2B;
+      border-radius: 11px;
+      padding: 14px;
+      box-shadow: 0 4px 14px rgba(130, 82, 20, 0.08);
+    }
+    .interim-badge-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 6px;
+    }
+    .interim-pill {
+      background: #9A5518;
+      color: #fff;
+      font-size: 11px;
+      font-weight: 800;
+      padding: 3px 8px;
+      border-radius: 5px;
+    }
+    .interim-count { font-size: 12.5px; font-weight: 700; color: #7A4414; }
+    .interim-banner h2 { margin: 0 0 6px; font-size: 15.5px; color: #2E2419; line-height: 1.38; }
+    .interim-desc { margin: 0 0 12px; font-size: 13.5px; color: #3E3327; }
+    .interim-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+    .interim-btn {
+      border-radius: 8px;
+      height: 36px;
+      padding: 0 14px;
+      font-size: 12.5px;
+      font-weight: 700;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      border: 1px solid transparent;
+    }
+    .interim-btn.primary { background: var(--slate); color: #fff; }
+    .interim-btn.secondary { background: #fff; color: var(--slate); border-color: #D2C3AB; }
+    .shot-media-pending {
+      aspect-ratio: 3 / 2;
+      background-color: #EEF2F5;
+      background-image:
+        linear-gradient(to right, rgba(46, 75, 120, 0.07) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(46, 75, 120, 0.07) 1px, transparent 1px);
+      background-size: 24px 24px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 16px;
+      gap: 8px;
+      color: #2C3947;
+    }
+    .pending-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: 9px;
+      background: rgba(30, 36, 43, 0.08);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--slate);
+    }
+    .pending-pill {
+      background: #E2E8EE;
+      color: #263340;
+      border: 1px solid #C7D2DD;
+      font-size: 12px;
+      font-weight: 800;
+      padding: 4px 10px;
+      border-radius: 999px;
+    }
+    .pending-pill.patched { background: #F9EAD6; color: #7D4912; border-color: #E2BE8D; }
+    .pending-sub { font-size: 12.5px; color: #4D5863; max-width: 340px; }
+    .btn-map-jump {
+      margin-top: 2px;
+      background: #fff;
+      color: var(--slate);
+      border: 1px solid #B6C0CA;
+      border-radius: 7px;
+      height: 34px;
+      padding: 0 12px;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .shot-card.highlight-pulse {
+      outline: 3px solid var(--gold);
+      box-shadow: 0 0 0 6px rgba(194, 155, 108, 0.28);
+    }
+    footer {
+      background: var(--slate);
+      color: #C7D0DA;
+      padding: 20px 0;
+      font-size: 13px;
+      margin-top: 24px;
+      border-top: 3px solid var(--gold);
+    }
+
+    /* === PROGRESSIVE MOBILE-FIRST BREAKPOINTS === */
+    @media (min-width: 480px) {
+      .lb-cap-lbl { display: inline; }
+      .map-chips-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .ba-notes { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+
+    @media (min-width: 640px) {
+      .container { padding: 0 16px; }
+      .section { padding: 18px 0; }
+      .section-title { font-size: 18.5px; }
+      .font-ctl-lbl { display: inline; }
+      .ba-wrapper { padding: 16px; }
+      .maps-box { padding: 16px; }
+      .ba-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+      .lb-top { height: 44px; padding: 0 12px; }
+      .lb-btn { height: 34px; min-width: 34px; font-size: 12.5px; padding: 0 10px; }
+      .lb-close-btn { width: 34px; font-size: 15px; }
+      .lb-bottom-dock { height: 42px; gap: 4px; padding: 3px 6px; }
+      .lb-stage { padding: 48px 10px 58px; }
+    }
+
+    @media (min-width: 768px) {
+      .container { max-width: 960px; padding: 0 20px; }
+      .hero { padding: 22px 0 20px; }
+      .hero-kpis { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+      .kpi { padding: 10px 12px; }
+      .gallery-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+      .ba-notes { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .map-tabs { flex-wrap: wrap; overflow-x: visible; }
+      .lb-nav { display: flex; }
+      .lb-stage { padding: 50px 56px 60px; }
+    }
+
+    @media (min-width: 1024px) {
+      .container { max-width: 1180px; padding: 0 24px; }
+      .section { padding: 24px 0; }
+      .section-title { font-size: 20px; }
+      .tiers-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+      .toolbar { flex-direction: row; flex-wrap: nowrap; align-items: center; justify-content: space-between; }
+      .tabs { flex-wrap: wrap; overflow-x: visible; flex: 1; }
+      .toolbar-right { width: auto; }
+      .map-chips-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    }
+
+    @media (min-width: 1280px) {
+      .container { max-width: 1340px; }
+      .gallery-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+    }
+
+    /* === MOBILE LANDSCAPE OVERRIDES (<= 520px HEIGHT — LAST IN CASCADE) === */
+    @media (max-height: 520px) and (orientation: landscape) {
+      .container {
+        max-width: 100%;
+        padding: 0 max(12px, env(safe-area-inset-right)) 0 max(12px, env(safe-area-inset-left));
+      }
+      .hero { padding: 10px 0; }
+      .hero h1 { font-size: 18px; margin: 6px 0 4px; }
+      .hero-kpis { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px; margin-top: 8px; }
+      .kpi { padding: 6px 8px; }
+      .tiers-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+      .ba-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+      .ba-notes { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .toolbar-wrap { position: static; padding: 5px 0; }
+      .toolbar { flex-direction: row; flex-wrap: nowrap; align-items: center; gap: 8px; }
+      .tabs { flex: 1; flex-wrap: nowrap; overflow-x: auto; }
+      .toolbar-right { width: auto; }
+      .font-ctl-lbl { display: none; }
+      .gallery-grid { grid-template-columns: minmax(0, 1fr); gap: 10px; }
+      .shot-card {
+        display: grid;
+        grid-template-columns: minmax(0, 48%) minmax(0, 52%);
+        align-items: start;
+      }
+      .shot-media {
+        position: sticky;
+        top: 6px;
+        align-self: start;
+        max-height: calc(100dvh - 16px);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      .shot-media img {
+        width: 100%;
+        height: auto;
+        max-height: calc(100dvh - 16px);
+        object-fit: contain;
+      }
+      .shot-body {
+        padding: 8px 11px 9px;
+        gap: 4px;
+        height: 100%;
+      }
+      .shot-crumb { font-size: 9.5px; }
+      .shot-title { font-size: calc(13.5px * var(--text-scale)); line-height: 1.28; }
+      .shot-specs { padding: 4px 7px; gap: 2px; border-radius: 6px; }
+      .spec-row { grid-template-columns: 60px minmax(0, 1fr); gap: 5px; }
+      .spec-k { font-size: 10px; }
+      .spec-v { font-size: calc(11.2px * var(--text-scale)); line-height: 1.3; }
+      .shot-caption { font-size: calc(11.8px * var(--text-scale)); line-height: 1.36; margin: 0; }
+      .shot-tags { gap: 3px; }
+      .shot-tag { font-size: 9.5px; padding: 1.5px 5px; }
+      .shot-actions { padding-top: 5px; margin-top: auto; }
+      .card-act-btn { height: 30px; font-size: 11.5px; padding: 0 8px; }
+      .map-chips-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .lb-top { height: 34px; }
+      .lb-btn { height: 28px; min-width: 28px; font-size: 11.5px; padding: 0 7px; }
+      .lb-close-btn { width: 28px; font-size: 13px; }
+      .lb-cap-lbl { display: none; }
+      .lb-bottom-dock { bottom: 4px; height: 34px; padding: 2px 5px; }
+      .lb-zoom-reset { min-width: 40px; font-size: 11px; }
+      .lb-stage {
+        padding: 36px max(12px, env(safe-area-inset-right)) 40px max(12px, env(safe-area-inset-left));
+      }
+      .lb-nav { display: none !important; }
+      .lb-info-drawer { bottom: 42px; max-height: 55dvh; }
+      .lb-toast { top: 38px; bottom: auto; }
+      .ba-img-box { max-height: calc(100dvh - 110px); }
+      .ba-compare-stage {
+        max-width: min(100%, calc((100dvh - 88px) * 1.5));
+        max-height: calc(100dvh - 88px);
+      }
+      #camera-maps-section, .shot-card { scroll-margin-top: 12px; }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="hero">
+    <div class="container">
+      <div class="hero-top">
+        <div>
+          <div class="eyebrow">Hồ sơ trình chiếu chủ đầu tư · Phương Án 1 (PA1)</div>
+          <h1>Nhà ở gia đình — Ông Hồ Kỳ Nhân</h1>
+          <p class="hero-sub">
+            Địa điểm: <strong>80 Nguyễn Chí Thanh, P. Nghĩa Lộ, Tỉnh Quảng Ngãi</strong> ·
+            Thiết kế Cơ sở: <strong>ARCHIDO DESIGN</strong> (KTS. Lê Công Hậu · Ký hiệu <code>KT 05/16</code>)
+          </p>
+        </div>
+        <div class="hero-top-actions">
+          <a class="plan-switch-pill" href="../">⌂ Trang tổng hợp</a>
+          <a class="plan-switch-pill" href="../phuong-an-2/">Xem Phương Án 2 (PA2) →</a>
+        </div>
+      </div>
+
+      <div class="hero-kpis">
+        <div class="kpi">
+          <div class="kpi-label">Khuôn viên lô đất</div>
+          <div class="kpi-val">Rộng 5,05m · Dài 28,33–30,11m</div>
+          <div class="kpi-note">Mặt tiền vát ~14,7° theo đường NCT</div>
+        </div>
+        <div class="kpi">
+          <div class="kpi-label">Khối nhà chính (Trục 5→1)</div>
+          <div class="kpi-val">Dài 15,00m · Lọt lòng 4,65m</div>
+          <div class="kpi-note">2 tường ranh Trục A &amp; B kín 100%</div>
+        </div>
+        <div class="kpi">
+          <div class="kpi-label">Quy mô công năng</div>
+          <div class="kpi-val">2 Tầng không tum (Mái +7,80m)</div>
+          <div class="kpi-note">3 Phòng ngủ · Gian Thờ · Giếng trời · 2 WC</div>
+        </div>
+        <div class="kpi">
+          <div class="kpi-label">Bộ phối cảnh minh họa</div>
+          <div class="kpi-val">25 góc nhìn đầy đủ 3 tầng</div>
+          <div class="kpi-note">23 góc chuẩn CAD + 2 ảnh cắt lớp 3D</div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  
+
+  <!-- 3-Tier Transparency Banner -->
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title">Minh bạch thông tin bản vẽ &amp; Tùy chỉnh hoàn thiện</h2>
+      <p class="section-desc">Bộ phối cảnh phân tách rõ 3 lớp thông tin giúp gia đình dễ theo dõi và trao đổi phương án thi công:</p>
+      <div class="tiers-grid">
+        <div class="tier-card tier-1">
+          <span class="tier-badge">LỚP 1 · CỐ ĐỊNH THEO BẢN VẼ CAD &amp; THỰC TẾ</span>
+          <h3>Khung kiến trúc &amp; ranh đất bắt buộc</h3>
+          <ul>
+            <li>Kích thước lô đất rộng <strong>5,05m</strong>, khối nhà <strong>15,00m</strong>, lọt lòng <strong>4,65m</strong>.</li>
+            <li>Tường ranh Trục A (giáp nhà đỏ) và Trục B (giáp nhà xanh) dày 200mm, <strong>kín 100% không mở cửa sổ</strong>.</li>
+            <li>Cao độ sàn CAD: Trệt <code>+0,400m</code>, Lầu 1 <code>+4,200m</code>, Mái bằng <code>+7,800m</code> (không có tum thang).</li>
+            <li>Nền đất san lấp phẳng ngang nhà màu đỏ và mặt đường Nguyễn Chí Thanh.</li>
+          </ul>
+        </div>
+        <div class="tier-card tier-2">
+          <span class="tier-badge">LỚP 2 · GIẢ ĐỊNH DỰNG HÌNH (DỄ TÙY CHỈNH)</span>
+          <h3>Vật liệu, màu sắc &amp; chiều cao minh họa</h3>
+          <ul>
+            <li>Sơn tường trắng ấm mờ, gạch porcelain sáng <code>600×600mm</code>, nội thất gỗ sồi kết hợp trắng ấm.</li>
+            <li>Chiều cao thông thủy giả định đồng bộ (Trệt <code>3,50m</code>, Lầu 1 <code>3,30m</code>) để so sánh công bằng với PA2.</li>
+            <li>Ánh sáng ban ngày 09:45 sáng tại Quảng Ngãi, không chỉnh màu ảo.</li>
+            <li><strong>Chủ nhà tự do thay đổi</strong> mẫu gạch, màu gỗ, kiểu đèn, sofa và mặt tiền ở bước Hồ sơ Thi công.</li>
+          </ul>
+        </div>
+        <div class="tier-card tier-3">
+          <span class="tier-badge">LỚP 3 · CẦN BỔ SUNG Ở HỒ SƠ THI CÔNG</span>
+          <h3>Các hạng mục bản vẽ cơ sở chưa thể hiện</h3>
+          <ul>
+            <li>Chưa có bản vẽ Mặt đứng chi tiết, Mặt cắt dọc/ngang, và Hồ sơ Kết cấu móng – dầm – sàn.</li>
+            <li>Chưa có sơ đồ kỹ thuật MEP chi tiết (thoát nước sàn, ống đồng máy lạnh).</li>
+            <li><strong>Lưu ý bảo trì mái:</strong> Bản vẽ Lầu 1 &amp; Mái hiện chưa có thang hoặc lỗ thăm lên mái để kiểm tra bồn nước 1000L và máy NLMT.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Before / After Comparison -->
+  <section class="section" style="padding-top: 4px;">
+    <div class="container">
+      <div class="ba-header-row">
+        <div>
+          <h2 class="section-title">So sánh Hiện trạng thực tế vs Phối cảnh hoàn thiện</h2>
+          <p class="section-desc" style="margin-bottom:0;">Đối chiếu ảnh thực tế tháng 03/2025 tại <strong>80 Nguyễn Chí Thanh</strong> với góc phối cảnh neo <code>PA1-S01</code>:</p>
+        </div>
+        <div class="ba-view-switch" aria-label="Kiểu so sánh">
+          <button type="button" class="ba-switch-btn active" data-ba-view="side">Song song</button>
+          <button type="button" class="ba-switch-btn" data-ba-view="slider">Thanh kéo so sánh</button>
+        </div>
+      </div>
+
+      <div class="ba-wrapper">
+        <div class="ba-side-panel active" id="ba-side-panel">
+          <div class="ba-grid">
+            <div class="ba-card">
+              <div class="ba-head before">
+                <span>HIỆN TRẠNG KHU ĐẤT (03/2025)</span>
+                <span>Google Street View</span>
+              </div>
+              <div class="ba-img-box" onclick="openStaticLightbox('../assets/site_streetview_80nct.jpg', 'Hiện trạng 80 Nguyễn Chí Thanh (03/2025)', 'Nền đất trống đang trũng thấp, có cây đào giữa mép Nam sát nhà đỏ.')">
+                <img src="../assets/site_streetview_80nct.jpg" alt="Hiện trạng 80 Nguyễn Chí Thanh" loading="lazy" decoding="async" />
+                <div class="ba-tap-badge">Chạm để phóng to</div>
+              </div>
+              <div class="ba-body">
+                Lô đất trống kẹp giữa <strong>nhà màu đỏ 2 tầng</strong> (bên trái / Trục A) và <strong>nhà màu xanh nhạt</strong> (bên phải / Trục B). Nền đất hiện tại trũng dốc xuống phía sau, có cây đào đứng gần giữa hướng phía nhà đỏ.
+              </div>
+            </div>
+            <div class="ba-card">
+              <div class="ba-head after">
+                <span>HOÀN THIỆN PHƯƠNG ÁN 1 (PA1-S01)</span>
+                <span>Sau san nền &amp; xây dựng</span>
+              </div>
+              <div class="ba-img-box" onclick="openLightboxByIndex(0)">
+                <img id="ba-after-img" src="../assets/raw/PA1-S01-TRET-ANCHOR-EXTERIOR.webp" alt="Phối cảnh PA1-S01 hoàn thiện" loading="lazy" decoding="async" />
+                <div class="ba-tap-badge">Chạm để phóng to</div>
+              </div>
+              <div class="ba-body">
+                Nền sân trước đã <strong>san lấp phẳng cao bằng nhà màu đỏ</strong> và mép sân bê tông tiếp giáp mặt đường nhựa Nguyễn Chí Thanh; giữ nguyên 2 nhà kế cận, hoàn thiện mặt tiền vòm cong trắng tinh khôi &amp; cổng vòm nan gỗ, mở làn đỗ ô tô sedan hạng sang màu đen bóng bên Trục A và đặt bàn trà Pergola cùng cây xanh góc Đông Bắc bên Trục B.
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="ba-slider-panel" id="ba-slider-panel">
+          <div class="ba-compare-stage">
+            <img id="ba-slider-after" src="../assets/raw/PA1-S01-TRET-ANCHOR-EXTERIOR.webp" alt="Hoàn thiện PA1-S01" loading="lazy" decoding="async" />
+            <div class="ba-before-clip" id="ba-before-clip">
+              <img src="../assets/site_streetview_80nct.jpg" alt="Hiện trạng 80 Nguyễn Chí Thanh" loading="lazy" decoding="async" />
+            </div>
+            <div class="ba-stage-tag left">Hiện trạng (03/2025)</div>
+            <div class="ba-stage-tag right">Hoàn thiện PA1-S01</div>
+            <div class="ba-divider" id="ba-divider"></div>
+            <div class="ba-handle" id="ba-handle">⇄</div>
+            <input type="range" class="ba-range-input" id="ba-range" min="0" max="100" value="50" aria-label="Kéo thanh để so sánh hiện trạng và hoàn thiện" />
+          </div>
+          <div class="ba-slider-actions">
+            <button type="button" class="ba-zoom-btn" onclick="openStaticLightbox('../assets/site_streetview_80nct.jpg', 'Hiện trạng 80 Nguyễn Chí Thanh (03/2025)', 'Nền đất trống đang trũng thấp, có cây đào giữa mép Nam sát nhà đỏ.')">Phóng to Hiện trạng</button>
+            <button type="button" class="ba-zoom-btn primary" onclick="openLightboxByIndex(0)">Phóng to Hoàn thiện PA1-S01</button>
+          </div>
+        </div>
+
+        <div class="ba-notes">
+          <div class="ba-note-pill"><strong>1. San lấp tôn nền:</strong> Toàn bộ Sân Trước (+0,050m), Hiên (+0,350m) và Trệt (+0,400m) tôn nền phẳng ngang nhà màu đỏ bên trái theo yêu cầu chủ đầu tư.</div>
+          <div class="ba-note-pill"><strong>2. Giữ đúng hai nhà hàng xóm:</strong> Bên trái là nhà tường đỏ hàng rào đỏ &amp; giàn hoa giấy; bên phải là nhà tường xanh nhạt &amp; cổng trượt trắng đục lỗ.</div>
+          <div class="ba-note-pill"><strong>3. Quy hoạch lại cây xanh sân trước:</strong> Bản vẽ CAD đưa cây xanh vào bồn góc Đông Bắc (cạnh cổng bên Trục B) để giải phóng thẳng làn xe ô tô vào nhà bên Trục A.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sticky Filter, Font Size & Mode Toolbar -->
+  <div class="toolbar-wrap" id="gallery-section">
+    <div class="container">
+      <div class="toolbar">
+        <div class="tabs" role="tablist">
+          <button type="button" class="tab-btn active" data-filter="all">Tất cả (25)</button>
+          
+          <button type="button" class="tab-btn" data-filter="tret">Tầng Trệt (9)</button>
+          <button type="button" class="tab-btn" data-filter="lau_1">Lầu 1 (9)</button>
+          <button type="button" class="tab-btn" data-filter="tang_mai">Tầng Mái (5)</button>
+          <button type="button" class="tab-btn" data-filter="tong_quan_3d">Tổng quan 3D (2)</button>
+        </div>
+        <div class="toolbar-right">
+          <div class="font-ctl" aria-label="Điều chỉnh cỡ chữ">
+            <span class="font-ctl-lbl">Cỡ chữ:</span>
+            <button type="button" class="font-btn" data-scale="0.92">A-</button>
+            <button type="button" class="font-btn active" data-scale="1">A</button>
+            <button type="button" class="font-btn" data-scale="1.16">A+</button>
+          </div>
+          <div class="mode-switch" aria-label="Chế độ hiển thị ảnh">
+            <button type="button" class="mode-btn active" data-mode="annotated">Chú thích</button>
+            <button type="button" class="mode-btn" data-mode="raw">Ảnh sạch</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Shot Cards Grid -->
+  <section class="section" style="padding-top: 10px;">
+    <div class="container">
+      <div class="gallery-grid" id="gallery-grid"></div>
+    </div>
+  </section>
+
+  <!-- Interactive 3-Floor Camera Maps -->
+  <section class="section" id="camera-maps-section">
+    <div class="container">
+      <h2 class="section-title">Bản đồ vị trí góc máy 3 tầng (CAD đối chiếu)</h2>
+      <p class="section-desc">Chuyển đổi từng tầng để xem nón tầm nhìn camera trên mặt bằng CAD gốc. Chạm vào bản vẽ để phóng to và kéo xem rõ từng kích thước:</p>
+      <div class="maps-box">
+        <div class="map-tabs">
+          <button type="button" class="map-tab-btn active" data-map-tab="tret">Tầng Trệt (9 góc · S01–S07, S20–S21)</button>
+          <button type="button" class="map-tab-btn" data-map-tab="lau_1">Lầu 1 (9 góc · S08–S14, S22–S23)</button>
+          <button type="button" class="map-tab-btn" data-map-tab="tang_mai">Tầng Mái (5 góc · S15–S19)</button>
+        </div>
+        
+        <div class="map-panel active" data-map-floor="tret">
+          <div class="map-img-wrap" onclick="openMapZoom('../assets/maps/camera_map_tret.webp', 'Tầng Trệt (+0,400m · S01–S07, S20–S21 &amp; B01)')">
+            <img src="../assets/maps/camera_map_tret.webp" alt="Tầng Trệt (+0,400m · S01–S07, S20–S21 &amp; B01)" loading="lazy" decoding="async" />
+            <div class="map-zoom-hint">Chạm để phóng to bản vẽ CAD</div>
+          </div>
+          <div class="map-jump-header">Chọn góc nhìn để mở ảnh chi tiết (hoặc xem thẻ thông tin):</div>
+          <div class="map-chips-grid"><button type="button" class="map-shot-chip" onclick="openLightboxByIndex(0)"><span class="chip-num">01</span><span class="chip-code">PA1-S01</span><span class="chip-title">Mặt tiền đường Nguyễn Chí Thanh &amp; Sân trước</span><span class="chip-badge ok">Đã có ảnh</span></button>
+<button type="button" class="map-shot-chip" onclick="openLightboxByIndex(1)"><span class="chip-num">02</span><span class="chip-code">PA1-S02</span><span class="chip-title">Phòng Khách – Bếp – Ăn mở</span><span class="chip-badge ok">Đã có ảnh</span></button>
+<button type="button" class="map-shot-chip" onclick="openLightboxByIndex(2)"><span class="chip-num">03</span><span class="chip-code">PA1-S03</span><span class="chip-title">Khu vực Bếp – Ăn</span><span class="chip-badge ok">Đã có ảnh</span></button>
+<button type="button" class="map-shot-chip" onclick="openLightboxByIndex(3)"><span class="chip-num">04</span><span class="chip-code">PA1-S04</span><span class="chip-title">Sân trước &amp; Bàn trà Pergola</span><span class="chip-badge ok">Đã có ảnh</span></button>
+<button type="button" class="map-shot-chip" onclick="openLightboxByIndex(4)"><span class="chip-num">05</span><span class="chip-code">PA1-S05</span><span class="chip-title">Hành lang Giặt sấy, Lavabo &amp; Giếng trời</span><span class="chip-badge ok">Đã có ảnh</span></button>
+<button type="button" class="map-shot-chip" onclick="openLightboxByIndex(5)"><span class="chip-num">06</span><span class="chip-code">PA1-S06</span><span class="chip-title">WC 1 (Tầng Trệt)</span><span class="chip-badge ok">Đã có ảnh</span></button>
+<button type="button" class="map-shot-chip" onclick="openLightboxByIndex(6)"><span class="chip-num">07</span><span class="chip-code">PA1-S07</span><span class="chip-title">Phòng Ngủ 1 &amp; Sân sau</span><span class="chip-badge ok">Đã có ảnh</span></button>
+<button type="button" class="map-shot-chip" onclick="openLightboxByIndex(7)"><span class="chip-num">08</span><span class="chip-code">PA1-S20</span><span class="chip-title">Đường luồng Tầng Trệt (Trước – Sau)</span><span class="chip-badge ok">Đã có ảnh</span></button>
+<button type="button" class="map-shot-chip" onclick="openLightboxByIndex(8)"><span class="chip-num">09</span><span class="chip-code">PA1-S21</span><span class="chip-title">Đường luồng Tầng Trệt (Sau – Trước)</span><span class="chip-badge ok">Đã có ảnh</span></button>
+<button type="button" class="map-shot-chip" onclick="openLightboxByIndex(9)"><span class="chip-num">10</span><span class="chip-code">PA1-B01</span><span class="chip-title">Mô hình cắt lớp 3D Tầng Trệt</span><span class="chip-badge ok">Đã có ảnh</span></button></div>
+        </div>
+        
+        <div class="map-panel" data-map-floor="lau_1">
+          <div class="map-img-wrap" onclick="openMapZoom('../assets/maps/camera_map_lau_1.webp', 'Lầu 1 (+4,200m · S08–S14, S22–S23 &amp; B02)')">
+            <img src="../assets/maps/camera_map_lau_1.webp" alt="Lầu 1 (+4,200m · S08–S14, S22–S23 &amp; B02)" loading="lazy" decoding="async" />
+            <div class="map-zoom-hint">Chạm để phóng to bản vẽ CAD</div>
+          </div>
+          <div class="map-jump-header">Chọn góc nhìn để mở ảnh chi tiết (hoặc xem thẻ thông tin):</div>
+          <div class="map-chips-grid"><button type="button" class="map-shot-chip" onclick="openLightboxByIndex(10)"><span class="chip-num">11</span><span class="chip-code">PA1-S08</span><span class="chip-title">Ban công trước Lầu 1 &amp; Gian Thờ</span><span class="chip-badge ok">Đã có ảnh</span></button>
+<button type="button" class="map-shot-chip" onclick="openLightboxByIndex(11)"><span class="chip-num">12</span><span class="chip-code">PA1-S09</span><span class="chip-title">Gian Thờ &amp; Ban công trước</span><span class="chip-badge ok">Đã có ảnh</span></button>
+<button type="button" class="map-shot-chip" onclick="openLightboxByIndex(12)"><span class="chip-num">13</span><span class="chip-code">PA1-S10</span><span class="chip-title">Hành lang Lầu 1 &amp; Sảnh thang</span><span class="chip-badge ok">Đã có ảnh</span></button>
+<button type="button" class="map-shot-chip" onclick="openLightboxByIndex(13)"><span class="chip-num">14</span><span class="chip-code">PA1-S11</span><span class="chip-title">Phòng Ngủ 3 (Lầu 1)</span><span class="chip-badge ok">Đã có ảnh</span></button>
+<button type="button" class="map-shot-chip" onclick="openLightboxByIndex(14)"><span class="chip-num">15</span><span class="chip-code">PA1-S12</span><span class="chip-title">Khu Giặt sấy, Thông tầng &amp; WC 2</span><span class="chip-badge ok">Đã có ảnh</span></button>
+<button type="button" class="map-shot-chip" onclick="openLightboxByIndex(15)"><span class="chip-num">16</span><span class="chip-code">PA1-S13</span><span class="chip-title">WC 2 (Lầu 1)</span><span class="chip-badge ok">Đã có ảnh</span></button>
+<button type="button" class="map-shot-chip" onclick="openLightboxByIndex(16)"><span class="chip-num">17</span><span class="chip-code">PA1-S14</span><span class="chip-title">Phòng Ngủ 2 &amp; Ban công sau</span><span class="chip-badge ok">Đã có ảnh</span></button>
+<button type="button" class="map-shot-chip" onclick="openLightboxByIndex(17)"><span class="chip-num">18</span><span class="chip-code">PA1-S22</span><span class="chip-title">Đường luồng Lầu 1 (Trước – Sau)</span><span class="chip-badge ok">Đã có ảnh</span></button>
+<button type="button" class="map-shot-chip" onclick="openLightboxByIndex(18)"><span class="chip-num">19</span><span class="chip-code">PA1-S23</span><span class="chip-title">Đường luồng Lầu 1 (Sau – Trước)</span><span class="chip-badge ok">Đã có ảnh</span></button>
+<button type="button" class="map-shot-chip" onclick="openLightboxByIndex(19)"><span class="chip-num">20</span><span class="chip-code">PA1-B02</span><span class="chip-title">Mô hình cắt lớp 3D Lầu 1</span><span class="chip-badge ok">Đã có ảnh</span></button></div>
+        </div>
+        
+        <div class="map-panel" data-map-floor="tang_mai">
+          <div class="map-img-wrap" onclick="openMapZoom('../assets/maps/camera_map_tang_mai.webp', 'Tầng Mái (+7,800m · S15–S19)')">
+            <img src="../assets/maps/camera_map_tang_mai.webp" alt="Tầng Mái (+7,800m · S15–S19)" loading="lazy" decoding="async" />
+            <div class="map-zoom-hint">Chạm để phóng to bản vẽ CAD</div>
+          </div>
+          <div class="map-jump-header">Chọn góc nhìn để mở ảnh chi tiết (hoặc xem thẻ thông tin):</div>
+          <div class="map-chips-grid"><button type="button" class="map-shot-chip" onclick="openLightboxByIndex(20)"><span class="chip-num">21</span><span class="chip-code">PA1-S15</span><span class="chip-title">Toàn cảnh Tầng Mái (+7,80m)</span><span class="chip-badge ok">Đã có ảnh</span></button>
+<button type="button" class="map-shot-chip" onclick="openLightboxByIndex(21)"><span class="chip-num">22</span><span class="chip-code">PA1-S16</span><span class="chip-title">Toàn cảnh Tầng Mái (+7,80m)</span><span class="chip-badge ok">Đã có ảnh</span></button>
+<button type="button" class="map-shot-chip" onclick="openLightboxByIndex(22)"><span class="chip-num">23</span><span class="chip-code">PA1-S17</span><span class="chip-title">Sân mái &amp; Cụm kỹ thuật</span><span class="chip-badge ok">Đã có ảnh</span></button>
+<button type="button" class="map-shot-chip" onclick="openLightboxByIndex(23)"><span class="chip-num">24</span><span class="chip-code">PA1-S18</span><span class="chip-title">Sân mái &amp; Cụm kỹ thuật</span><span class="chip-badge ok">Đã có ảnh</span></button>
+<button type="button" class="map-shot-chip" onclick="openLightboxByIndex(24)"><span class="chip-num">25</span><span class="chip-code">PA1-S19</span><span class="chip-title">Sân mái &amp; Cụm kỹ thuật</span><span class="chip-badge ok">Đã có ảnh</span></button></div>
+        </div>
+        
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <strong>Phương Án 1 (PA1) · Nhà ở gia đình Ông Hồ Kỳ Nhân</strong> — 80 Nguyễn Chí Thanh, P. Nghĩa Lộ, Tỉnh Quảng Ngãi.<br />
+      Trình chiếu trực quan thân thiện trên điện thoại &amp; máy tính · Chạm bất kỳ ảnh hoặc bản vẽ nào để phóng to tới 500%.
+    </div>
+  </footer>
+
+  <!-- Edge-to-Edge Touch + Desktop Interactive Zoom & Pan Lightbox -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true">
+    <div class="lb-top">
+      <div class="lb-title-wrap">
+        <span class="lb-counter" id="lb-counter">01/25</span>
+        <div class="lb-title" id="lb-title"></div>
+      </div>
+      <div class="lb-top-actions">
+        <button type="button" class="lb-btn" id="lb-cap-toggle" onclick="toggleLbInfo()" aria-label="Chi tiết góc nhìn">ⓘ <span class="lb-cap-lbl">Chi tiết</span></button>
+        <button type="button" class="lb-btn lb-close-btn" onclick="closeLightbox()" aria-label="Đóng">✕</button>
+      </div>
+    </div>
+
+    <div class="lb-stage" id="lb-stage">
+      <button type="button" class="lb-nav lb-prev" id="lb-prev" onclick="stepLightbox(-1)" aria-label="Ảnh trước">‹</button>
+      <img id="lb-img" src="" alt="" draggable="false" />
+      <button type="button" class="lb-nav lb-next" id="lb-next" onclick="stepLightbox(1)" aria-label="Ảnh sau">›</button>
+    </div>
+
+    <div class="lb-info-drawer" id="lb-info-drawer">
+      <div class="lb-orient" id="lb-orient"></div>
+      <div class="lb-caption" id="lb-caption"></div>
+    </div>
+
+    <div class="lb-toast" id="lb-toast">Chụm 2 ngón hoặc chạm đúp để phóng to · Chạm 1 lần ẩn thanh nút</div>
+
+    <div class="lb-bottom-dock" id="lb-bottom-dock">
+      <button type="button" class="lb-btn" id="lb-btn-prev" onclick="stepLightbox(-1)" aria-label="Ảnh trước">‹</button>
+      <button type="button" class="lb-btn" id="lb-btn-zout" onclick="stepZoom(-1)" aria-label="Thu nhỏ">−</button>
+      <button type="button" class="lb-btn lb-zoom-reset" id="lb-btn-zreset" onclick="resetZoom(true)" aria-label="Đặt lại 100%">100%</button>
+      <button type="button" class="lb-btn" id="lb-btn-zin" onclick="stepZoom(1)" aria-label="Phóng to">+</button>
+      <button type="button" class="lb-btn" id="lb-btn-next" onclick="stepLightbox(1)" aria-label="Ảnh sau">›</button>
+      <span class="lb-dock-sep" id="lb-dock-sep"></span>
+      <button type="button" class="lb-btn lb-mode-btn" id="lb-btn-mode" onclick="toggleLightboxMode()">Ảnh sạch</button>
+    </div>
+  </div>
+
+  <script>
+    const SHOTS = [{"index": 1, "code": "PA1-S01", "shot_id": "PA1-S01-TRET-ANCHOR-EXTERIOR", "floor_id": "tret", "category": "tret", "category_label": "TẦNG TRỆT", "is_bonus": false, "is_rendered": true, "status_code": "approved", "status_label": "Đã duyệt QA", "title": "S01 · Phối cảnh Mặt tiền & Sân trước từ Đường Nguyễn Chí Thanh", "floor_badge": "Tầng Trệt · Ngoại thất", "room_vi": "Mặt tiền đường Nguyễn Chí Thanh & Sân trước", "dimensions": "Lô đất rộng 5,05m · Sân trước 10,3–11,7m", "orientation": "Nhìn từ Đông-Đông Bắc vào Tây-Tây Nam (Trục A bên trái · Trục B bên phải)", "caption": "Góc nhìn từ đường Nguyễn Chí Thanh: mặt tiền 2 tầng sơn trắng tinh khiết bo cong mềm mại vòm mái ốp gỗ ấm kết hợp ban công đặc bo cong trồng cây xanh, bồn cây góc Đông Bắc ốp nan gỗ dọc và cổng vòm trắng cánh nan gỗ ấm theo gu chủ nhà; sân san phẳng ngang nhà đỏ, lề bê tông vuốt phẳng mép nhựa đường đúng Street View và ô tô sedan hạng sang màu đen đỗ làn Nam.", "tags": ["Mặt tiền trắng bo cong", "Xe sedan hạng sang đen", "Cổng vòm nan gỗ ấm", "San nền & Street View chuẩn", "2 tầng không tum"], "annotated_src": "../assets/annotated/01_PA1-S01-TRET-ANCHOR-EXTERIOR.webp", "raw_src": "../assets/raw/PA1-S01-TRET-ANCHOR-EXTERIOR.webp"}, {"index": 2, "code": "PA1-S02", "shot_id": "PA1-S02-TRET-ANCHOR-LIVING-KITCHEN", "floor_id": "tret", "category": "tret", "category_label": "TẦNG TRỆT", "is_bonus": false, "is_rendered": true, "status_code": "approved", "status_label": "Đã duyệt QA", "title": "S02 · Không gian mở Phòng Khách – Bếp & Cầu thang chữ L", "floor_badge": "Tầng Trệt · Nội thất", "room_vi": "Phòng Khách – Bếp – Ăn mở", "dimensions": "Rộng lọt lòng 4,65m · Khách 3,65m · Trần 3,50m", "orientation": "Nhìn từ cửa chính về Tây (Sofa Trục A bên trái · TV & Cầu thang Trục B bên phải)", "caption": "Góc neo chính từ cửa vào nhìn thông suốt Phòng Khách sang Khu Bếp - Ăn (không vách ngăn), cầu thang chữ L bậc gỗ sồi cổ trắng leo dọc vách Bắc.", "tags": ["Góc neo nội thất", "Thông suốt không vách ngăn", "Cầu thang chữ L 21 bậc", "Bếp chữ L & Bàn ăn (CAD 6 ghế)"], "annotated_src": "../assets/annotated/02_PA1-S02-TRET-ANCHOR-LIVING-KITCHEN.webp", "raw_src": "../assets/raw/PA1-S02-TRET-ANCHOR-LIVING-KITCHEN.webp"}, {"index": 3, "code": "PA1-S03", "shot_id": "PA1-S03-TRET-REVERSE-KITCHEN-TO-YARD", "floor_id": "tret", "category": "tret", "category_label": "TẦNG TRỆT", "is_bonus": false, "is_rendered": true, "status_code": "approved", "status_label": "Đã duyệt QA", "title": "S03 · Góc nhìn ngược từ Bếp – Ăn hướng ra Cửa chính & Sân trước", "floor_badge": "Tầng Trệt · Nội – Ngoại thất", "room_vi": "Khu vực Bếp – Ăn", "dimensions": "Tầm nhìn thông suốt 15m ra Hiên & Sân trước", "orientation": "Nhìn từ Tây ra Đông (Trục B bên trái · Trục A bên phải)", "caption": "Từ hành lang Bếp - Ăn nhìn ngược ra cửa chính gập 4 cánh, thấy rõ kệ TV bên trái, sofa bên phải, ô tô sedan hạng sang màu đen, giàn pergola, cổng vòm nan gỗ và dãy nhà đối diện đúng thực tế Street View.", "tags": ["Góc nhìn ngược", "Xe sedan hạng sang đen", "Đối diện đúng Street View", "Kết nối trong – ngoài"], "annotated_src": "../assets/annotated/03_PA1-S03-TRET-REVERSE-KITCHEN-TO-YARD.webp", "raw_src": "../assets/raw/PA1-S03-TRET-REVERSE-KITCHEN-TO-YARD.webp"}, {"index": 4, "code": "PA1-S04", "shot_id": "PA1-S04-TRET-TRANSITION-YARD-TO-HIEN", "floor_id": "tret", "category": "tret", "category_label": "TẦNG TRỆT", "is_bonus": false, "is_rendered": true, "status_code": "approved", "status_label": "Đã duyệt QA", "title": "S04 · Bên trong Sân trước nhìn vào Hiên & Phòng Khách", "floor_badge": "Tầng Trệt · Sân trước & Hiên", "room_vi": "Sân trước & Bàn trà Pergola", "dimensions": "Sân trước lát đá bazan · Hiên sâu 1,50m", "orientation": "Nhìn từ cổng vào Tây (Làn ô tô bên trái · Pergola & xe máy bên phải)", "caption": "Đứng từ trong cổng vòm Sân Trước nhìn vào Hiên sâu 1,5m và mặt tiền trắng bo cong vòm gỗ ấm: bên trái là ô tô sedan hạng sang màu đen đỗ thẳng làn Nam, bên phải là bàn trà Pergola, 2 xe máy và bồn cây trước Hiên.", "tags": ["Mặt tiền trắng bo cong", "Xe sedan hạng sang đen", "Bàn trà Pergola kính", "Hiên vòm sâu 1,50m"], "annotated_src": "../assets/annotated/04_PA1-S04-TRET-TRANSITION-YARD-TO-HIEN.webp", "raw_src": "../assets/raw/PA1-S04-TRET-TRANSITION-YARD-TO-HIEN.webp"}, {"index": 5, "code": "PA1-S05", "shot_id": "PA1-S05-TRET-TRANSITION-HALL-LIGHTWELL-WC1", "floor_id": "tret", "category": "tret", "category_label": "TẦNG TRỆT", "is_bonus": false, "is_rendered": true, "status_code": "approved", "status_label": "Đã duyệt QA", "title": "S05 · Hành lang Giặt sấy, Lavabo ngoài & Giếng trời bồn cây", "floor_badge": "Tầng Trệt · Giao thông & Giếng trời", "room_vi": "Hành lang Giặt sấy, Lavabo & Giếng trời", "dimensions": "Hành lang 1,05m · Giếng trời 1,0×1,8m", "orientation": "Nhìn từ hành lang Bắc về Đông-Nam (Lavabo & WC 1 bên trái · Bồn cây bên phải)", "caption": "Khu Giặt Sấy và Lavabo rửa tay bố trí gọn gàng bên ngoài cửa WC 1, mở thoáng sang ô Giếng Trời trồng cây xanh lấy sáng tự nhiên.", "tags": ["Lavabo & Giặt sấy tách ngoài", "Giếng trời bồn cây", "Ánh sáng tự nhiên thẳng đứng", "Cửa vào WC 1"], "annotated_src": "../assets/annotated/05_PA1-S05-TRET-TRANSITION-HALL-LIGHTWELL-WC1.webp", "raw_src": "../assets/raw/PA1-S05-TRET-TRANSITION-HALL-LIGHTWELL-WC1.webp"}, {"index": 6, "code": "PA1-S06", "shot_id": "PA1-S06-TRET-DETAIL-WC1", "floor_id": "tret", "category": "tret", "category_label": "TẦNG TRỆT", "is_bonus": false, "is_rendered": true, "status_code": "approved", "status_label": "Đã duyệt QA", "title": "S06 · Chi tiết bên trong WC 1 (Bồn cầu & Buồng tắm vách kính)", "floor_badge": "Tầng Trệt · Khu vệ sinh", "room_vi": "WC 1 (Tầng Trệt)", "dimensions": "WC 1 · Hốc âm tường 100mm & Hộp kỹ thuật ĐN", "orientation": "Nhìn từ cửa hướng Đông-Nam (Bồn cầu bên trái · Sen tắm & Vách kính bên phải)", "caption": "Bên trong WC 1 tầng Trệt lát gạch xám đá đồng bộ: bồn cầu vách Đông bên trái, hộp kỹ thuật góc Đông Nam, sen tắm đen mờ vách kính cường lực và ô thoáng lấy sáng giếng trời bên phải (lavabo đặt riêng bên ngoài).", "tags": ["Tách khô – ướt vách kính", "Không đặt lavabo bên trong", "Ô thoáng giếng trời", "Hốc tường & Hộp gen kỹ thuật"], "annotated_src": "../assets/annotated/06_PA1-S06-TRET-DETAIL-WC1.webp", "raw_src": "../assets/raw/PA1-S06-TRET-DETAIL-WC1.webp"}, {"index": 7, "code": "PA1-S07", "shot_id": "PA1-S07-TRET-ANCHOR-PN1-SAN-SAU", "floor_id": "tret", "category": "tret", "category_label": "TẦNG TRỆT", "is_bonus": false, "is_rendered": true, "status_code": "approved", "status_label": "Đã duyệt QA", "title": "S07 · Phòng Ngủ 1 tầng Trệt mở ra Sân sau & Vườn cây thoáng", "floor_badge": "Tầng Trệt · Phòng ngủ & Sân sau", "room_vi": "Phòng Ngủ 1 & Sân sau", "dimensions": "PN 1 lọt lòng 3,90×3,50m · Sân sau 3,00–3,45m", "orientation": "Nhìn từ góc Đông-Bắc hướng Tây (Giường Trục A bên trái · Tủ đồ bên phải)", "caption": "Phòng Ngủ 1 (giường đôi, tủ đồ âm tường hốc TV) mở cửa kính đôi và 2 ô thoáng ra bàn trà Sân Sau, gạch bước dạo và mảng chuối dừa xanh thoáng phía sau nhà.", "tags": ["Phòng ngủ cho người lớn tuổi", "Cửa đôi mở ra sân sau", "Bàn trà ngoài trời", "Tầm nhìn đồng ruộng thoáng"], "annotated_src": "../assets/annotated/07_PA1-S07-TRET-ANCHOR-PN1-SAN-SAU.webp", "raw_src": "../assets/raw/PA1-S07-TRET-ANCHOR-PN1-SAN-SAU.webp"}, {"index": 8, "code": "PA1-S20", "shot_id": "PA1-S20-TRET-CORRIDOR-FRONT-TO-BACK", "floor_id": "tret", "category": "tret", "category_label": "TẦNG TRỆT", "is_bonus": false, "is_rendered": true, "status_code": "approved", "status_label": "Đã duyệt QA", "title": "S20 · Đường luồng Tầng Trệt (Nhìn dọc từ Bếp xuống Sân sau)", "floor_badge": "Tầng Trệt · Đường luồng 2 chiều", "room_vi": "Đường luồng Tầng Trệt (Trước – Sau)", "dimensions": "Sảnh Giặt 1,85m · Hành lang PN 1 rộng 1,05m", "orientation": "Nhìn từ Đông sang Tây (Vách Trục B bên phải · Giếng trời & PN 1 bên trái)", "caption": "Góc nhìn xuyên suốt đường luồng Tầng Trệt từ cửa ngõ Bếp – Ăn đi thẳng xuống Sân Sau: bên phải là vách kín Trục B phẳng liền mạch, bên trái là máy lọc nước, hốc Giặt sấy – Giếng trời đầy nắng và cửa gỗ Phòng Ngủ 1.", "tags": ["Đường luồng Trệt (Trước – Sau)", "Thông thoáng lấy sáng Giếng trời", "Hành lang 1,05m ra Sân sau"], "annotated_src": "../assets/annotated/08_PA1-S20-TRET-CORRIDOR-FRONT-TO-BACK.webp", "raw_src": "../assets/raw/PA1-S20-TRET-CORRIDOR-FRONT-TO-BACK.webp"}, {"index": 9, "code": "PA1-S21", "shot_id": "PA1-S21-TRET-CORRIDOR-BACK-TO-FRONT", "floor_id": "tret", "category": "tret", "category_label": "TẦNG TRỆT", "is_bonus": false, "is_rendered": true, "status_code": "approved", "status_label": "Đã duyệt QA", "title": "S21 · Đường luồng Tầng Trệt (Nhìn ngược từ Sân sau ra Cửa chính)", "floor_badge": "Tầng Trệt · Đường luồng 2 chiều", "room_vi": "Đường luồng Tầng Trệt (Sau – Trước)", "dimensions": "Hành lang 1,05m ra Bếp – Khách thông suốt 15m", "orientation": "Nhìn ngược từ Tây sang Đông (Vách Trục B bên trái · PN 1 & Giếng trời bên phải)", "caption": "Chiều nhìn ngược từ cửa Sân Sau hướng ra mặt tiền: hành lang 1,05m dọc Trục B đi qua khu Giặt sấy – Lavabo và Giếng Trời bên phải, xuyên thẳng qua Bếp – Ăn, vách lam gỗ TV và chân cầu thang tới cửa kính mở ra Sân Trước.", "tags": ["Đường luồng Trệt (Sau – Trước)", "Tầm nhìn xuyên nhà 15m", "Đồng bộ vách TV & thang"], "annotated_src": "../assets/annotated/09_PA1-S21-TRET-CORRIDOR-BACK-TO-FRONT.webp", "raw_src": "../assets/raw/PA1-S21-TRET-CORRIDOR-BACK-TO-FRONT.webp"}, {"index": 10, "code": "PA1-B01", "shot_id": "PA1-B01-CUTAWAY-TRET", "floor_id": "tret", "category": "tong_quan_3d", "category_label": "TỔNG QUAN 3D", "is_bonus": true, "is_rendered": true, "status_code": "approved", "status_label": "Đã duyệt QA", "title": "B01 · [Minh họa bổ sung] Mô hình cắt 3D toàn bộ Mặt bằng Tầng Trệt", "floor_badge": "Tầng Trệt · Phối cảnh cắt 3D", "room_vi": "Mô hình cắt lớp 3D Tầng Trệt", "dimensions": "Toàn lô 5,05×30,1m · Khối nhà 15,0m", "orientation": "Góc nhìn trục đo từ Đông-Nam nhìn lên Tây-Bắc", "caption": "Ảnh cắt lớp 3D toàn bộ tầng Trệt giúp anh/chị hình dung trực quan dây chuyền từ cổng vòm nan gỗ – sân ô tô sedan đen hạng sang – phòng khách – bếp mở – giếng trời/WC 1 đến phòng ngủ 1 và sân sau.", "tags": ["Ảnh 3D cắt lớp bổ sung", "Toàn cảnh tầng Trệt", "Xe sedan hạng sang đen", "Khớp 100% mặt bằng CAD"], "annotated_src": "../assets/annotated/10_PA1-B01-CUTAWAY-TRET.webp", "raw_src": "../assets/raw/PA1-B01-CUTAWAY-TRET.webp"}, {"index": 11, "code": "PA1-S08", "shot_id": "PA1-S08-LAU1-ANCHOR-GIAN-THO-BCONG", "floor_id": "lau_1", "category": "lau_1", "category_label": "LẦU 1", "is_bonus": false, "is_rendered": true, "status_code": "approved", "status_label": "Đã duyệt QA", "title": "S08 · Từ Ban công trước Lầu 1 nhìn vào Gian Thờ trang nghiêm", "floor_badge": "Lầu 1 · Gian Thờ & Ban công trước", "room_vi": "Ban công trước Lầu 1 & Gian Thờ", "dimensions": "Gian Thờ 2,90×3,65m · Ban công 1,20m", "orientation": "Nhìn từ Ban công hướng Tây (Trục A bên trái · Cầu thang lên Trục B bên phải)", "caption": "Góc từ Ban công trước Lầu 1 nhìn thẳng vào Gian Thờ bên trái và hành lang 900mm thông suốt về phía hậu ở giữa-phải (không bị tường bít); ngoài cùng bên phải là vế thang có lan can kính đi lên từ tầng Trệt và kết thúc phẳng tại bậc 21.", "tags": ["Gian thờ tách riêng trang nghiêm", "Tủ thờ gỗ óc chó hiện đại", "Không cầu thang lên mái", "Thông thoáng ban công 1,2m"], "annotated_src": "../assets/annotated/11_PA1-S08-LAU1-ANCHOR-GIAN-THO-BCONG.webp", "raw_src": "../assets/raw/PA1-S08-LAU1-ANCHOR-GIAN-THO-BCONG.webp"}, {"index": 12, "code": "PA1-S09", "shot_id": "PA1-S09-LAU1-REVERSE-GIAN-THO-TO-BCONG", "floor_id": "lau_1", "category": "lau_1", "category_label": "LẦU 1", "is_bonus": false, "is_rendered": true, "status_code": "approved", "status_label": "Đã duyệt QA", "title": "S09 · Từ Gian Thờ Lầu 1 nhìn ra Ban công, Bồn cây thông trời & Phố", "floor_badge": "Lầu 1 · Ban công trước", "room_vi": "Gian Thờ & Ban công trước", "dimensions": "Ban công rộng 1,20m · Ô thông trời bồn cây 1,0×1,2m", "orientation": "Nhìn từ trong nhà hướng Đông ra đường (Nhà xanh bên trái · Nhà đỏ bên phải)", "caption": "Từ Gian Thờ nhìn qua cửa 4 cánh ra Ban Công Trước bo cong đắp bồn hoa xanh kết hợp bồn cây ốp nan gỗ thông trời 1,0×1,2m góc trái, phía dưới thấy ô tô sedan hạng sang màu đen và dãy phố đối diện đúng thực tế Street View.", "tags": ["Ban công bo cong cây xanh", "Bồn nan gỗ thông trời", "Xe sedan hạng sang đen", "Phố đối diện thực tế"], "annotated_src": "../assets/annotated/12_PA1-S09-LAU1-REVERSE-GIAN-THO-TO-BCONG.webp", "raw_src": "../assets/raw/PA1-S09-LAU1-REVERSE-GIAN-THO-TO-BCONG.webp"}, {"index": 13, "code": "PA1-S10", "shot_id": "PA1-S10-LAU1-TRANSITION-STAIR-HALL-PN3", "floor_id": "lau_1", "category": "lau_1", "category_label": "LẦU 1", "is_bonus": false, "is_rendered": true, "status_code": "approved", "status_label": "Đã duyệt QA", "title": "S10 · Hành lang Lầu 1 rộng 900mm, Lan can thang & Cửa vào PN 3", "floor_badge": "Lầu 1 · Hành lang & Cầu thang", "room_vi": "Hành lang Lầu 1 & Sảnh thang", "dimensions": "Hành lang thông thủy 900mm · Vế thang 900mm", "orientation": "Nhìn về Tây (Cửa & cửa sổ lùa PN 3 bên trái · Lan can kính thang bên phải)", "caption": "Hành lang Lầu 1 rộng 900mm nhìn từ sảnh thang về Tây: lan can kính bên phải đi theo vế thang lên bằng mặt sàn tại bậc 21 (không có cột chắn giữa lối đi) rồi mở rộng thoáng 1.9m thông suốt sang Giặt Sấy – Thông Tầng; bên trái là cửa sổ lùa và cửa đi mở vào Phòng Ngủ 3.", "tags": ["Hành lang chuẩn 900mm", "Lan can kính kết thúc trục 2", "Cửa sổ lùa lấy thoáng PN 3", "Không thang lên mái"], "annotated_src": "../assets/annotated/13_PA1-S10-LAU1-TRANSITION-STAIR-HALL-PN3.webp", "raw_src": "../assets/raw/PA1-S10-LAU1-TRANSITION-STAIR-HALL-PN3.webp"}, {"index": 14, "code": "PA1-S11", "shot_id": "PA1-S11-LAU1-DETAIL-PN3", "floor_id": "lau_1", "category": "lau_1", "category_label": "LẦU 1", "is_bonus": false, "is_rendered": true, "status_code": "approved", "status_label": "Đã duyệt QA", "title": "S11 · Bên trong Phòng Ngủ 3 Lầu 1 (Rộng 2,65m · Cửa mở ra hành lang)", "floor_badge": "Lầu 1 · Phòng ngủ 3", "room_vi": "Phòng Ngủ 3 (Lầu 1)", "dimensions": "Lọt lòng 4,70×2,65m · Cửa lùa thông hành lang", "orientation": "Nhìn về Tây (Tủ áo vách Nam bên trái · Bàn học vách Tây đặc · Cửa sổ & cửa đi bên phải)", "caption": "Phòng Ngủ 3 giữ đúng chiều ngang 2,65m: giường 2×1,8m, tủ áo sát vách Nam đặc, bàn làm việc tựa vách Tây kín, cửa sổ lùa và cửa mở thẳng ra hành lang bên phải.", "tags": ["Tỉ lệ thực tế 2,65m", "Vách Tây kín đặt bàn học", "Cửa đi & cửa sổ lùa phía Bắc", "Tủ áo sát tường biên"], "annotated_src": "../assets/annotated/14_PA1-S11-LAU1-DETAIL-PN3.webp", "raw_src": "../assets/raw/PA1-S11-LAU1-DETAIL-PN3.webp"}, {"index": 15, "code": "PA1-S12", "shot_id": "PA1-S12-LAU1-TRANSITION-GIATSAY-THONGTANG-WC2", "floor_id": "lau_1", "category": "lau_1", "category_label": "LẦU 1", "is_bonus": false, "is_rendered": true, "status_code": "approved", "status_label": "Đã duyệt QA", "title": "S12 · Khu Giặt sấy Lầu 1, Lan can kính Thông tầng & WC 2", "floor_badge": "Lầu 1 · Thông tầng & Tiện ích", "room_vi": "Khu Giặt sấy, Thông tầng & WC 2", "dimensions": "Đồng trục Trệt · Ô Thông tầng 1,0×1,8m", "orientation": "Nhìn về Đông-Nam (Lavabo & Giặt sấy bên trái · Lan can Thông tầng bên phải)", "caption": "Đồng trục ngay trên tầng Trệt: cụm Giặt Sấy & Lavabo đặt ngoài hành lang bên trái, lan can kính Thông Tầng nhìn thẳng xuống bồn cây tầng Trệt và cửa mở vào WC 2.", "tags": ["Đồng trục kỹ thuật Trệt – Lầu 1", "Thông tầng lan can kính", "Giặt sấy & Lavabo ngoài", "Kết nối thị giác 2 tầng"], "annotated_src": "../assets/annotated/15_PA1-S12-LAU1-TRANSITION-GIATSAY-THONGTANG-WC2.webp", "raw_src": "../assets/raw/PA1-S12-LAU1-TRANSITION-GIATSAY-THONGTANG-WC2.webp"}, {"index": 16, "code": "PA1-S13", "shot_id": "PA1-S13-LAU1-DETAIL-WC2", "floor_id": "lau_1", "category": "lau_1", "category_label": "LẦU 1", "is_bonus": false, "is_rendered": true, "status_code": "approved", "status_label": "Đã duyệt QA", "title": "S13 · Chi tiết WC 2 Lầu 1 (Đồng trục kỹ thuật trên WC 1)", "floor_badge": "Lầu 1 · Khu vệ sinh", "room_vi": "WC 2 (Lầu 1)", "dimensions": "WC 2 đồng trục WC 1 · Hộp kỹ thuật ĐN", "orientation": "Nhìn từ cửa hướng Đông-Nam (Bồn cầu bên trái · Sen tắm vách kính bên phải)", "caption": "WC 2 Lầu 1 xếp chồng đồng trục thẳng đứng ngay trên WC 1 giúp tối ưu đường ống thoát: bồn cầu vách Đông, sen tắm đen mờ vách kính và ô thoáng Thông Tầng.", "tags": ["Đồng trục thoát nước với WC 1", "Vách kính tắm đứng", "Lavabo đặt ngoài hành lang", "Ô thoáng Thông tầng"], "annotated_src": "../assets/annotated/16_PA1-S13-LAU1-DETAIL-WC2.webp", "raw_src": "../assets/raw/PA1-S13-LAU1-DETAIL-WC2.webp"}, {"index": 17, "code": "PA1-S14", "shot_id": "PA1-S14-LAU1-ANCHOR-PN2-BCONG-SAU", "floor_id": "lau_1", "category": "lau_1", "category_label": "LẦU 1", "is_bonus": false, "is_rendered": true, "status_code": "approved", "status_label": "Đã duyệt QA", "title": "S14 · Phòng Ngủ 2 Lầu 1 mở ra Ban công sau & Đồng ruộng xanh", "floor_badge": "Lầu 1 · Phòng ngủ 2 & Ban công sau", "room_vi": "Phòng Ngủ 2 & Ban công sau", "dimensions": "PN 2 lọt lòng 3,90×3,50m · Ban công sau 1,00m", "orientation": "Nhìn từ góc Đông-Bắc hướng Tây (Giường Trục A bên trái · Tủ đồ bên phải)", "caption": "Phòng Ngủ 2 Lầu 1 xếp chồng đồng trục trên Phòng Ngủ 1, mở cửa kính đôi ra Ban Công Sau rộng 1m nhìn thẳng ra vườn chuối, rặng dừa và đồng lúa xanh mát phía Tây.", "tags": ["Đồng trục trên PN 1", "Ban công sau 1,00m", "View vườn chuối & đồng lúa", "Thông gió tự nhiên"], "annotated_src": "../assets/annotated/17_PA1-S14-LAU1-ANCHOR-PN2-BCONG-SAU.webp", "raw_src": "../assets/raw/PA1-S14-LAU1-ANCHOR-PN2-BCONG-SAU.webp"}, {"index": 18, "code": "PA1-S22", "shot_id": "PA1-S22-LAU1-CORRIDOR-FRONT-TO-BACK", "floor_id": "lau_1", "category": "lau_1", "category_label": "LẦU 1", "is_bonus": false, "is_rendered": true, "status_code": "approved", "status_label": "Đã duyệt QA", "title": "S22 · Đường luồng Lầu 1 (Nhìn dọc từ Sảnh thang ra Ban công sau)", "floor_badge": "Lầu 1 · Đường luồng 2 chiều", "room_vi": "Đường luồng Lầu 1 (Trước – Sau)", "dimensions": "Sảnh thang rộng 1,9m tới Hành lang PN 2 rộng 1,05m", "orientation": "Nhìn từ Đông sang Tây (Vách Trục B bên phải · PN 3, Giặt sấy & PN 2 bên trái)", "caption": "Góc nhìn từ sảnh thang tầng 2 (ngay sau bậc 21) đi thẳng về phía hậu: bên phải là tường kín Trục B phẳng liền mạch, bên trái là cửa sổ/cửa đi PN 3, hốc Giặt sấy – Thông Tầng ngập sáng và hành lang 1,05m ra Ban Công Sau.", "tags": ["Đường luồng Lầu 1 (Trước – Sau)", "Chuyển tiếp sảnh 1,9m – 1,05m", "Đồng bộ cửa PN 3 & PN 2"], "annotated_src": "../assets/annotated/18_PA1-S22-LAU1-CORRIDOR-FRONT-TO-BACK.webp", "raw_src": "../assets/raw/PA1-S22-LAU1-CORRIDOR-FRONT-TO-BACK.webp"}, {"index": 19, "code": "PA1-S23", "shot_id": "PA1-S23-LAU1-CORRIDOR-BACK-TO-FRONT", "floor_id": "lau_1", "category": "lau_1", "category_label": "LẦU 1", "is_bonus": false, "is_rendered": true, "status_code": "approved", "status_label": "Đã duyệt QA", "title": "S23 · Đường luồng Lầu 1 (Nhìn ngược từ Ban công sau ra Gian Thờ)", "floor_badge": "Lầu 1 · Đường luồng 2 chiều", "room_vi": "Đường luồng Lầu 1 (Sau – Trước)", "dimensions": "Hành lang 1,05m – Sảnh 1,9m – Hành lang thang 0,9m", "orientation": "Nhìn ngược từ Tây sang Đông (Thang đi xuống bên trái · Hành lang 900mm ra Gian Thờ bên phải)", "caption": "Chiều nhìn ngược trên Lầu 1 từ cửa Ban Công Sau hướng ra mặt tiền: hành lang 1,05m nối qua khu Giặt sấy – Thông Tầng đến bậc 21 cầu thang đi xuống phía Trệt bên trái (có lan can kính bảo vệ) và thông tiếp qua hành lang 900mm bên phải thẳng tới Gian Thờ & Ban Công Trước.", "tags": ["Đường luồng Lầu 1 (Sau – Trước)", "Đồng bộ bậc 21 cầu thang xuống", "Tầm nhìn 15m ra Ban công trước"], "annotated_src": "../assets/annotated/19_PA1-S23-LAU1-CORRIDOR-BACK-TO-FRONT.webp", "raw_src": "../assets/raw/PA1-S23-LAU1-CORRIDOR-BACK-TO-FRONT.webp"}, {"index": 20, "code": "PA1-B02", "shot_id": "PA1-B02-CUTAWAY-LAU1", "floor_id": "lau_1", "category": "tong_quan_3d", "category_label": "TỔNG QUAN 3D", "is_bonus": true, "is_rendered": true, "status_code": "approved", "status_label": "Đã duyệt QA", "title": "B02 · [Minh họa bổ sung] Mô hình cắt 3D toàn bộ Mặt bằng Lầu 1", "floor_badge": "Lầu 1 · Phối cảnh cắt 3D", "room_vi": "Mô hình cắt lớp 3D Lầu 1", "dimensions": "Mặt sàn 15,0m + 2 Ban công 1,2m & 1,0m", "orientation": "Góc nhìn trục đo từ Đông-Nam nhìn lên Tây-Bắc (khớp góc B01)", "caption": "Ảnh cắt lớp 3D toàn bộ Lầu 1 cho thấy rõ mặt bằng từ ban công bo cong bồn cây xanh & bồn nan gỗ trước nhà, Gian Thờ, cầu thang 21 bậc lên tầng 2, sảnh hành lang thông thoáng qua PN 3, Thông tầng, WC 2 đến PN 2 và ban công sau.", "tags": ["Ảnh 3D cắt lớp bổ sung", "Toàn cảnh Lầu 1", "Ban công bo cong cây xanh", "Cửa PN 3 đúng hành lang Bắc"], "annotated_src": "../assets/annotated/20_PA1-B02-CUTAWAY-LAU1.webp", "raw_src": "../assets/raw/PA1-B02-CUTAWAY-LAU1.webp"}, {"index": 21, "code": "PA1-S15", "shot_id": "PA1-S15-MAI-ANCHOR-OBLIQUE-SW", "floor_id": "tang_mai", "category": "tang_mai", "category_label": "TẦNG MÁI", "is_bonus": false, "is_rendered": true, "status_code": "approved", "status_label": "Đã duyệt QA", "title": "S15 · Toàn cảnh Tầng Mái (+7,80m) nhìn từ trên cao hướng Tây-Nam", "floor_badge": "Tầng Mái · Tổng thể", "room_vi": "Toàn cảnh Tầng Mái (+7,80m)", "dimensions": "Mái phẳng +7,80m · Tường chắn mái cao 800mm", "orientation": "Bay cao từ Tây-Nam nhìn về Đông-Bắc (Nhà xanh bên trái · Nhà đỏ bên phải)", "caption": "Toàn cảnh Tầng Mái bằng phẳng không có tum thang: ô khuyết góc Tây Nam, mái kính lam che giếng trời, bồn inox 1000L đặt Bắc-Nam, giàn NLMT nghiêng Đông và ô thông trời góc Đông Bắc.", "tags": ["Góc neo Tầng mái", "Mái bằng không tum thang", "Bồn 1000L & NLMT đồng trục", "2 ô thoáng góc trước – sau"], "annotated_src": "../assets/annotated/21_PA1-S15-MAI-ANCHOR-OBLIQUE-SW.webp", "raw_src": "../assets/raw/PA1-S15-MAI-ANCHOR-OBLIQUE-SW.webp"}, {"index": 22, "code": "PA1-S16", "shot_id": "PA1-S16-MAI-OBLIQUE-NE", "floor_id": "tang_mai", "category": "tang_mai", "category_label": "TẦNG MÁI", "is_bonus": false, "is_rendered": true, "status_code": "approved", "status_label": "Đã duyệt QA", "title": "S16 · Phối cảnh từ trên cao phía Mặt tiền nhìn xuyên mái ra Đồng ruộng", "floor_badge": "Tầng Mái · Nhìn từ phía đường", "room_vi": "Toàn cảnh Tầng Mái (+7,80m)", "dimensions": "Ô thông trời 1,0×1,2m góc Đông Bắc · Mái đua trước 1,20m", "orientation": "Bay cao từ Đông-Bắc nhìn về Tây-Nam (Nhà đỏ bên trái · Nhà xanh bên phải)", "caption": "Từ trên cao phía đường Nguyễn Chí Thanh nhìn vào: mặt tiền trắng bo cong, cổng vòm nan gỗ, ô tô sedan hạng sang màu đen dưới sân san phẳng, ô thông trời 1,0×1,2m, cụm bồn nước – NLMT và cánh đồng lúa thoáng sau lưng.", "tags": ["Mặt tiền trắng bo cong", "Xe sedan hạng sang đen", "Ô thông trời bồn cây Lầu 1", "Không có tum thang"], "annotated_src": "../assets/annotated/22_PA1-S16-MAI-OBLIQUE-NE.webp", "raw_src": "../assets/raw/PA1-S16-MAI-OBLIQUE-NE.webp"}, {"index": 23, "code": "PA1-S17", "shot_id": "PA1-S17-MAI-DETAIL-MEP-SKYLIGHT", "floor_id": "tang_mai", "category": "tang_mai", "category_label": "TẦNG MÁI", "is_bonus": false, "is_rendered": true, "status_code": "approved", "status_label": "Đã duyệt QA", "title": "S17 · Cận cảnh Cụm kỹ thuật: Bồn nước 1000L, NLMT & Mái giếng trời", "floor_badge": "Tầng Mái · Kỹ thuật & Chiếu sáng", "room_vi": "Sân mái & Cụm kỹ thuật", "dimensions": "Bồn inox 1000L · NLMT hướng Đông · Mái kính lam che", "orientation": "Nhìn từ phía trước mái về Tây-Nam (NLMT bên trái · Bồn 1000L & Giếng trời ở giữa)", "caption": "Cụm kỹ thuật đặt tập trung ngay trên trục WC/Giặt sấy để tối ưu đường ống: máy nước nóng NLMT đón nắng Đông bên trái, bồn inox 1000L đặt Bắc–Nam và mái kính lam che nắng giếng trời.", "tags": ["Bồn nước inox 1000L", "NLMT ống thủy tinh chân không", "Mái kính lam che giếng trời", "Đặt đồng trục trên WC"], "annotated_src": "../assets/annotated/23_PA1-S17-MAI-DETAIL-MEP-SKYLIGHT.webp", "raw_src": "../assets/raw/PA1-S17-MAI-DETAIL-MEP-SKYLIGHT.webp"}, {"index": 24, "code": "PA1-S18", "shot_id": "PA1-S18-MAI-DETAIL-REAR-CUTOUT", "floor_id": "tang_mai", "category": "tang_mai", "category_label": "TẦNG MÁI", "is_bonus": false, "is_rendered": true, "status_code": "approved", "status_label": "Đã duyệt QA", "title": "S18 · Góc mái sau: Ô khuyết 0,8×1,0m Tây-Nam & Cảnh quan sau nhà", "floor_badge": "Tầng Mái · Góc sau", "room_vi": "Sân mái & Cụm kỹ thuật", "dimensions": "Ô khuyết 800×1000mm góc Tây-Nam · Mái đua sau 1,00m", "orientation": "Nhìn từ phía Bắc mái về Tây-Nam (Mép giếng trời bên trái · Cánh đồng phía sau)", "caption": "Góc mái phía sau nhìn từ cạnh giếng trời ra ô khuyết 0,8×1,0m góc Tây-Nam giúp lấy nắng tự nhiên cho Ban Công Sau và mở tầm nhìn thoáng ra đồng ruộng.", "tags": ["Ô khuyết Tây-Nam 800×1000mm", "Đón nắng Ban công sau", "Mái giếng trời che nắng", "Nền đất thoáng ruộng lúa"], "annotated_src": "../assets/annotated/24_PA1-S18-MAI-DETAIL-REAR-CUTOUT.webp", "raw_src": "../assets/raw/PA1-S18-MAI-DETAIL-REAR-CUTOUT.webp"}, {"index": 25, "code": "PA1-S19", "shot_id": "PA1-S19-MAI-DETAIL-FRONT-VOID", "floor_id": "tang_mai", "category": "tang_mai", "category_label": "TẦNG MÁI", "is_bonus": false, "is_rendered": true, "status_code": "approved", "status_label": "Đã duyệt QA", "title": "S19 · Góc mái trước: Ô thông trời 1,0×1,2m bồn cây Lầu 1 & Mặt đường", "floor_badge": "Tầng Mái · Góc trước", "room_vi": "Sân mái & Cụm kỹ thuật", "dimensions": "Ô thông trời 1,0×1,2m · Mái đua trước 1,20m", "orientation": "Nhìn từ trên mái hướng Đông ra đường (Nhà xanh bên trái · Nhà đỏ bên phải)", "caption": "Góc trên Tầng Mái nhìn về phía trước: thấy rõ ô thông trời 1,0×1,2m góc Đông Bắc giúp cây xanh trên Ban Công Lầu 1 nhận trực tiếp nắng mưa và mặt đường Nguyễn Chí Thanh.", "tags": ["Ô thông trời góc Đông Bắc", "Nuôi cây ban công Lầu 1", "Mặt mái sạch không tum", "Cạnh bồn nước 1000L"], "annotated_src": "../assets/annotated/25_PA1-S19-MAI-DETAIL-FRONT-VOID.webp", "raw_src": "../assets/raw/PA1-S19-MAI-DETAIL-FRONT-VOID.webp"}];
+    const ZOOM_STEPS = [1, 1.5, 2.25, 3.25, 4.25, 5];
+    let currentFilter = 'all';
+    let globalMode = 'annotated';
+    let lbMode = 'annotated';
+    let lbActiveIdx = 0;
+    let lbStaticMode = false;
+    let lbInfoOpen = false;
+    let lbHudHidden = false;
+    let toastTimer = null;
+    let pendingTapTimer = null;
+    let suppressNextClick = false;
+
+    // Zoom & Pan State
+    let lbScale = 1;
+    let lbCommittedScale = 1;
+    let lbPanX = 0;
+    let lbPanY = 0;
+    let isPointerDragging = false;
+    let pointerDidMove = false;
+    let dragStartX = 0;
+    let dragStartY = 0;
+    let dragBasePanX = 0;
+    let dragBasePanY = 0;
+
+    // Touch Pinch & Swipe State
+    let touchMode = 'none'; // 'pan' | 'pinch'
+    let tStartX = 0;
+    let tStartY = 0;
+    let tStartTime = 0;
+    let tBasePanX = 0;
+    let tBasePanY = 0;
+    let lastTapTime = 0;
+    let lastTapX = 0;
+    let lastTapY = 0;
+    let pinchStartDist = 0;
+    let pinchStartScale = 1;
+    let pinchStartMidX = 0;
+    let pinchStartMidY = 0;
+    let pinchStartPanX = 0;
+    let pinchStartPanY = 0;
+
+    const gridEl = document.getElementById('gallery-grid');
+    const baAfterImg = document.getElementById('ba-after-img');
+    const baSliderAfter = document.getElementById('ba-slider-after');
+
+    // Reading Text Scale Control (A- | A | A+) decoupled from UI chrome buttons
+    function applyTextScale(scaleVal, save) {
+      const s = Number(scaleVal) || 1;
+      document.documentElement.style.setProperty('--text-scale', String(s));
+      document.querySelectorAll('.font-btn').forEach(b => {
+        b.classList.toggle('active', Math.abs(Number(b.dataset.scale) - s) < 0.02);
+      });
+      if (save) {
+        try { localStorage.setItem('pa1_text_scale', String(s)); } catch (e) {}
+      }
+    }
+    (function initFontPreference() {
+      try {
+        const savedScale = localStorage.getItem('pa1_text_scale');
+        if (savedScale && ['0.92', '1', '1.16'].includes(savedScale)) {
+          applyTextScale(Number(savedScale), false);
+          return;
+        }
+        const legacyPx = localStorage.getItem('pa1_font_size_px');
+        if (legacyPx === '16') applyTextScale(0.92, false);
+        else if (legacyPx === '23') applyTextScale(1.16, false);
+        else applyTextScale(1, false);
+      } catch (e) {
+        applyTextScale(1, false);
+      }
+    })();
+    document.querySelectorAll('.font-btn').forEach(btn => {
+      btn.addEventListener('click', () => applyTextScale(Number(btn.dataset.scale), true));
+    });
+
+    // Before / After View Switcher & Touch Range Slider
+    document.querySelectorAll('.ba-switch-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const v = btn.dataset.baView;
+        document.querySelectorAll('.ba-switch-btn').forEach(b => b.classList.toggle('active', b === btn));
+        document.getElementById('ba-side-panel').classList.toggle('active', v === 'side');
+        document.getElementById('ba-slider-panel').classList.toggle('active', v === 'slider');
+      });
+    });
+    const baRange = document.getElementById('ba-range');
+    const baClip = document.getElementById('ba-before-clip');
+    const baDivider = document.getElementById('ba-divider');
+    const baHandle = document.getElementById('ba-handle');
+    if (baRange) {
+      const updateSlider = (val) => {
+        const pct = Math.max(0, Math.min(100, Number(val)));
+        baClip.style.clipPath = `inset(0 ${100 - pct}% 0 0)`;
+        baDivider.style.left = pct + '%';
+        baHandle.style.left = pct + '%';
+      };
+      baRange.addEventListener('input', (e) => updateSlider(e.target.value));
+      baRange.addEventListener('change', (e) => updateSlider(e.target.value));
+    }
+
+    function getFilteredShots() {
+      if (currentFilter === 'all') return SHOTS;
+      if (currentFilter === 'rendered') return SHOTS.filter(s => s.is_rendered);
+      return SHOTS.filter(s => s.category === currentFilter);
+    }
+
+    function activateFilter(filterKey) {
+      currentFilter = filterKey;
+      document.querySelectorAll('.tab-btn').forEach(b => {
+        b.classList.toggle('active', b.dataset.filter === filterKey);
+      });
+      renderGallery();
+    }
+
+    function filterToRendered() {
+      activateFilter('rendered');
+      document.getElementById('gallery-section').scrollIntoView({ behavior: 'smooth' });
+    }
+
+    function jumpToFloorMap(floorId) {
+      document.querySelectorAll('.map-tab-btn').forEach(b => {
+        b.classList.toggle('active', b.dataset.mapTab === floorId);
+      });
+      document.querySelectorAll('.map-panel').forEach(p => {
+        p.classList.toggle('active', p.dataset.mapFloor === floorId);
+      });
+      document.getElementById('camera-maps-section').scrollIntoView({ behavior: 'smooth' });
+    }
+
+    function jumpToShotCard(code) {
+      if (currentFilter !== 'all') {
+        activateFilter('all');
+      }
+      const el = document.getElementById(`card-${code}`);
+      if (el) {
+        el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        el.classList.add('highlight-pulse');
+        setTimeout(() => el.classList.remove('highlight-pulse'), 1800);
+      }
+    }
+
+    function renderGallery() {
+      const list = getFilteredShots();
+      gridEl.innerHTML = list.map(s => {
+        const bonusPill = s.is_bonus ? '<span class="pill-bonus">3D</span>' : '';
+        const statusPill = s.is_rendered
+          ? '<span class="pill-status-ok">✓ Đã duyệt</span>'
+          : '<span class="pill-status-wait">Chờ render</span>';
+        const tagsHtml = s.tags.map(t => `<span class="shot-tag">${t}</span>`).join('');
+        const shortCode = s.code.replace(/^PA1-/, '');
+
+        let mediaHtml = '';
+        if (s.is_rendered) {
+          const imgSrc = globalMode === 'annotated' ? s.annotated_src : s.raw_src;
+          const mediaCls = globalMode === 'annotated' ? 'shot-media is-annotated' : 'shot-media is-clean';
+          mediaHtml = `
+            <div class="${mediaCls}" onclick="openLightboxByIndex(${s.index - 1})">
+              <img src="${imgSrc}" alt="${s.title}" loading="lazy" decoding="async" />
+              <span class="shot-idx-badge">${String(s.index).padStart(2, '0')} · ${shortCode}</span>
+              <span class="shot-zoom-badge">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
+                Phóng to
+              </span>
+            </div>
+          `;
+        } else {
+          const pillCls = s.status_code === 'patched_queued' ? 'pending-pill patched' : 'pending-pill';
+          const subText = s.status_code === 'patched_queued'
+            ? 'Đã dựng thử &amp; chỉnh sửa prompt theo kiểm toán QA — đang chờ server khôi phục để render lại.'
+            : 'Đã hoàn tất khóa prompt chuẩn CAD, ánh sáng &amp; tọa độ camera trên mặt bằng.';
+          mediaHtml = `
+            <div class="shot-media-pending">
+              <div class="pending-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path>
+                  <circle cx="12" cy="13" r="4"></circle>
+                </svg>
+              </div>
+              <span class="${pillCls}">Đang chờ render (Prompt &amp; bản đồ đã khóa)</span>
+              <div class="pending-sub">${subText}</div>
+              <button type="button" class="btn-map-jump" onclick="jumpToFloorMap('${s.floor_id}')">Xem vị trí CAD</button>
+            </div>
+          `;
+        }
+
+        return `
+          <article class="shot-card" id="card-${s.code}">
+            ${mediaHtml}
+            <div class="shot-body">
+              <div class="shot-meta-row">
+                <span class="shot-crumb">${String(s.index).padStart(2, '0')}/${SHOTS.length} · ${s.floor_badge}</span>
+                <div class="shot-badges-r">${bonusPill}${statusPill}</div>
+              </div>
+              <h3 class="shot-title">${s.title}</h3>
+              <div class="shot-specs">
+                <div class="spec-row"><span class="spec-k">Kích thước</span><span class="spec-v">${s.dimensions}</span></div>
+                <div class="spec-row"><span class="spec-k">Hướng nhìn</span><span class="spec-v">${s.orientation}</span></div>
+              </div>
+              <p class="shot-caption">${s.caption}</p>
+              <div class="shot-tags">${tagsHtml}</div>
+              <div class="shot-actions">
+                <button type="button" class="card-act-btn primary" onclick="openLightboxByIndex(${s.index - 1})">Phóng to ảnh</button>
+                <button type="button" class="card-act-btn" onclick="jumpToFloorMap('${s.floor_id}')">Xem CAD</button>
+              </div>
+            </div>
+          </article>
+        `;
+      }).join('');
+
+      if (SHOTS.length > 0 && SHOTS[0].is_rendered) {
+        if (baAfterImg) baAfterImg.src = SHOTS[0].raw_src;
+        if (baSliderAfter) baSliderAfter.src = SHOTS[0].raw_src;
+      }
+    }
+
+    // Filter tabs
+    document.querySelectorAll('.tab-btn').forEach(btn => {
+      btn.addEventListener('click', () => activateFilter(btn.dataset.filter));
+    });
+
+    // Global Annotated / Raw toggle
+    document.querySelectorAll('.mode-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.mode-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        globalMode = btn.dataset.mode;
+        lbMode = globalMode;
+        renderGallery();
+      });
+    });
+
+    // Map Floor Tabs
+    document.querySelectorAll('.map-tab-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const target = btn.dataset.mapTab;
+        document.querySelectorAll('.map-tab-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        document.querySelectorAll('.map-panel').forEach(p => {
+          p.classList.toggle('active', p.dataset.mapFloor === target);
+        });
+      });
+    });
+
+    // Lightbox & Interactive Zoom/Pan Engine
+    const lbEl = document.getElementById('lightbox');
+    const lbStage = document.getElementById('lb-stage');
+    const lbImg = document.getElementById('lb-img');
+    const lbCounter = document.getElementById('lb-counter');
+    const lbTitle = document.getElementById('lb-title');
+    const lbOrient = document.getElementById('lb-orient');
+    const lbCaption = document.getElementById('lb-caption');
+    const lbInfoDrawer = document.getElementById('lb-info-drawer');
+    const lbCapToggle = document.getElementById('lb-cap-toggle');
+    const lbToast = document.getElementById('lb-toast');
+    const lbPrev = document.getElementById('lb-prev');
+    const lbNext = document.getElementById('lb-next');
+    const lbBtnPrev = document.getElementById('lb-btn-prev');
+    const lbBtnNext = document.getElementById('lb-btn-next');
+    const lbDockSep = document.getElementById('lb-dock-sep');
+    const lbBtnMode = document.getElementById('lb-btn-mode');
+    const lbBtnZReset = document.getElementById('lb-btn-zreset');
+
+    function clamp(val, min, max) {
+      return Math.max(min, Math.min(max, val));
+    }
+
+    function getStageContentBox() {
+      const cs = window.getComputedStyle(lbStage);
+      const padX = (parseFloat(cs.paddingLeft) || 0) + (parseFloat(cs.paddingRight) || 0);
+      const padY = (parseFloat(cs.paddingTop) || 0) + (parseFloat(cs.paddingBottom) || 0);
+      const w = Math.max(100, (lbStage.clientWidth || window.innerWidth) - padX);
+      const h = Math.max(100, (lbStage.clientHeight || window.innerHeight) - padY);
+      return [w, h];
+    }
+
+    function computeBaseFitSize() {
+      const [cw, ch] = getStageContentBox();
+      const nw = lbImg.naturalWidth;
+      const nh = lbImg.naturalHeight;
+      if (nw > 0 && nh > 0) {
+        const fit = Math.min(cw / nw, ch / nh);
+        return [nw * fit, nh * fit];
+      }
+      const s = lbCommittedScale > 0 ? lbCommittedScale : 1;
+      return [(lbImg.offsetWidth || cw) / s, (lbImg.offsetHeight || ch) / s];
+    }
+
+    function clampPan(px, py, s) {
+      if (s <= 1.01) return [0, 0];
+      const [baseW, baseH] = computeBaseFitSize();
+      const sw = lbStage.clientWidth || window.innerWidth;
+      const sh = lbStage.clientHeight || window.innerHeight;
+      const maxX = Math.max(0, (baseW * s - sw) / 2 + 24);
+      const maxY = Math.max(0, (baseH * s - sh) / 2 + 24);
+      return [clamp(px, -maxX, maxX), clamp(py, -maxY, maxY)];
+    }
+
+    function applyZoomTransform(animate, livePinch = false) {
+      if (lbScale <= 1.01) {
+        lbImg.style.transition = animate ? 'transform 0.16s ease-out' : 'none';
+        lbImg.style.maxWidth = '100%';
+        lbImg.style.maxHeight = '100%';
+        lbImg.style.width = '';
+        lbImg.style.height = '';
+        lbImg.style.transform = 'translate3d(0px, 0px, 0)';
+        lbCommittedScale = 1;
+      } else if (livePinch) {
+        const relScale = lbScale / (lbCommittedScale || 1);
+        lbImg.style.transition = 'none';
+        lbImg.style.transform = `translate3d(${lbPanX.toFixed(1)}px, ${lbPanY.toFixed(1)}px, 0) scale(${relScale.toFixed(4)})`;
+      } else {
+        const [baseW, baseH] = computeBaseFitSize();
+        lbImg.style.transition = 'none';
+        lbImg.style.maxWidth = 'none';
+        lbImg.style.maxHeight = 'none';
+        lbImg.style.width = (baseW * lbScale).toFixed(1) + 'px';
+        lbImg.style.height = (baseH * lbScale).toFixed(1) + 'px';
+        lbImg.style.transform = `translate3d(${lbPanX.toFixed(1)}px, ${lbPanY.toFixed(1)}px, 0)`;
+        lbCommittedScale = lbScale;
+      }
+      const pct = Math.round(lbScale * 100) + '%';
+      lbBtnZReset.textContent = pct;
+      lbStage.classList.toggle('is-zoomed', lbScale > 1.01);
+    }
+
+    function recomputeLightboxLayout() {
+      if (!lbEl.classList.contains('open')) return;
+      [lbPanX, lbPanY] = clampPan(lbPanX, lbPanY, lbScale);
+      applyZoomTransform(false, false);
+    }
+
+    function resetZoom(animate) {
+      lbScale = 1;
+      lbCommittedScale = 1;
+      lbPanX = 0;
+      lbPanY = 0;
+      applyZoomTransform(Boolean(animate), false);
+    }
+
+    function setZoomAtClientPoint(newScale, clientX, clientY, animate) {
+      const clampedScale = clamp(newScale, 1, 5);
+      if (clampedScale <= 1.01) {
+        resetZoom(animate);
+        return;
+      }
+      const rect = lbStage.getBoundingClientRect();
+      const cx = rect.left + rect.width / 2;
+      const cy = rect.top + rect.height / 2;
+      const dx = (clientX !== undefined ? clientX : cx) - cx;
+      const dy = (clientY !== undefined ? clientY : cy) - cy;
+      const ratio = clampedScale / lbScale;
+      const rawX = dx - (dx - lbPanX) * ratio;
+      const rawY = dy - (dy - lbPanY) * ratio;
+      lbScale = clampedScale;
+      [lbPanX, lbPanY] = clampPan(rawX, rawY, lbScale);
+      applyZoomTransform(Boolean(animate), false);
+    }
+
+    function stepZoom(dir) {
+      if (dir > 0) {
+        const next = ZOOM_STEPS.find(z => z > lbScale + 0.05) || ZOOM_STEPS[ZOOM_STEPS.length - 1];
+        setZoomAtClientPoint(next, undefined, undefined, true);
+      } else {
+        const rev = [...ZOOM_STEPS].reverse();
+        const prev = rev.find(z => z < lbScale - 0.05) || 1;
+        setZoomAtClientPoint(prev, undefined, undefined, true);
+      }
+    }
+
+    function toggleDoubleTapZoom(clientX, clientY) {
+      if (lbScale > 1.05) {
+        resetZoom(true);
+      } else {
+        setZoomAtClientPoint(2.25, clientX, clientY, true);
+      }
+    }
+
+    function setLbInfoOpen(open) {
+      lbInfoOpen = Boolean(open);
+      lbInfoDrawer.classList.toggle('open', lbInfoOpen);
+      lbCapToggle.classList.toggle('active', lbInfoOpen);
+      if (lbInfoOpen) lbToast.classList.remove('show');
+      if (lbInfoOpen && lbHudHidden) setHudHidden(false);
+    }
+
+    function toggleLbInfo() {
+      setLbInfoOpen(!lbInfoOpen);
+    }
+
+    function setHudHidden(hidden) {
+      lbHudHidden = Boolean(hidden);
+      lbEl.classList.toggle('hud-hidden', lbHudHidden);
+      if (lbHudHidden) setLbInfoOpen(false);
+      requestAnimationFrame(() => recomputeLightboxLayout());
+    }
+
+    function toggleHud() {
+      setHudHidden(!lbHudHidden);
+    }
+
+    let lbToastShownOnce = false;
+    function showLbToast() {
+      try {
+        if (sessionStorage.getItem('pa1_lb_hint_seen') === '1') return;
+        sessionStorage.setItem('pa1_lb_hint_seen', '1');
+      } catch (e) {}
+      if (lbToastShownOnce) return;
+      lbToastShownOnce = true;
+      if (toastTimer) clearTimeout(toastTimer);
+      lbToast.classList.add('show');
+      toastTimer = setTimeout(() => lbToast.classList.remove('show'), 1800);
+    }
+
+    function updateLightboxContent() {
+      const s = SHOTS[lbActiveIdx];
+      lbImg.src = lbMode === 'annotated' ? s.annotated_src : s.raw_src;
+      lbImg.alt = s.title;
+      lbCounter.textContent = `${String(s.index).padStart(2, '0')}/${SHOTS.length}`;
+      lbTitle.textContent = s.title;
+      lbOrient.textContent = `${s.dimensions}  ·  ${s.orientation}`;
+      lbCaption.textContent = s.caption;
+      lbBtnMode.style.display = 'inline-flex';
+      lbDockSep.style.display = 'inline-block';
+      lbBtnMode.textContent = lbMode === 'annotated' ? 'Ảnh sạch' : 'Chú thích';
+      lbBtnMode.classList.toggle('active', lbMode === 'raw');
+      lbBtnPrev.style.display = 'inline-flex';
+      lbBtnNext.style.display = 'inline-flex';
+      resetZoom(false);
+    }
+
+    function openLightboxByIndex(idx) {
+      if (!SHOTS[idx] || !SHOTS[idx].is_rendered) return;
+      lbStaticMode = false;
+      lbEl.classList.remove('is-static');
+      lbActiveIdx = idx;
+      lbMode = globalMode;
+      setLbInfoOpen(false);
+      setHudHidden(false);
+      updateLightboxContent();
+      lbEl.classList.add('open');
+      document.body.style.overflow = 'hidden';
+      showLbToast();
+    }
+
+    function openStaticLightbox(src, title, desc) {
+      lbStaticMode = true;
+      lbEl.classList.add('is-static');
+      lbImg.src = src;
+      lbImg.alt = title;
+      lbCounter.textContent = 'CAD / ẢNH';
+      lbTitle.textContent = title;
+      lbOrient.textContent = '';
+      lbCaption.textContent = desc;
+      setLbInfoOpen(false);
+      setHudHidden(false);
+      lbBtnMode.style.display = 'none';
+      lbDockSep.style.display = 'none';
+      lbBtnPrev.style.display = 'none';
+      lbBtnNext.style.display = 'none';
+      resetZoom(false);
+      lbEl.classList.add('open');
+      document.body.style.overflow = 'hidden';
+      showLbToast();
+    }
+
+    function openMapZoom(src, title) {
+      openStaticLightbox(src, title, 'Mặt bằng định vị camera CAD gốc · Chạm 2 lần hoặc chụm 2 ngón để phóng to đọc rõ từng con số.');
+    }
+
+    function toggleLightboxMode() {
+      if (lbStaticMode) return;
+      lbMode = lbMode === 'annotated' ? 'raw' : 'annotated';
+      updateLightboxContent();
+    }
+
+    function stepLightbox(delta) {
+      if (lbStaticMode) return;
+      const filteredRendered = getFilteredShots().filter(s => s.is_rendered);
+      const list = filteredRendered.length > 0 ? filteredRendered : SHOTS.filter(s => s.is_rendered);
+      if (list.length === 0) return;
+      let pos = list.findIndex(s => (s.index - 1) === lbActiveIdx);
+      if (pos === -1) {
+        lbActiveIdx = list[0].index - 1;
+      } else {
+        const nextShot = list[(pos + delta + list.length) % list.length];
+        lbActiveIdx = nextShot.index - 1;
+      }
+      updateLightboxContent();
+    }
+
+    function closeLightbox() {
+      if (pendingTapTimer) { clearTimeout(pendingTapTimer); pendingTapTimer = null; }
+      setLbInfoOpen(false);
+      setHudHidden(false);
+      lbEl.classList.remove('open');
+      document.body.style.overflow = '';
+      resetZoom(false);
+      if (window.location.hash && window.location.hash.startsWith('#view=')) {
+        history.replaceState(null, '', window.location.pathname + window.location.search);
+      }
+    }
+
+    // Touch Pinch / Pan / Double-Tap / Single-Tap HUD / Swipe Handlers
+    lbStage.addEventListener('touchstart', (e) => {
+      if (e.target.closest('.lb-nav')) return;
+      if (e.touches.length === 2) {
+        if (pendingTapTimer) { clearTimeout(pendingTapTimer); pendingTapTimer = null; }
+        e.preventDefault();
+        touchMode = 'pinch';
+        const t0 = e.touches[0], t1 = e.touches[1];
+        pinchStartDist = Math.hypot(t1.clientX - t0.clientX, t1.clientY - t0.clientY) || 1;
+        pinchStartScale = lbScale;
+        pinchStartMidX = (t0.clientX + t1.clientX) / 2;
+        pinchStartMidY = (t0.clientY + t1.clientY) / 2;
+        pinchStartPanX = lbPanX;
+        pinchStartPanY = lbPanY;
+      } else if (e.touches.length === 1) {
+        const t = e.touches[0];
+        const now = Date.now();
+        const distTap = Math.hypot(t.clientX - lastTapX, t.clientY - lastTapY);
+        if (now - lastTapTime < 280 && distTap < 36) {
+          if (pendingTapTimer) { clearTimeout(pendingTapTimer); pendingTapTimer = null; }
+          e.preventDefault();
+          lastTapTime = 0;
+          touchMode = 'none';
+          suppressNextClick = true;
+          setTimeout(() => { suppressNextClick = false; }, 450);
+          toggleDoubleTapZoom(t.clientX, t.clientY);
+          return;
+        }
+        lastTapTime = now;
+        lastTapX = t.clientX;
+        lastTapY = t.clientY;
+        touchMode = 'pan';
+        tStartX = t.clientX;
+        tStartY = t.clientY;
+        tStartTime = now;
+        tBasePanX = lbPanX;
+        tBasePanY = lbPanY;
+      }
+    }, { passive: false });
+
+    lbStage.addEventListener('touchmove', (e) => {
+      if (touchMode === 'pinch' && e.touches.length === 2) {
+        e.preventDefault();
+        const t0 = e.touches[0], t1 = e.touches[1];
+        const curDist = Math.hypot(t1.clientX - t0.clientX, t1.clientY - t0.clientY) || 1;
+        const curMidX = (t0.clientX + t1.clientX) / 2;
+        const curMidY = (t0.clientY + t1.clientY) / 2;
+        const nextScale = clamp(pinchStartScale * (curDist / pinchStartDist), 1, 5);
+
+        const rect = lbStage.getBoundingClientRect();
+        const cx = rect.left + rect.width / 2;
+        const cy = rect.top + rect.height / 2;
+        const dx = pinchStartMidX - cx;
+        const dy = pinchStartMidY - cy;
+        const ratio = nextScale / pinchStartScale;
+        const rawX = dx - (dx - pinchStartPanX) * ratio + (curMidX - pinchStartMidX);
+        const rawY = dy - (dy - pinchStartPanY) * ratio + (curMidY - pinchStartMidY);
+
+        lbScale = nextScale;
+        [lbPanX, lbPanY] = clampPan(rawX, rawY, lbScale);
+        applyZoomTransform(false, true);
+      } else if (touchMode === 'pan' && e.touches.length === 1) {
+        const t = e.touches[0];
+        if (lbScale > 1.01) {
+          e.preventDefault();
+          const rawX = tBasePanX + (t.clientX - tStartX);
+          const rawY = tBasePanY + (t.clientY - tStartY);
+          [lbPanX, lbPanY] = clampPan(rawX, rawY, lbScale);
+          applyZoomTransform(false, false);
+        }
+      }
+    }, { passive: false });
+
+    lbStage.addEventListener('touchend', (e) => {
+      if (touchMode === 'pinch' && e.touches.length < 2) {
+        touchMode = 'none';
+        if (lbScale <= 1.01) {
+          resetZoom(true);
+        } else {
+          recomputeLightboxLayout();
+        }
+        return;
+      }
+      if (touchMode === 'pan' && e.changedTouches.length === 1 && e.touches.length === 0) {
+        const t = e.changedTouches[0];
+        const dx = t.clientX - tStartX;
+        const dy = t.clientY - tStartY;
+        const dist = Math.hypot(dx, dy);
+        const dt = Date.now() - tStartTime;
+        if (lbScale <= 1.01 && !lbStaticMode && Math.abs(dx) > 55 && Math.abs(dy) < 65 && dt < 480) {
+          stepLightbox(dx < 0 ? 1 : -1);
+        } else if (dist < 10 && dt < 260) {
+          suppressNextClick = true;
+          setTimeout(() => { suppressNextClick = false; }, 450);
+          pendingTapTimer = setTimeout(() => {
+            pendingTapTimer = null;
+            if (lbInfoOpen) setLbInfoOpen(false);
+            else toggleHud();
+          }, 280);
+        }
+      }
+      if (e.touches.length === 0) {
+        touchMode = 'none';
+        if (lbScale <= 1.01) resetZoom(true);
+      }
+    }, { passive: true });
+
+    lbImg.addEventListener('load', recomputeLightboxLayout);
+    window.addEventListener('resize', recomputeLightboxLayout);
+    window.addEventListener('orientationchange', () => setTimeout(recomputeLightboxLayout, 180));
+
+    // Desktop Mouse Wheel Zoom, Drag Pan, Double Click & Single Click HUD Toggle
+    lbStage.addEventListener('wheel', (e) => {
+      e.preventDefault();
+      const factor = e.deltaY < 0 ? 1.18 : 1 / 1.18;
+      setZoomAtClientPoint(lbScale * factor, e.clientX, e.clientY, false);
+    }, { passive: false });
+
+    lbStage.addEventListener('dblclick', (e) => {
+      if (e.target.closest('.lb-nav')) return;
+      if (pendingTapTimer) { clearTimeout(pendingTapTimer); pendingTapTimer = null; }
+      toggleDoubleTapZoom(e.clientX, e.clientY);
+    });
+
+    lbStage.addEventListener('click', (e) => {
+      if (suppressNextClick || pointerDidMove || e.target.closest('.lb-nav')) {
+        pointerDidMove = false;
+        return;
+      }
+      if (pendingTapTimer) clearTimeout(pendingTapTimer);
+      pendingTapTimer = setTimeout(() => {
+        pendingTapTimer = null;
+        if (lbInfoOpen) setLbInfoOpen(false);
+        else toggleHud();
+      }, 240);
+    });
+
+    lbStage.addEventListener('mousedown', (e) => {
+      if (e.target.closest('.lb-nav') || lbScale <= 1.01) return;
+      e.preventDefault();
+      isPointerDragging = true;
+      pointerDidMove = false;
+      dragStartX = e.clientX;
+      dragStartY = e.clientY;
+      dragBasePanX = lbPanX;
+      dragBasePanY = lbPanY;
+      lbStage.classList.add('is-dragging');
+    });
+
+    window.addEventListener('mousemove', (e) => {
+      if (!isPointerDragging) return;
+      const dx = e.clientX - dragStartX;
+      const dy = e.clientY - dragStartY;
+      if (Math.hypot(dx, dy) > 4) pointerDidMove = true;
+      [lbPanX, lbPanY] = clampPan(dragBasePanX + dx, dragBasePanY + dy, lbScale);
+      applyZoomTransform(false, false);
+    });
+
+    window.addEventListener('mouseup', () => {
+      if (!isPointerDragging) return;
+      isPointerDragging = false;
+      lbStage.classList.remove('is-dragging');
+    });
+
+    // Keyboard Shortcuts
+    document.addEventListener('keydown', (e) => {
+      if (!lbEl.classList.contains('open')) return;
+      if (e.key === 'Escape') closeLightbox();
+      else if (e.key === 'ArrowLeft') stepLightbox(-1);
+      else if (e.key === 'ArrowRight') stepLightbox(1);
+      else if (e.key === '+' || e.key === '=') stepZoom(1);
+      else if (e.key === '-' || e.key === '_') stepZoom(-1);
+      else if (e.key === '0') resetZoom(true);
+    });
+
+    function checkUrlHashView() {
+      const h = (window.location.hash || '').trim();
+      const m = h.match(/^#view=(.+)$/i);
+      if (!m) return;
+      const key = decodeURIComponent(m[1]).toUpperCase();
+      const idx = SHOTS.findIndex(s =>
+        s.code.toUpperCase() === key ||
+        s.shot_id.toUpperCase() === key ||
+        s.code.toUpperCase() === ('PA1-' + key)
+      );
+      if (idx >= 0) openLightboxByIndex(idx);
+    }
+
+    renderGallery();
+    checkUrlHashView();
+  </script>
+</body>
+</html>
