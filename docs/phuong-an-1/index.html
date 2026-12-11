@@ -1675,7 +1675,7 @@
       <div class="lb-caption" id="lb-caption"></div>
     </div>
 
-    <div class="lb-toast" id="lb-toast">Chụm 2 ngón hoặc chạm đúp để phóng to · Chạm 1 lần ẩn thanh nút</div>
+    <div class="lb-toast" id="lb-toast">Cuộn chuột, chụm 2 ngón hoặc chạm đúp để phóng to · Chạm 1 lần ẩn thanh nút</div>
 
     <div class="lb-bottom-dock" id="lb-bottom-dock">
       <button type="button" class="lb-btn" id="lb-btn-prev" onclick="stepLightbox(-1)" aria-label="Ảnh trước">‹</button>
@@ -1743,12 +1743,15 @@
         b.classList.toggle('active', Math.abs(Number(b.dataset.scale) - s) < 0.02);
       });
       if (save) {
-        try { localStorage.setItem('pa1_text_scale', String(s)); } catch (e) {}
+        try { localStorage.setItem('nct_text_scale', String(s)); } catch (e) {}
       }
     }
     (function initFontPreference() {
       try {
-        const savedScale = localStorage.getItem('pa1_text_scale');
+        const savedScale = localStorage.getItem('nct_text_scale')
+          || localStorage.getItem('pa1_text_scale')
+          || localStorage.getItem('nct_portal_text_scale')
+          || localStorage.getItem('pa2_text_scale');
         if (savedScale && ['0.92', '1', '1.16'].includes(savedScale)) {
           applyTextScale(Number(savedScale), false);
           return;

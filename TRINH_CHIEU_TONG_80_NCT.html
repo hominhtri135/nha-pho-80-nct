@@ -1,8 +1,8 @@
 <!DOCTYPE html>
 <html lang="vi">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>80 Nguyễn Chí Thanh — Cổng Xem Chung Phương Án 1 &amp; Phương Án 2</title>
   <style>
     :root {
@@ -18,20 +18,10 @@
       --muted: #4B535D;
       --teal: #1E5449;
       --bronze: #7A542E;
-      --ok-bg: #EAF6EF;
-      --ok-ink: #1A6B3C;
-      --ok-bd: #B6DEC6;
-      --draft-bg: #FFF5E6;
-      --draft-ink: #8C5200;
-      --draft-bd: #EFCF9B;
       --text-scale: 1;
       --shadow: 0 6px 20px rgba(20, 26, 33, 0.06);
     }
-
-    *, *::before, *::after {
-      box-sizing: border-box;
-    }
-
+    *, *::before, *::after { box-sizing: border-box; }
     html {
       font-size: 16px;
       scroll-behavior: smooth;
@@ -39,7 +29,6 @@
       max-width: 100%;
       overflow-x: clip;
     }
-
     body {
       margin: 0;
       max-width: 100%;
@@ -51,26 +40,21 @@
       line-height: 1.58;
       overflow-wrap: break-word;
     }
-
-    img, svg {
-      display: block;
-      max-width: 100%;
-      height: auto;
-    }
-
-    a {
-      color: inherit;
-    }
-
+    a { color: inherit; }
     button {
       font-family: inherit;
       touch-action: manipulation;
     }
-
+    img, svg {
+      max-width: 100%;
+      height: auto;
+    }
+    code { overflow-wrap: anywhere; }
     section, header, footer, .container,
-    .kpi-grid > *, .plan-grid > *, .plan-card, .plan-body,
-    .cad-sheet-card, .cad-sheet-head > *, .cmp-mcard-grid > *,
-    .site-card > *, .cad-lb-title-wrap {
+    .hero-kpis > *, .plan-grid > *, .plan-card, .plan-body, .spec-row > *,
+    .cad-sheets-stack > *, .cad-sheet-card, .cad-sheet-head > *,
+    .cmp-mcard-grid > *, .ba-grid > *, .ba-notes > *,
+    .toolbar > *, .tabs, .lb-title-wrap, .lb-title {
       min-width: 0;
       max-width: 100%;
     }
@@ -85,139 +69,224 @@
     /* Hero */
     .hero {
       background: linear-gradient(135deg, #171C22 0%, #242C36 100%);
-      color: #FFFFFF;
+      color: #fff;
       border-bottom: 3px solid var(--gold);
       padding: 14px 0 12px;
     }
-
     .hero-top {
       display: flex;
       flex-wrap: wrap;
-      align-items: center;
       justify-content: space-between;
-      gap: 8px;
-      margin-bottom: 8px;
+      align-items: flex-start;
+      gap: 10px;
     }
-
-    .brand-tag {
+    .eyebrow {
       display: inline-flex;
       align-items: center;
       gap: 6px;
+      background: rgba(194, 155, 108, 0.2);
+      border: 1px solid rgba(194, 155, 108, 0.55);
+      color: #F7DFBC;
+      padding: 4px 10px;
+      border-radius: 999px;
       font-size: 10.5px;
       font-weight: 700;
       letter-spacing: 0.3px;
       text-transform: uppercase;
       line-height: 1.35;
-      color: #F7DFBC;
-      background: rgba(194, 155, 108, 0.2);
-      border: 1px solid rgba(194, 155, 108, 0.55);
-      padding: 4px 10px;
-      border-radius: 999px;
     }
-
-    .text-scale-bar {
+    .hero-top-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+    .plan-switch-pill {
       display: inline-flex;
       align-items: center;
-      gap: 3px;
-      background: rgba(255, 255, 255, 0.08);
-      border: 1px solid rgba(255, 255, 255, 0.2);
-      padding: 3px 5px;
+      gap: 6px;
+      padding: 6px 12px;
       border-radius: 999px;
-    }
-
-    .scale-label {
-      font-size: 11px;
-      color: #D7DCE2;
-      padding: 0 4px;
-      font-weight: 600;
-    }
-
-    .scale-btn {
-      appearance: none;
-      border: 1px solid transparent;
-      background: transparent;
-      color: #FFFFFF;
+      background: rgba(194, 155, 108, 0.16);
+      border: 1px solid rgba(194, 155, 108, 0.72);
+      color: #F7DFBC;
       font-size: 12px;
       font-weight: 800;
-      min-width: 30px;
-      height: 28px;
-      padding: 0 7px;
-      border-radius: 999px;
-      cursor: pointer;
-      transition: background 0.15s ease, color 0.15s ease;
+      text-decoration: none;
+      white-space: nowrap;
+      transition: background 0.15s ease, transform 0.15s ease;
     }
-
-    .scale-btn:hover,
-    .scale-btn.active {
-      background: var(--gold);
-      color: #161A1E;
+    .plan-switch-pill:hover {
+      background: rgba(194, 155, 108, 0.32);
     }
-
     .hero h1 {
       margin: 8px 0 5px;
       font-size: clamp(19px, 5vw, 28px);
       line-height: 1.28;
       font-weight: 800;
-      color: #FFFFFF;
     }
-
     .hero-sub {
       margin: 0;
+      color: #DCE3EB;
       font-size: calc(13.5px * var(--text-scale));
       line-height: 1.48;
-      color: #DCE3EB;
       max-width: 780px;
     }
-
-    .kpi-grid {
+    .hero-kpis {
       display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
       gap: 8px;
       margin-top: 12px;
     }
-
-    .kpi-item {
+    .kpi {
       background: rgba(255, 255, 255, 0.08);
       border: 1px solid rgba(255, 255, 255, 0.14);
       border-radius: 10px;
       padding: 8px 10px;
     }
-
     .kpi-label {
-      display: block;
       font-size: 10px;
       text-transform: uppercase;
       letter-spacing: 0.4px;
       color: #E7C99C;
       font-weight: 700;
     }
-
     .kpi-val {
-      display: block;
       margin-top: 2px;
       font-size: calc(13px * var(--text-scale));
       font-weight: 800;
-      color: #FFFFFF;
+      color: #fff;
       line-height: 1.28;
     }
-
     .kpi-note {
-      display: block;
       font-size: calc(11.5px * var(--text-scale));
       color: #C9D2DC;
       margin-top: 2px;
       line-height: 1.32;
     }
 
-    /* Main Sections */
-    main {
-      padding: 0;
+    /* Sticky Compact Mobile-First Toolbar */
+    .toolbar-wrap {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(250, 249, 246, 0.97);
+      backdrop-filter: blur(8px);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+      padding: 6px 0;
+      box-shadow: 0 3px 10px rgba(0, 0, 0, 0.04);
+    }
+    .toolbar {
+      display: flex;
+      flex-direction: column;
+      align-items: stretch;
+      gap: 6px;
+    }
+    .tabs {
+      display: flex;
+      flex-wrap: nowrap;
+      overflow-x: auto;
+      scrollbar-width: none;
+      -webkit-overflow-scrolling: touch;
+      gap: 6px;
+      align-items: center;
+      padding-bottom: 1px;
+    }
+    .tabs::-webkit-scrollbar { display: none; }
+    .tab-btn {
+      border: 1px solid var(--border);
+      background: #fff;
+      color: var(--text);
+      height: 32px;
+      padding: 0 11px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+      white-space: nowrap;
+      flex-shrink: 0;
+      transition: all 0.14s ease;
+    }
+    .tab-btn:hover { border-color: var(--gold); }
+    .tab-btn.active {
+      background: var(--slate);
+      color: #fff;
+      border-color: var(--slate);
+    }
+    .toolbar-right {
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+      gap: 6px;
+      width: 100%;
+    }
+    .font-ctl {
+      display: inline-flex;
+      align-items: center;
+      background: #EDE8DE;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 2px;
+      gap: 2px;
+      flex-shrink: 0;
+    }
+    .font-ctl-lbl {
+      display: none;
+      font-size: 11px;
+      font-weight: 800;
+      color: #463D32;
+      padding: 0 5px;
+    }
+    .font-btn {
+      border: none;
+      background: transparent;
+      height: 30px;
+      min-width: 30px;
+      padding: 0 6px;
+      border-radius: 6px;
+      font-size: 12px;
+      font-weight: 800;
+      color: var(--slate);
+      cursor: pointer;
+    }
+    .font-btn.active {
+      background: var(--slate);
+      color: #fff;
+    }
+    .mode-switch {
+      display: inline-flex;
+      background: #E8E2D6;
+      padding: 2px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      gap: 2px;
+      flex-shrink: 0;
+    }
+    .mode-btn {
+      border: none;
+      background: transparent;
+      height: 30px;
+      padding: 0 9px;
+      border-radius: 6px;
+      font-size: 11.5px;
+      font-weight: 700;
+      color: #463E34;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: all 0.14s ease;
+    }
+    .mode-btn.active {
+      background: var(--slate);
+      color: #fff;
+      box-shadow: 0 1px 4px rgba(0, 0, 0, 0.14);
     }
 
+    /* Sections */
     .section {
       padding: 14px 0;
+      scroll-margin-top: 86px;
     }
-
     .section-title {
       display: flex;
       align-items: center;
@@ -228,7 +297,6 @@
       color: var(--slate);
       line-height: 1.3;
     }
-
     .section-title::before {
       content: "";
       width: 4px;
@@ -238,7 +306,6 @@
       display: inline-block;
       flex-shrink: 0;
     }
-
     .section-desc {
       margin: 0 0 12px;
       color: var(--muted);
@@ -246,919 +313,800 @@
       line-height: 1.48;
     }
 
-    /* Option Selector Cards (entire card is a single link) */
+    /* Section 1: Plan Selector Cards (1:1 .shot-card Parity) */
     .plan-grid {
       display: grid;
       grid-template-columns: minmax(0, 1fr);
       gap: 14px;
     }
-
     .plan-card {
       background: var(--card);
-      border: 1.5px solid var(--border);
+      border: 1px solid var(--border);
       border-radius: 12px;
       overflow: hidden;
-      box-shadow: var(--shadow);
+      box-shadow: 0 3px 12px rgba(24, 30, 38, 0.05);
       display: flex;
       flex-direction: column;
       text-decoration: none;
       cursor: pointer;
-      transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+      transition: transform 0.16s ease, box-shadow 0.16s ease, border-color 0.16s ease;
     }
-
     .plan-card:hover,
     .plan-card:focus-visible {
       transform: translateY(-2px);
       border-color: var(--gold);
-      box-shadow: 0 10px 26px rgba(20, 26, 33, 0.11);
+      box-shadow: 0 10px 24px rgba(24, 30, 38, 0.09);
       outline: 2px solid rgba(194, 155, 108, 0.45);
       outline-offset: 2px;
     }
-
-    .plan-card:active {
-      transform: scale(0.995);
-    }
-
+    .plan-card:active { transform: scale(0.995); }
     .plan-cover-link {
       position: relative;
       display: block;
       aspect-ratio: 3 / 2;
-      background: #1B2128;
+      background: #161B21;
       overflow: hidden;
     }
-
     .plan-cover-link img {
       width: 100%;
       height: 100%;
       object-fit: cover;
+      display: block;
       transition: transform 0.25s ease;
     }
-
-    .plan-card:hover .plan-cover-link img {
-      transform: scale(1.02);
-    }
-
+    .plan-card:hover .plan-cover-link img { transform: scale(1.02); }
     .cover-pill {
       position: absolute;
       left: 8px;
       bottom: 8px;
-      background: rgba(21, 26, 32, 0.86);
-      color: #FFFFFF;
+      background: rgba(18, 23, 29, 0.86);
+      border: 1px solid rgba(246, 223, 192, 0.35);
+      color: #F7DFBC;
       font-size: 11px;
-      font-weight: 700;
-      padding: 4px 9px;
-      border-radius: 999px;
-      border: 1px solid rgba(255, 255, 255, 0.22);
-      backdrop-filter: blur(4px);
+      font-weight: 800;
+      padding: 3px 8px;
+      border-radius: 6px;
+      pointer-events: none;
     }
-
     .plan-body {
-      padding: 12px 13px 14px;
+      padding: 12px 13px 13px;
       display: flex;
       flex-direction: column;
-      flex: 1 1 auto;
+      gap: 7px;
+      flex: 1;
     }
-
-    .status-badge {
-      display: inline-flex;
+    .shot-meta-row {
+      display: flex;
+      flex-wrap: wrap;
       align-items: center;
-      align-self: flex-start;
+      justify-content: space-between;
       gap: 5px;
-      font-size: 11px;
+    }
+    .shot-crumb {
+      font-size: 10.5px;
       font-weight: 800;
-      padding: 3px 9px;
-      border-radius: 999px;
-      margin-bottom: 6px;
-      max-width: 100%;
+      letter-spacing: 0.25px;
+      text-transform: uppercase;
+      color: var(--bronze);
     }
-
-    .badge-ok {
-      background: var(--ok-bg);
-      color: var(--ok-ink);
-      border: 1px solid var(--ok-bd);
+    .pill-bonus {
+      background: #FCEFD9;
+      color: #7D4B0F;
+      border: 1px solid #E5C185;
+      font-size: 10px;
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-weight: 800;
     }
-
-    .badge-draft {
-      background: var(--draft-bg);
-      color: var(--draft-ink);
-      border: 1px solid var(--draft-bd);
+    .pill-status-ok {
+      background: #E2F2EC;
+      color: #195140;
+      border: 1px solid #B3DACB;
+      font-size: 10px;
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-weight: 700;
     }
-
-    .plan-title {
-      margin: 0 0 4px;
+    .shot-title {
+      margin: 0;
       font-size: calc(15.5px * var(--text-scale));
       font-weight: 800;
-      color: var(--slate);
-      line-height: 1.32;
+      color: #1A2027;
+      line-height: 1.34;
     }
-
-    .plan-subtitle {
-      margin: 0 0 9px;
-      font-size: calc(12.5px * var(--text-scale));
-      color: var(--muted);
-      font-weight: 600;
-      line-height: 1.4;
-    }
-
-    .plan-bullets {
-      margin: 0 0 12px;
-      padding-left: 17px;
-      font-size: calc(13px * var(--text-scale));
-      line-height: 1.48;
-      color: #2B333C;
-      flex: 1 1 auto;
-    }
-
-    .plan-bullets li {
-      margin-bottom: 5px;
-    }
-
-    .plan-cta {
+    .shot-specs {
+      background: #F7F4EE;
+      border: 1px solid #EAE3D6;
+      border-radius: 8px;
+      padding: 7px 9px;
       display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+    .spec-row {
+      display: grid;
+      grid-template-columns: 72px minmax(0, 1fr);
+      gap: 6px;
+      align-items: baseline;
+    }
+    .spec-k {
+      font-size: 11px;
+      font-weight: 700;
+      color: #6B6257;
+    }
+    .spec-v {
+      font-size: calc(12.8px * var(--text-scale));
+      color: #242B33;
+      line-height: 1.38;
+      font-weight: 600;
+    }
+    .plan-bullets {
+      margin: 1px 0;
+      padding-left: 17px;
+      font-size: calc(13.2px * var(--text-scale));
+      color: #283038;
+      line-height: 1.48;
+    }
+    .plan-bullets li { margin-bottom: 4px; }
+    .shot-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 4px;
+    }
+    .shot-tag {
+      font-size: 10.5px;
+      background: #F1ECE2;
+      color: #3F372B;
+      border: 1px solid #DFD6C5;
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-weight: 700;
+    }
+    .shot-actions {
+      margin-top: auto;
+      padding-top: 8px;
+      border-top: 1px solid #EDE7DA;
+      display: flex;
+      gap: 6px;
+    }
+    .card-act-btn {
+      height: 36px;
+      padding: 0 11px;
+      border-radius: 7px;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
       align-items: center;
       justify-content: center;
-      gap: 6px;
-      width: 100%;
-      height: 40px;
-      padding: 0 14px;
-      border-radius: 10px;
-      font-size: 13.5px;
-      font-weight: 800;
-      text-align: center;
-      transition: filter 0.15s ease;
+      gap: 4px;
+      border: 1px solid var(--border);
+      background: #FAF8F3;
+      color: var(--slate);
+      text-decoration: none;
+      white-space: nowrap;
     }
-
-    .cta-primary {
+    .card-act-btn.primary {
+      flex: 1;
       background: var(--slate);
-      color: #FFFFFF;
-      border: 2px solid var(--slate);
+      border-color: var(--slate);
+      color: #fff;
     }
-
-    .plan-card:hover .cta-primary {
-      background: #2C3540;
+    .card-act-btn.primary.cta-pa2 {
+      background: var(--gold-dark);
+      border-color: var(--gold-dark);
     }
+    .card-act-btn:hover { opacity: 0.92; }
 
-    .cta-gold {
-      background: #9E7442;
-      color: #FFFFFF;
-      border: 2px solid #9E7442;
-    }
-
-    .plan-card:hover .cta-gold {
-      filter: brightness(1.06);
-    }
-
-    /* Section 2: CAD Technical Drawings Viewer */
-    .cad-section {
+    /* Section 2: CAD Technical Drawings (.maps-box Parity) */
+    .maps-box {
       background: var(--card);
       border: 1px solid var(--border);
-      border-radius: 12px;
+      border-radius: 11px;
       padding: 12px;
       box-shadow: var(--shadow);
     }
-
-    .cad-controls {
+    .cad-bar {
       display: flex;
       flex-direction: column;
       gap: 8px;
-      margin: 0 0 12px;
-      padding: 8px 10px;
-      background: #F6F4EE;
-      border: 1px solid var(--border);
-      border-radius: 10px;
+      margin-bottom: 10px;
     }
-
-    .cad-tabs {
+    .map-tabs {
       display: flex;
       flex-wrap: nowrap;
       overflow-x: auto;
-      -webkit-overflow-scrolling: touch;
       scrollbar-width: none;
       gap: 6px;
-      max-width: 100%;
     }
-
-    .cad-tabs::-webkit-scrollbar {
-      display: none;
+    .map-tabs::-webkit-scrollbar { display: none; }
+    .map-tab-btn {
+      border: 1px solid var(--border);
+      background: #FAF8F4;
+      color: var(--text);
+      height: 34px;
+      padding: 0 11px;
+      border-radius: 8px;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+      white-space: nowrap;
+      flex-shrink: 0;
     }
-
-    .cad-sub-controls {
+    .map-tab-btn.active {
+      background: var(--slate);
+      color: #fff;
+      border-color: var(--slate);
+    }
+    .cad-bar-right {
       display: flex;
       flex-wrap: wrap;
       align-items: center;
       justify-content: space-between;
       gap: 6px;
     }
-
-    .cad-mode-group {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 6px;
-      align-items: center;
-    }
-
-    .cad-tab {
-      appearance: none;
-      flex: 0 0 auto;
-      white-space: nowrap;
-      border: 1px solid #D3CEC2;
-      background: #FFFFFF;
-      color: var(--slate);
-      font-size: 12.5px;
-      font-weight: 800;
-      height: 34px;
-      padding: 0 11px;
-      border-radius: 999px;
-      cursor: pointer;
-      transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
-    }
-
-    .cad-mode-btn {
-      appearance: none;
-      white-space: nowrap;
-      border: 1px solid #D3CEC2;
-      background: #FFFFFF;
-      color: var(--slate);
-      font-size: 12px;
-      font-weight: 800;
-      height: 32px;
-      padding: 0 10px;
-      border-radius: 999px;
-      cursor: pointer;
-      transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
-    }
-
-    .cad-tab.active {
-      background: var(--slate);
-      color: #FFFFFF;
-      border-color: var(--slate);
-    }
-
-    .cad-mode-btn.active {
-      background: #9E7442;
-      color: #FFFFFF;
-      border-color: #9E7442;
-    }
-
-    .cad-pdf-btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 5px;
-      height: 32px;
-      padding: 0 10px;
-      border-radius: 8px;
-      background: #FFFFFF;
-      border: 1px solid #C9C1B2;
-      color: var(--slate);
-      font-size: 12px;
-      font-weight: 800;
-      text-decoration: none;
-      white-space: nowrap;
-      transition: border-color 0.15s ease, background 0.15s ease;
-    }
-
-    .cad-pdf-btn:hover {
-      border-color: var(--slate);
-      background: #FAF8F3;
-    }
-
     .cad-sheets-stack {
       display: flex;
       flex-direction: column;
       gap: 12px;
     }
-
     .cad-sheet-card {
       border: 1px solid var(--border);
       border-radius: 10px;
       padding: 10px 11px;
-      background: #FDFCF9;
+      background: #FAF9F6;
     }
-
     .cad-sheet-head {
       display: flex;
-      flex-wrap: wrap;
-      align-items: flex-start;
-      justify-content: space-between;
-      gap: 8px;
+      flex-direction: column;
+      gap: 4px;
       margin-bottom: 8px;
     }
-
-    .cad-sheet-meta {
-      min-width: 0;
-      flex: 1 1 320px;
-    }
-
-    .cad-plan-badge {
-      display: inline-block;
-      font-size: 10.5px;
-      font-weight: 800;
-      text-transform: uppercase;
-      letter-spacing: 0.3px;
-      padding: 2px 8px;
-      border-radius: 999px;
-      margin-bottom: 4px;
-    }
-
-    .cad-b1 {
-      background: #E8EEF5;
-      color: var(--slate);
-      border: 1px solid #C7D3E3;
-    }
-
-    .cad-b2 {
-      background: #F9EFE2;
-      color: #7D521B;
-      border: 1px solid #E8CFA9;
-    }
-
     .cad-sheet-title {
-      margin: 0 0 3px;
+      margin: 0;
       font-size: calc(14.5px * var(--text-scale));
       font-weight: 800;
-      color: var(--slate);
+      color: #1A2027;
       line-height: 1.32;
     }
-
     .cad-sheet-spec {
       margin: 0;
       font-size: calc(12.5px * var(--text-scale));
       line-height: 1.42;
       color: var(--muted);
     }
-
     .cad-sheet-actions {
       display: flex;
       flex-wrap: wrap;
       gap: 6px;
       align-items: center;
     }
-
-    .cad-zoom-trigger {
-      appearance: none;
-      border: 1px solid var(--slate);
-      background: var(--slate);
-      color: #FFFFFF;
-      font-size: 12px;
-      font-weight: 800;
-      height: 34px;
-      padding: 0 11px;
-      border-radius: 8px;
-      cursor: pointer;
-    }
-
-    .cad-zoom-trigger:hover {
-      background: #2C3540;
-    }
-
-    .cad-goto-link {
-      display: inline-flex;
-      align-items: center;
-      height: 34px;
-      padding: 0 11px;
-      border-radius: 8px;
-      border: 1px solid #CFC8B8;
-      background: #FFFFFF;
-      color: var(--slate);
-      font-size: 12px;
-      font-weight: 800;
-      text-decoration: none;
-    }
-
-    .cad-goto-link:hover {
-      border-color: var(--gold);
-      background: #FAF6EE;
-    }
-
-    .cad-preview-btn {
+    .map-img-wrap {
+      position: relative;
       display: block;
       width: 100%;
-      appearance: none;
-      padding: 6px;
-      border: 1px solid #DCD7CC;
-      border-radius: 8px;
-      background: #FFFFFF;
-      cursor: zoom-in;
-      text-align: center;
-      transition: border-color 0.15s ease, box-shadow 0.15s ease;
-    }
-
-    .cad-preview-btn:hover {
-      border-color: var(--gold);
-      box-shadow: 0 4px 14px rgba(20, 26, 33, 0.08);
-    }
-
-    .cad-preview-btn img {
-      width: 100%;
-      height: auto;
-      border-radius: 5px;
-    }
-
-    .cad-tap-hint {
-      display: inline-block;
-      margin-top: 5px;
-      font-size: 11.5px;
-      font-weight: 700;
-      color: #49525E;
-    }
-
-    /* Full-Screen CAD Lightbox Modal */
-    .cad-lightbox {
-      position: fixed;
-      inset: 0;
-      z-index: 9999;
-      height: 100dvh;
-      width: 100%;
-      background: #11151A;
-      color: #F7F5F0;
-      display: flex;
-      flex-direction: column;
-    }
-
-    .cad-lb-top {
-      flex: 0 0 auto;
-      min-height: 48px;
-      background: #181D24;
-      border-bottom: 1px solid rgba(255, 255, 255, 0.14);
-      padding: 6px 10px;
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 8px;
-    }
-
-    .cad-lb-title-wrap {
-      font-size: 0.86rem;
-      font-weight: 800;
-      color: #FFFFFF;
-      min-width: 0;
-      flex: 1 1 200px;
-    }
-
-    .cad-lb-top-actions {
-      display: flex;
-      align-items: center;
-      gap: 6px;
-      flex-wrap: wrap;
-    }
-
-    .cad-lb-btn {
-      appearance: none;
-      border: 1px solid rgba(255, 255, 255, 0.25);
-      background: rgba(255, 255, 255, 0.08);
-      color: #FFFFFF;
-      font-size: 0.8rem;
-      font-weight: 800;
-      min-height: 36px;
-      padding: 6px 11px;
-      border-radius: 8px;
-      cursor: pointer;
-    }
-
-    .cad-lb-btn:hover {
-      background: rgba(255, 255, 255, 0.18);
-    }
-
-    .cad-lb-swap {
-      border-color: rgba(194, 155, 108, 0.72);
-      background: rgba(194, 155, 108, 0.2);
-      color: #F7DFBC;
-    }
-
-    .cad-lb-close {
-      background: #8E2C2C;
-      border-color: #B44949;
-    }
-
-    .cad-lb-stage {
-      flex: 1 1 auto;
-      min-height: 0;
-      overflow: auto;
-      -webkit-overflow-scrolling: touch;
-      touch-action: pan-x pan-y;
-      background: #1B2027;
-      display: flex;
-      padding: 10px;
-      cursor: grab;
-    }
-
-    .cad-lb-stage.dragging {
-      cursor: grabbing;
-    }
-
-    .cad-lb-paper {
-      margin: auto;
-      flex: 0 0 auto;
-      background: #FFFFFF;
-      border-radius: 6px;
-      padding: 6px;
-      box-shadow: 0 12px 34px rgba(0, 0, 0, 0.45);
-    }
-
-    .cad-lb-paper img {
-      display: block;
-      max-width: none;
-      height: auto;
-      user-select: none;
-      -webkit-user-drag: none;
-    }
-
-    .cad-lb-bar {
-      flex: 0 0 auto;
-      min-height: 46px;
-      background: #181D24;
-      border-top: 1px solid rgba(255, 255, 255, 0.14);
-      padding: 6px 10px;
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 8px;
-    }
-
-    .cad-lb-bar-group {
-      display: flex;
-      align-items: center;
-      gap: 5px;
-      flex-wrap: wrap;
-    }
-
-    .cad-lb-pill {
-      appearance: none;
-      border: 1px solid rgba(255, 255, 255, 0.24);
-      background: rgba(255, 255, 255, 0.06);
-      color: #E2E6EB;
-      font-size: 0.78rem;
-      font-weight: 800;
-      min-height: 34px;
-      padding: 5px 10px;
-      border-radius: 999px;
-      cursor: pointer;
-    }
-
-    .cad-lb-pill.active {
-      background: var(--gold);
-      color: #161A1E;
-      border-color: var(--gold);
-    }
-
-    .cad-lb-zoom-badge {
-      font-size: 0.78rem;
-      font-weight: 800;
-      color: var(--gold-soft);
-      min-width: 44px;
-      text-align: center;
-    }
-
-    /* Comparison Section */
-    .cmp-box {
-      background: var(--card);
+      padding: 0;
       border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 12px;
-      box-shadow: var(--shadow);
+      border-radius: 8px;
+      overflow: hidden;
+      background: #fff;
+      cursor: zoom-in;
+      text-align: left;
+    }
+    .map-img-wrap img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+    .map-zoom-hint {
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+      gap: 5px;
+      background: #1B222A;
+      color: #F2F5F8;
+      padding: 5px 10px;
+      font-size: 11px;
+      font-weight: 700;
+      border-top: 1px solid var(--border);
     }
 
+    /* Section 3: Comparison inside .maps-box */
     .cmp-toolbar {
       display: flex;
-      flex-direction: column;
-      gap: 8px;
-      margin-bottom: 12px;
-    }
-
-    .cmp-filter-group {
-      display: inline-flex;
-      gap: 6px;
       flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 10px;
     }
-
-    .filter-pill {
-      appearance: none;
-      border: 1px solid var(--border);
-      background: var(--cream);
-      color: var(--slate);
-      font-size: 12px;
-      font-weight: 700;
-      height: 32px;
-      padding: 0 11px;
-      border-radius: 999px;
-      cursor: pointer;
-    }
-
-    .filter-pill.active {
-      background: var(--slate);
-      color: #FFFFFF;
-      border-color: var(--slate);
-    }
-
-    /* Mobile Comparison Cards (shown < 768px) */
     .cmp-mobile-list {
       display: flex;
       flex-direction: column;
-      gap: 9px;
+      gap: 8px;
     }
-
     .cmp-mcard {
       border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 10px 11px;
-      background: #FCFBFA;
+      border-radius: 9px;
+      padding: 9px 10px;
+      background: #FAF9F6;
     }
-
     .cmp-mcard-head {
       font-size: calc(13.5px * var(--text-scale));
       font-weight: 800;
       color: var(--slate);
-      margin-bottom: 7px;
-      padding-bottom: 5px;
-      border-bottom: 1px solid #ECE8DF;
+      margin-bottom: 6px;
+      padding-bottom: 4px;
+      border-bottom: 1px solid #EAE3D6;
       line-height: 1.32;
     }
-
     .cmp-mcard-grid {
       display: grid;
       grid-template-columns: minmax(0, 1fr);
-      gap: 7px;
-      margin-bottom: 7px;
+      gap: 6px;
+      margin-bottom: 6px;
     }
-
     .cmp-mcell {
-      padding: 7px 9px;
-      border-radius: 8px;
+      padding: 6px 8px;
+      border-radius: 7px;
       font-size: calc(12.5px * var(--text-scale));
       line-height: 1.42;
     }
-
-    .cmp-mcell p {
-      margin: 2px 0 0;
-    }
-
+    .cmp-mcell p { margin: 2px 0 0; }
     .cmp-mcell-1 {
       background: #F3F6FA;
       border-left: 3px solid var(--slate);
     }
-
     .cmp-mcell-2 {
       background: #FDF7EE;
-      border-left: 3px solid #9E7442;
+      border-left: 3px solid var(--gold-dark);
     }
-
     .cmp-mlabel {
       display: block;
-      font-size: 10.5px;
+      font-size: 10px;
       font-weight: 800;
       text-transform: uppercase;
       letter-spacing: 0.3px;
       color: var(--muted);
     }
-
     .cmp-mcard-note {
       font-size: calc(12px * var(--text-scale));
       line-height: 1.4;
       color: #3D454F;
-      background: #F4F1EA;
-      padding: 6px 8px;
-      border-radius: 7px;
+      background: #F4EFE6;
+      padding: 5px 8px;
+      border-radius: 6px;
     }
-
-    /* Desktop Comparison Table (hidden < 768px) */
     .cmp-table-wrap {
       display: none;
       width: 100%;
       overflow-x: auto;
       -webkit-overflow-scrolling: touch;
     }
-
     .cmp-table {
       width: 100%;
       border-collapse: collapse;
       font-size: calc(13px * var(--text-scale));
       line-height: 1.48;
     }
-
     .cmp-table th,
     .cmp-table td {
       text-align: left;
       vertical-align: top;
-      padding: 10px 11px;
+      padding: 9px 10px;
       border-bottom: 1px solid var(--border);
     }
-
     .cmp-table thead th {
       background: var(--slate);
-      color: #FFFFFF;
+      color: #fff;
       font-weight: 800;
-      font-size: 13px;
+      font-size: 12.5px;
     }
-
-    .cmp-table thead th:first-child {
-      border-top-left-radius: 8px;
-    }
-
-    .cmp-table thead th:last-child {
-      border-top-right-radius: 8px;
-    }
-
+    .cmp-table thead th:first-child { border-top-left-radius: 8px; }
+    .cmp-table thead th:last-child { border-top-right-radius: 8px; }
     .cmp-table tbody th {
       font-weight: 800;
       color: var(--slate);
       width: 18%;
-      background: #FAF8F4;
+      background: #F7F4EE;
     }
+    .cmp-table tbody td { width: 27%; }
+    .cmp-note-cell { color: #464F5B; width: 28%; }
+    .is-hidden { display: none !important; }
 
-    .cmp-table tbody td {
-      width: 27%;
-    }
-
-    .cmp-note-cell {
-      color: #464F5B;
-      width: 28%;
-    }
-
-    .is-hidden {
-      display: none !important;
-    }
-
-    /* Real-World Site Context Card */
-    .site-card {
+    /* Section 4: Real-World Site Context (1:1 .ba-wrapper Parity) */
+    .ba-wrapper {
       background: var(--card);
       border: 1px solid var(--border);
-      border-radius: 12px;
-      overflow: hidden;
+      border-radius: 11px;
+      padding: 12px;
       box-shadow: var(--shadow);
+    }
+    .ba-grid {
       display: grid;
       grid-template-columns: minmax(0, 1fr);
+      gap: 12px;
+      align-items: stretch;
     }
-
-    .site-photos {
-      display: grid;
-      grid-template-columns: minmax(0, 1fr);
-      gap: 2px;
-      background: #1B2128;
-    }
-
-    .site-photo-item {
-      position: relative;
-      aspect-ratio: 16 / 10;
+    .ba-card {
+      border: 1px solid var(--border);
+      border-radius: 10px;
       overflow: hidden;
+      background: #FAF9F6;
+      display: flex;
+      flex-direction: column;
     }
-
-    .site-photo-item img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-    }
-
-    .site-photo-cap {
-      position: absolute;
-      left: 8px;
-      bottom: 8px;
-      background: rgba(18, 22, 27, 0.84);
-      color: #FFFFFF;
-      font-size: 11px;
-      font-weight: 700;
-      padding: 3px 8px;
-      border-radius: 5px;
-    }
-
-    .site-info {
-      padding: 12px 13px 14px;
-    }
-
-    .site-info ul {
-      margin: 8px 0 0;
-      padding-left: 17px;
-      font-size: calc(13px * var(--text-scale));
-      line-height: 1.48;
-      color: #2E3640;
-    }
-
-    .site-info li {
-      margin-bottom: 5px;
-    }
-
-    /* Footer matching PA1 & PA2 */
-    .portal-footer {
-      background: var(--slate);
-      color: #C7D0DA;
-      padding: 18px 0;
-      font-size: 12.5px;
-      margin-top: 16px;
-      border-top: 3px solid var(--gold);
-    }
-
-    .portal-footer-inner {
+    .ba-head {
+      padding: 8px 10px;
+      font-weight: 800;
+      font-size: 11.5px;
       display: flex;
       flex-wrap: wrap;
       justify-content: space-between;
-      gap: 6px;
+      align-items: center;
+      gap: 4px 8px;
+    }
+    .ba-head.before { background: #EAE4DA; color: #3B342B; }
+    .ba-head.after { background: var(--slate); color: #fff; }
+    .ba-img-box {
+      position: relative;
+      background: #14181D;
+      aspect-ratio: 3 / 2;
+      overflow: hidden;
+      cursor: zoom-in;
+    }
+    .ba-img-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .ba-tap-badge {
+      position: absolute;
+      right: 8px;
+      bottom: 8px;
+      background: rgba(18, 23, 29, 0.84);
+      color: #fff;
+      font-size: 11px;
+      font-weight: 700;
+      padding: 4px 8px;
+      border-radius: 6px;
+      pointer-events: none;
+    }
+    .ba-body {
+      padding: 10px 12px;
+      font-size: calc(13.2px * var(--text-scale));
+      color: #242B33;
+      line-height: 1.48;
+      flex: 1;
+    }
+    .ba-notes {
+      margin-top: 10px;
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      gap: 8px;
+    }
+    .ba-note-pill {
+      background: #F4EFE6;
+      border-left: 3px solid var(--gold);
+      padding: 8px 11px;
+      border-radius: 7px;
+      font-size: calc(12.8px * var(--text-scale));
+      line-height: 1.44;
     }
 
-    /* === PROGRESSIVE MOBILE-FIRST BREAKPOINTS (matching PA1 & PA2) === */
+    footer {
+      background: var(--slate);
+      color: #C7D0DA;
+      padding: 20px 0;
+      font-size: 13px;
+      margin-top: 24px;
+      border-top: 3px solid var(--gold);
+    }
+
+    /* Edge-to-Edge Floating Fullscreen Lightbox (1:1 Parity with PA1 & PA2) */
+    .lightbox {
+      display: none;
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100dvh;
+      z-index: 1000;
+      background: #0B0E12;
+      overflow: hidden;
+    }
+    .lightbox.open { display: block; }
+    .lb-top {
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 42px;
+      padding: 0 max(8px, env(safe-area-inset-right)) 0 max(8px, env(safe-area-inset-left));
+      background: linear-gradient(180deg, rgba(11, 14, 18, 0.9) 0%, rgba(11, 14, 18, 0.52) 70%, transparent 100%);
+      display: flex;
+      flex-wrap: nowrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+      color: #fff;
+      z-index: 20;
+      transition: opacity 0.2s ease;
+    }
+    .lb-title-wrap {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex: 1;
+      min-width: 0;
+    }
+    .lb-counter {
+      background: rgba(194, 155, 108, 0.22);
+      border: 1px solid rgba(194, 155, 108, 0.65);
+      color: #F7DFBC;
+      padding: 2px 7px;
+      border-radius: 999px;
+      font-size: 10.5px;
+      font-weight: 800;
+      flex-shrink: 0;
+      white-space: nowrap;
+    }
+    .lb-title {
+      font-size: 12.5px;
+      font-weight: 700;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      min-width: 0;
+    }
+    .lb-top-actions {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      flex-shrink: 0;
+    }
+    .lb-btn {
+      background: rgba(255, 255, 255, 0.14);
+      color: #fff;
+      border: 1px solid rgba(255, 255, 255, 0.24);
+      border-radius: 999px;
+      height: 32px;
+      min-width: 32px;
+      padding: 0 9px;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 4px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .lb-btn:hover { background: rgba(255, 255, 255, 0.24); }
+    .lb-btn.active {
+      background: var(--gold);
+      color: var(--slate);
+      border-color: var(--gold);
+    }
+    .lb-close-btn {
+      width: 32px;
+      padding: 0;
+      background: rgba(184, 58, 40, 0.9);
+      border-color: rgba(224, 104, 86, 0.8);
+      color: #fff;
+      font-weight: 800;
+      font-size: 14px;
+    }
+    .lb-cap-lbl { display: none; }
+    .lb-stage {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 46px 6px 54px;
+      overflow: hidden;
+      touch-action: none;
+      overscroll-behavior: contain;
+      user-select: none;
+      -webkit-user-select: none;
+      cursor: zoom-in;
+      transition: padding 0.2s ease;
+    }
+    .lb-stage.is-zoomed { cursor: grab; }
+    .lb-stage.is-dragging { cursor: grabbing; }
+    .lb-stage img {
+      max-width: 100%;
+      max-height: 100%;
+      width: auto;
+      height: auto;
+      object-fit: contain;
+      flex-shrink: 0;
+      border-radius: 3px;
+      box-shadow: 0 14px 40px rgba(0, 0, 0, 0.65);
+      transform-origin: center center;
+      user-select: none;
+      -webkit-user-drag: none;
+    }
+    .lb-stage img.is-cad {
+      background: #FFFFFF;
+      border-radius: 4px;
+      box-shadow: 0 0 0 5px #FFFFFF, 0 14px 40px rgba(0, 0, 0, 0.65);
+    }
+    .lb-nav {
+      display: none;
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      background: rgba(20, 25, 31, 0.72);
+      color: #fff;
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      width: 40px;
+      height: 52px;
+      border-radius: 10px;
+      font-size: 24px;
+      cursor: pointer;
+      align-items: center;
+      justify-content: center;
+      z-index: 15;
+    }
+    .lb-nav:hover { background: var(--gold); color: var(--slate); }
+    .lb-prev { left: 10px; }
+    .lb-next { right: 10px; }
+    .lb-bottom-dock {
+      position: absolute;
+      bottom: max(8px, env(safe-area-inset-bottom));
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 20;
+      display: inline-flex;
+      flex-wrap: nowrap;
+      align-items: center;
+      gap: 3px;
+      height: 40px;
+      padding: 3px 5px;
+      border-radius: 999px;
+      background: rgba(18, 23, 30, 0.9);
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      max-width: calc(100% - 12px);
+      overflow-x: auto;
+      scrollbar-width: none;
+      box-shadow: 0 8px 26px rgba(0, 0, 0, 0.45);
+      transition: opacity 0.2s ease;
+    }
+    .lb-bottom-dock::-webkit-scrollbar { display: none; }
+    .lb-dock-sep {
+      width: 1px;
+      height: 16px;
+      background: rgba(255, 255, 255, 0.18);
+      margin: 0 1px;
+      flex-shrink: 0;
+    }
+    .lb-zoom-reset {
+      min-width: 44px;
+      padding: 0 7px;
+      font-size: 11.5px;
+      background: rgba(194, 155, 108, 0.22);
+      border-color: rgba(194, 155, 108, 0.6);
+      color: #F9E3C2;
+    }
+    .lb-mode-btn {
+      padding: 0 9px;
+      font-size: 11.5px;
+    }
+    .lb-info-drawer {
+      display: none;
+      position: absolute;
+      bottom: 56px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: min(640px, calc(100% - 20px));
+      max-height: 46dvh;
+      overflow-y: auto;
+      z-index: 25;
+      background: rgba(16, 21, 27, 0.94);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      border-radius: 12px;
+      padding: 12px 14px;
+      color: #E8EDF2;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.55);
+    }
+    .lb-info-drawer.open { display: block; }
+    .lb-orient {
+      color: #F4D7AE;
+      font-weight: 700;
+      font-size: calc(12.5px * var(--text-scale));
+      margin-bottom: 4px;
+      line-height: 1.4;
+    }
+    .lb-caption {
+      font-size: calc(13.5px * var(--text-scale));
+      line-height: 1.5;
+    }
+    .lb-toast {
+      position: absolute;
+      top: 48px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 18;
+      background: rgba(16, 21, 27, 0.88);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      color: #F0F4F8;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 11px;
+      font-weight: 600;
+      white-space: nowrap;
+      max-width: calc(100% - 24px);
+      overflow: hidden;
+      text-overflow: ellipsis;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.25s ease;
+    }
+    .lb-toast.show { opacity: 1; }
+    .lightbox.is-static .lb-nav,
+    .lightbox.hud-hidden .lb-nav {
+      display: none !important;
+    }
+    .lightbox.hud-hidden .lb-top,
+    .lightbox.hud-hidden .lb-bottom-dock {
+      opacity: 0;
+      pointer-events: none;
+    }
+    .lightbox.hud-hidden .lb-stage { padding: 6px; }
+
+    /* === PROGRESSIVE MOBILE-FIRST BREAKPOINTS (1:1 PA1 & PA2 Parity) === */
     @media (min-width: 480px) {
-      .cmp-mcard-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-      }
-      .site-photos {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-      }
+      .lb-cap-lbl { display: inline; }
+      .cmp-mcard-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .ba-notes { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     }
 
     @media (min-width: 640px) {
-      .container {
-        padding: 0 16px;
-      }
-      .section {
-        padding: 18px 0;
-      }
-      .section-title {
-        font-size: 18.5px;
-      }
-      .cad-section,
-      .cmp-box {
-        padding: 16px;
-      }
+      .container { padding: 0 16px; }
+      .section { padding: 18px 0; }
+      .section-title { font-size: 18.5px; }
+      .font-ctl-lbl { display: inline; }
+      .ba-wrapper { padding: 16px; }
+      .maps-box { padding: 16px; }
+      .ba-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+      .lb-top { height: 44px; padding: 0 12px; }
+      .lb-btn { height: 34px; min-width: 34px; font-size: 12.5px; padding: 0 10px; }
+      .lb-close-btn { width: 34px; font-size: 15px; }
+      .lb-bottom-dock { height: 42px; gap: 4px; padding: 3px 6px; }
+      .lb-stage { padding: 48px 10px 58px; }
     }
 
     @media (min-width: 768px) {
-      .container {
-        max-width: 960px;
-        padding: 0 20px;
-      }
-      .hero {
-        padding: 22px 0 20px;
-      }
-      .kpi-grid {
-        grid-template-columns: repeat(4, minmax(0, 1fr));
-        gap: 10px;
-      }
-      .kpi-item {
-        padding: 10px 12px;
-      }
-      .plan-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 16px;
-      }
-      .cad-tabs {
-        flex-wrap: wrap;
-        overflow-x: visible;
-      }
-      .cmp-mobile-list {
-        display: none;
-      }
-      .cmp-table-wrap {
-        display: block;
-      }
-      .site-card {
-        grid-template-columns: 1.05fr 0.95fr;
-        align-items: stretch;
-      }
-      .site-photos {
-        grid-template-columns: minmax(0, 1fr);
-      }
-      .site-photo-item {
-        aspect-ratio: 16 / 9;
-      }
+      .container { max-width: 960px; padding: 0 20px; }
+      .hero { padding: 22px 0 20px; }
+      .hero-kpis { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+      .kpi { padding: 10px 12px; }
+      .plan-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+      .map-tabs { flex-wrap: wrap; overflow-x: visible; }
+      .cmp-mobile-list { display: none; }
+      .cmp-table-wrap { display: block; }
+      .ba-notes { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .lb-nav { display: flex; }
+      .lb-stage { padding: 50px 56px 60px; }
     }
 
     @media (min-width: 1024px) {
-      .container {
-        max-width: 1180px;
-        padding: 0 24px;
-      }
-      .section {
-        padding: 24px 0;
-      }
-      .section-title {
-        font-size: 20px;
-      }
-      .cad-controls {
-        flex-direction: row;
-        flex-wrap: wrap;
-        align-items: center;
-        justify-content: space-between;
-      }
-      .cmp-toolbar {
-        flex-direction: row;
-        flex-wrap: wrap;
-        align-items: center;
-        justify-content: space-between;
-      }
-      .site-photos {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-      }
-      .site-photo-item {
-        aspect-ratio: auto;
-        min-height: 210px;
-      }
+      .container { max-width: 1180px; padding: 0 24px; }
+      .section { padding: 24px 0; }
+      .section-title { font-size: 20px; }
+      .toolbar { flex-direction: row; flex-wrap: nowrap; align-items: center; justify-content: space-between; }
+      .tabs { flex-wrap: wrap; overflow-x: visible; flex: 1; }
+      .toolbar-right { width: auto; }
+      .cad-bar { flex-direction: row; align-items: center; justify-content: space-between; }
     }
 
     @media (min-width: 1280px) {
-      .container {
-        max-width: 1340px;
-      }
+      .container { max-width: 1340px; }
     }
 
     /* === MOBILE LANDSCAPE OVERRIDES (<= 520px HEIGHT — LAST IN CASCADE) === */
@@ -1167,56 +1115,42 @@
         max-width: 100%;
         padding: 0 max(12px, env(safe-area-inset-right)) 0 max(12px, env(safe-area-inset-left));
       }
-      .hero {
-        padding: 10px 0;
+      .hero { padding: 10px 0; }
+      .hero h1 { font-size: 18px; margin: 6px 0 4px; }
+      .hero-kpis { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px; margin-top: 8px; }
+      .kpi { padding: 6px 8px; }
+      .toolbar-wrap { position: static; padding: 5px 0; }
+      .toolbar { flex-direction: row; flex-wrap: nowrap; align-items: center; gap: 8px; }
+      .tabs { flex: 1; flex-wrap: nowrap; overflow-x: auto; }
+      .toolbar-right { width: auto; }
+      .font-ctl-lbl { display: none; }
+      .plan-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+      .plan-body { padding: 8px 11px 9px; gap: 4px; }
+      .shot-title { font-size: calc(13.5px * var(--text-scale)); line-height: 1.28; }
+      .shot-specs { padding: 4px 7px; gap: 2px; border-radius: 6px; }
+      .spec-row { grid-template-columns: 60px minmax(0, 1fr); gap: 5px; }
+      .spec-k { font-size: 10px; }
+      .spec-v { font-size: calc(11.2px * var(--text-scale)); line-height: 1.3; }
+      .plan-bullets { font-size: calc(11.8px * var(--text-scale)); line-height: 1.36; margin: 0; }
+      .shot-tags { gap: 3px; }
+      .shot-tag { font-size: 9.5px; padding: 1.5px 5px; }
+      .shot-actions { padding-top: 5px; }
+      .card-act-btn { height: 30px; font-size: 11.5px; padding: 0 8px; }
+      .ba-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+      .ba-notes { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .ba-img-box { max-height: calc(100dvh - 110px); }
+      .lb-top { height: 34px; }
+      .lb-btn { height: 28px; min-width: 28px; font-size: 11.5px; padding: 0 7px; }
+      .lb-close-btn { width: 28px; font-size: 13px; }
+      .lb-cap-lbl { display: none; }
+      .lb-bottom-dock { bottom: 4px; height: 34px; padding: 2px 5px; }
+      .lb-zoom-reset { min-width: 40px; font-size: 11px; }
+      .lb-stage {
+        padding: 36px max(12px, env(safe-area-inset-right)) 40px max(12px, env(safe-area-inset-left));
       }
-      .hero h1 {
-        font-size: 18px;
-        margin: 6px 0 4px;
-      }
-      .kpi-grid {
-        grid-template-columns: repeat(4, minmax(0, 1fr));
-        gap: 6px;
-        margin-top: 8px;
-      }
-      .kpi-item {
-        padding: 6px 8px;
-      }
-      .plan-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 10px;
-      }
-      .plan-body {
-        padding: 9px 10px 10px;
-      }
-      .plan-bullets {
-        font-size: calc(12px * var(--text-scale));
-        margin-bottom: 8px;
-      }
-      .plan-cta {
-        height: 34px;
-        font-size: 12px;
-      }
-      .cad-lb-top {
-        min-height: 34px;
-        padding: 3px max(10px, env(safe-area-inset-right)) 3px max(10px, env(safe-area-inset-left));
-      }
-      .cad-lb-bar {
-        min-height: 34px;
-        padding: 3px max(10px, env(safe-area-inset-right)) 3px max(10px, env(safe-area-inset-left));
-      }
-      .cad-lb-btn,
-      .cad-lb-pill {
-        min-height: 28px;
-        padding: 0 8px;
-        font-size: 11.5px;
-      }
-      .cad-lb-stage {
-        padding: 6px max(10px, env(safe-area-inset-right)) 6px max(10px, env(safe-area-inset-left));
-      }
-      .cad-lb-title-wrap {
-        font-size: 12px;
-      }
+      .lb-nav { display: none !important; }
+      .lb-info-drawer { bottom: 42px; max-height: 55dvh; }
+      .lb-toast { top: 38px; bottom: auto; }
     }
   </style>
 </head>
@@ -1224,776 +1158,1096 @@
   <header class="hero">
     <div class="container">
       <div class="hero-top">
-        <span class="brand-tag">80 Nguyễn Chí Thanh · Hồ Sơ Thiết Kế Cơ Sở · 12/2026</span>
-        <div class="text-scale-bar" role="group" aria-label="Điều chỉnh cỡ chữ">
-          <span class="scale-label">Cỡ chữ</span>
-          <button type="button" class="scale-btn" data-scale="0.92" aria-label="Chữ nhỏ hơn">A-</button>
-          <button type="button" class="scale-btn active" data-scale="1" aria-label="Chữ mặc định">A</button>
-          <button type="button" class="scale-btn" data-scale="1.16" aria-label="Chữ lớn dễ đọc">A+</button>
+        <div>
+          <div class="eyebrow">80 Nguyễn Chí Thanh · Hồ Sơ Thiết Kế Cơ Sở · 12/2026</div>
+          <h1>Nhà ở gia đình — Ông Hồ Kỳ Nhân</h1>
+          <p class="hero-sub">
+            Xem trọn bộ ảnh phối cảnh từng phòng, bản vẽ mặt bằng chi tiết từng tầng và so sánh trực quan giữa <strong>Phương án 1</strong> &amp; <strong>Phương án 2</strong>.
+          </p>
+        </div>
+        <div class="hero-top-actions">
+          <a class="plan-switch-pill" href="phuong-an-1/PA1_TRINH_CHIEU_CHU_NHA.html">PA1 (25 góc) →</a>
+          <a class="plan-switch-pill" href="phuong-an-2/PA2_TRINH_CHIEU_CHU_NHA.html">PA2 (21 góc) →</a>
         </div>
       </div>
 
-      <h1>Hồ Sơ Phối Cảnh 3D Nhà Phố — Ông Hồ Kỳ Nhân</h1>
-      <p class="hero-sub">
-        Xem trọn bộ ảnh phối cảnh từng phòng, bản vẽ mặt bằng chi tiết từng tầng và so sánh trực quan giữa <strong>Phương án 1</strong> &amp; <strong>Phương án 2</strong>.
-      </p>
-
-      <div class="kpi-grid">
-        <div class="kpi-item">
-          <span class="kpi-label">Bề ngang đất (hướng Đông)</span>
-          <span class="kpi-val">5,05 m</span>
-          <span class="kpi-note">Lọt lòng nhà 4,65 m (tường kín 200mm)</span>
+      <div class="hero-kpis">
+        <div class="kpi">
+          <div class="kpi-label">Khuôn viên lô đất</div>
+          <div class="kpi-val">Rộng 5,05m · Dài 28,3–30,1m</div>
+          <div class="kpi-note">Lọt lòng nhà 4,65m · Vát ~14,7° đường NCT</div>
         </div>
-        <div class="kpi-item">
-          <span class="kpi-label">Quy mô tầng</span>
-          <span class="kpi-val">Trệt · Lầu 1 · Mái</span>
-          <span class="kpi-note">Cầu thang 21 bậc (+0.400 / +4.200)</span>
+        <div class="kpi">
+          <div class="kpi-label">Quy mô tầng</div>
+          <div class="kpi-val">Trệt (+0.400) · Lầu 1 · Mái</div>
+          <div class="kpi-note">Cầu thang 21 bậc thông tầng</div>
         </div>
-        <div class="kpi-item">
-          <span class="kpi-label">Công năng cốt lõi</span>
-          <span class="kpi-val">3 Phòng Ngủ · 2 WC</span>
-          <span class="kpi-note">Đậu ô tô + 2 xe máy + bàn trà</span>
+        <div class="kpi">
+          <div class="kpi-label">Công năng cốt lõi</div>
+          <div class="kpi-val">3 Phòng Ngủ · 2 WC</div>
+          <div class="kpi-note">Đậu ô tô + 2 xe máy + bàn trà sân</div>
         </div>
-        <div class="kpi-item">
-          <span class="kpi-label">Cốt nền thực địa</span>
-          <span class="kpi-val">Bằng nhà đỏ 82 NCT</span>
-          <span class="kpi-note">Đổ đất san phẳng theo vỉa hè</span>
+        <div class="kpi">
+          <div class="kpi-label">Cốt nền thực địa</div>
+          <div class="kpi-val">Bằng nhà đỏ 82 NCT</div>
+          <div class="kpi-note">Đổ đất san phẳng ngang vỉa hè</div>
         </div>
       </div>
     </div>
   </header>
 
-  <main>
-    <section class="section" aria-labelledby="choose-plan-heading">
-      <div class="container">
-        <h2 class="section-title" id="choose-plan-heading">1. Chọn Phương Án Để Xem Trọn Bộ Ảnh 3D</h2>
-        <p class="section-desc">Nhấn vào bất kỳ thẻ Phương án 1 hoặc Phương án 2 để chuyển ngay sang trang xem chi tiết phối cảnh 3D từng phòng.</p>
+  <!-- Sticky Quick-Jump & Shared Font Scale Toolbar -->
+  <div class="toolbar-wrap" id="portal-toolbar">
+    <div class="container">
+      <div class="toolbar">
+        <div class="tabs" role="navigation" aria-label="Mục nội dung chính">
+          <button type="button" class="tab-btn active" data-jump="#section-plans">1. Chọn phương án</button>
+          <button type="button" class="tab-btn" data-jump="#cad-drawings">2. Bản vẽ kỹ thuật</button>
+          <button type="button" class="tab-btn" data-jump="#section-compare">3. So sánh nhanh</button>
+          <button type="button" class="tab-btn" data-jump="#section-site">4. Hiện trạng đất</button>
+        </div>
+        <div class="toolbar-right">
+          <div class="font-ctl" aria-label="Điều chỉnh cỡ chữ">
+            <span class="font-ctl-lbl">Cỡ chữ:</span>
+            <button type="button" class="font-btn" data-scale="0.92" aria-label="Chữ nhỏ hơn">A-</button>
+            <button type="button" class="font-btn active" data-scale="1" aria-label="Chữ mặc định">A</button>
+            <button type="button" class="font-btn" data-scale="1.16" aria-label="Chữ lớn dễ đọc">A+</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Section 1: Plan Selector Cards -->
+  <section class="section" id="section-plans" aria-labelledby="choose-plan-heading">
+    <div class="container">
+      <h2 class="section-title" id="choose-plan-heading">1. Chọn Phương Án Để Xem Trọn Bộ Ảnh 3D</h2>
+      <p class="section-desc">Nhấn vào bất kỳ thẻ Phương án 1 hoặc Phương án 2 để chuyển ngay sang trang xem chi tiết phối cảnh 3D từng phòng.</p>
 
       <div class="plan-grid">
         <!-- Phuong An 1 -->
         <a class="plan-card" href="phuong-an-1/PA1_TRINH_CHIEU_CHU_NHA.html">
           <div class="plan-cover-link">
-            <img src="phuong-an-1/renders/raw/PA1-S01-TRET-ANCHOR-EXTERIOR.png" alt="Phối cảnh mặt tiền Phương án 1 — 80 Nguyễn Chí Thanh" loading="eager">
+            <img src="phuong-an-1/renders/raw/PA1-S01-TRET-ANCHOR-EXTERIOR.png" alt="Phối cảnh mặt tiền Phương án 1 — 80 Nguyễn Chí Thanh" loading="eager" />
             <span class="cover-pill">PA1 · Nhà 15,0m · 25 góc ảnh</span>
           </div>
           <div class="plan-body">
-            <span class="status-badge badge-ok">✓ Bộ ảnh hoàn thiện · Đúng bản vẽ &amp; bối cảnh thực tế</span>
-            <h3 class="plan-title">Phương Án 1 (PA1) — Gian Thờ Lầu 1 &amp; Sân Sau Trọn Vẹn</h3>
-            <p class="plan-subtitle">Chiều dài nhà 15,0 m (5 trục) · Giữ khu WC 1 &amp; giặt sấy trong lõi nhà</p>
+            <div class="shot-meta-row">
+              <span class="shot-crumb">PHƯƠNG ÁN 1 · 15,0 M (5 TRỤC)</span>
+              <span class="pill-status-ok">✓ Hoàn thiện</span>
+            </div>
+            <h3 class="shot-title">Phương Án 1 (PA1) — Gian Thờ Lầu 1 &amp; Sân Sau Trọn Vẹn</h3>
+            <div class="shot-specs">
+              <div class="spec-row"><span class="spec-k">Quy mô</span><span class="spec-v">Nhà 15,0m · Sân Trước 10,33–11,65m · Sân Sau 3,0–3,45m</span></div>
+              <div class="spec-row"><span class="spec-k">Điểm mạnh</span><span class="spec-v">Gian Thờ Lầu 1 trang nghiêm, Ban công sau 1,0m, WC 1 trong nhà</span></div>
+            </div>
             <ul class="plan-bullets">
               <li><strong>Gian Thờ riêng trên Lầu 1:</strong> Yên tĩnh, tách khỏi phòng khách, nhìn thẳng ra ban công trước.</li>
               <li><strong>Sân Sau trọn bề ngang &amp; Ban công sau Lầu 1 (1,0 m):</strong> Hóng gió đồng ruộng sau nhà rất thoáng.</li>
-              <li><strong>Cầu thang chữ L sát Trục B:</strong> Đi thẳng từ Phòng Khách; gầm thang bố trí kệ TV trang trí.</li>
-              <li><strong>Đầy đủ 25 góc ảnh:</strong> Trệt, Lầu 1, Tầng Mái, đường luồng 2 chiều &amp; mô hình cắt mái 3D.</li>
+              <li><strong>Cầu thang chữ L sát Trục B:</strong> Giữ khu vệ sinh và giặt sấy gọn gàng bên trong nhà.</li>
             </ul>
-            <span class="plan-cta cta-primary">Mở Bộ Ảnh Phương Án 1 (25 góc) →</span>
+            <div class="shot-tags">
+              <span class="shot-tag">Gian Thờ Lầu 1</span>
+              <span class="shot-tag">Ban công sau 1m</span>
+              <span class="shot-tag">25 góc đầy đủ</span>
+            </div>
+            <div class="shot-actions">
+              <span class="card-act-btn primary">Mở chi tiết Phương Án 1 (25 góc) →</span>
+            </div>
           </div>
         </a>
 
         <!-- Phuong An 2 -->
         <a class="plan-card" href="phuong-an-2/PA2_TRINH_CHIEU_CHU_NHA.html">
           <div class="plan-cover-link">
-            <img src="phuong-an-2/renders/raw/PA2-S01-TRET-EXT-STREET.png" alt="Phối cảnh mặt tiền Phương án 2 — 80 Nguyễn Chí Thanh" loading="eager">
+            <img src="phuong-an-2/renders/raw/PA2-S01-TRET-EXT-STREET.png" alt="Phối cảnh mặt tiền Phương án 2 — 80 Nguyễn Chí Thanh" loading="eager" />
             <span class="cover-pill">PA2 · Nhà 14,0m · 21 góc ảnh</span>
           </div>
           <div class="plan-body">
-            <span class="status-badge badge-draft">⚡ Bản xem trước 21 góc · Đang tiếp tục hoàn thiện chi tiết</span>
-            <h3 class="plan-title">Phương Án 2 (PA2) — Phòng Ngủ &amp; Phòng Khách Rộng Trọn 4,65 m</h3>
-            <p class="plan-subtitle">Chiều dài nhà 14,0 m (4 trục) · Nhường +1 m cho Sân Trước đậu ô tô</p>
+            <div class="shot-meta-row">
+              <span class="shot-crumb">PHƯƠNG ÁN 2 · 14,0 M (4 TRỤC)</span>
+              <span class="pill-bonus">⚡ Bản xem trước</span>
+            </div>
+            <h3 class="shot-title">Phương Án 2 (PA2) — Phòng Ngủ &amp; Phòng Khách Rộng Trọn 4,65 m</h3>
+            <div class="shot-specs">
+              <div class="spec-row"><span class="spec-k">Quy mô</span><span class="spec-v">Nhà 14,0m · Sân Trước 11,33–12,65m (+1m rộng rãi)</span></div>
+              <div class="spec-row"><span class="spec-k">Điểm mạnh</span><span class="spec-v">Khách &amp; 2 PN Lầu 1 rộng trọn 4,65m · Thang chữ U có Kho · 2 Giếng trời</span></div>
+            </div>
             <ul class="plan-bullets">
-              <li><strong>Phòng Khách &amp; 2 PN Lầu 1 rộng trọn 4,65 m:</strong> Không bị hành lang bóp hẹp, phòng ngủ ~20 m².</li>
-              <li><strong>Sân Trước rộng thêm 1,0 m:</strong> Xe hơi ra vào thoải mái hơn, cửa chính mặt tiền mở rộng 3,35 m.</li>
-              <li><strong>Thang chữ U giữa nhà có phòng KHO &amp; 2 Giếng trời:</strong> Lưu trữ gọn gàng, bếp rất sáng.</li>
-              <li><strong>Tủ thờ đặt tại Trệt &amp; WC 1 tách 3 khoang:</strong> Đẩy WC 1 lùi ra góc Nam Sân Sau có mái che.</li>
+              <li><strong>Phòng Khách &amp; 2 PN Lầu 1 rộng trọn 4,65 m:</strong> Phòng ngủ ~20 m² rất thoáng, cửa chính 3,35 m.</li>
+              <li><strong>Sân Trước rộng thêm 1,0 m:</strong> Đậu ô tô và ngồi bàn trà mái che thoải mái hơn.</li>
+              <li><strong>Thang chữ U có Kho &amp; WC 1 tách 3 khoang:</strong> WC 1 bố trí riêng ra góc Nam Sân Sau có mái che.</li>
             </ul>
-            <span class="plan-cta cta-gold">Mở Bộ Ảnh Phương Án 2 (21 góc) →</span>
+            <div class="shot-tags">
+              <span class="shot-tag">2 PN rộng 4,65m</span>
+              <span class="shot-tag">Phòng Kho &amp; 2 Giếng trời</span>
+              <span class="shot-tag">21 góc xem trước</span>
+            </div>
+            <div class="shot-actions">
+              <span class="card-act-btn primary cta-pa2">Mở chi tiết Phương Án 2 (21 góc) →</span>
+            </div>
           </div>
         </a>
       </div>
-      </div>
-    </section>
+    </div>
+  </section>
 
-    <section class="section" id="cad-drawings" aria-labelledby="cad-heading">
-      <div class="container">
-        <h2 class="section-title" id="cad-heading">2. Xem Bản Vẽ Kỹ Thuật Chi Tiết 2 Phương Án (Tỉ lệ 1/100)</h2>
-        <p class="section-desc">Đối chiếu trực tiếp mặt bằng kích thước từng tầng của Phương án 1 &amp; Phương án 2, hoặc bật ký hiệu vị trí góc nhìn. Chạm vào bản vẽ để phóng to đọc rõ số đo.</p>
-        <div class="cad-section">
-          <div class="cad-controls">
-            <div class="cad-tabs" role="tablist" aria-label="Chọn tầng bản vẽ kỹ thuật">
-              <button type="button" role="tab" aria-selected="true" class="cad-tab active" data-cad-floor="tret">Tầng Trệt (+0.400)</button>
-              <button type="button" role="tab" aria-selected="false" class="cad-tab" data-cad-floor="lau_1">Lầu 1 (+4.200)</button>
-              <button type="button" role="tab" aria-selected="false" class="cad-tab" data-cad-floor="tang_mai">Tầng Mái (+7.800)</button>
-            </div>
+  <!-- Section 2: CAD Technical Drawings (.maps-box Parity) -->
+  <section class="section" id="cad-drawings" aria-labelledby="cad-heading">
+    <div class="container">
+      <h2 class="section-title" id="cad-heading">2. Xem Bản Vẽ Kỹ Thuật Chi Tiết 2 Phương Án (Tỉ lệ 1/100)</h2>
+      <p class="section-desc">Đối chiếu trực tiếp mặt bằng kích thước từng tầng của Phương án 1 &amp; Phương án 2, hoặc bật ký hiệu vị trí góc nhìn. Chạm vào bản vẽ để phóng to đọc rõ số đo.</p>
 
-            <div class="cad-sub-controls">
-              <div class="cad-mode-group" role="group" aria-label="Chế độ hiển thị bản vẽ">
-                <button type="button" class="cad-mode-btn active" data-cad-mode="clean">Bản vẽ gốc</button>
-                <button type="button" class="cad-mode-btn" data-cad-mode="cam">Kèm vị trí góc nhìn</button>
-              </div>
-              <a class="cad-pdf-btn" href="122026.HSTK%20CO%20SO%20-%20%20PHUONG%20AN%20-%2080%20NCT.pdf" target="_blank" rel="noopener">📄 Xem trọn bộ bản vẽ gốc (6 trang A3)</a>
-            </div>
+      <div class="maps-box">
+        <div class="cad-bar">
+          <div class="map-tabs" role="tablist" aria-label="Chọn tầng bản vẽ kỹ thuật">
+            <button type="button" role="tab" aria-selected="true" class="map-tab-btn active" data-cad-floor="tret">Tầng Trệt (+0.400)</button>
+            <button type="button" role="tab" aria-selected="false" class="map-tab-btn" data-cad-floor="lau_1">Lầu 1 (+4.200)</button>
+            <button type="button" role="tab" aria-selected="false" class="map-tab-btn" data-cad-floor="tang_mai">Tầng Mái (+7.800)</button>
           </div>
+          <div class="cad-bar-right">
+            <div class="mode-switch" role="group" aria-label="Chế độ hiển thị bản vẽ">
+              <button type="button" class="mode-btn active" data-cad-mode="clean">Bản vẽ gốc</button>
+              <button type="button" class="mode-btn" data-cad-mode="cam">Vị trí góc nhìn</button>
+            </div>
+            <a class="card-act-btn" href="122026.HSTK%20CO%20SO%20-%20%20PHUONG%20AN%20-%2080%20NCT.pdf" target="_blank" rel="noopener">📄 Xem bộ A3 gốc</a>
+          </div>
+        </div>
 
-      <div class="cad-sheets-stack">
-        <!-- PA1 CAD Sheet -->
-        <article class="cad-sheet-card">
-          <div class="cad-sheet-head">
-            <div class="cad-sheet-meta">
-              <span class="cad-plan-badge cad-b1">Phương án 1 · Nhà 15,0 m (5 trục)</span>
+        <div class="cad-sheets-stack">
+          <!-- PA1 CAD Sheet -->
+          <article class="cad-sheet-card">
+            <div class="cad-sheet-head">
+              <div class="shot-meta-row">
+                <span class="shot-crumb">PHƯƠNG ÁN 1 · NHÀ 15,0 M (5 TRỤC)</span>
+                <div class="cad-sheet-actions">
+                  <button type="button" class="card-act-btn primary" data-cad-open="pa1">Phóng to đọc số</button>
+                  <a class="card-act-btn" href="phuong-an-1/PA1_TRINH_CHIEU_CHU_NHA.html">Xem 3D PA1 →</a>
+                </div>
+              </div>
               <h3 class="cad-sheet-title" id="cad-title-pa1">PA1 — Mặt Bằng Bố Trí Tầng Trệt (+0.400)</h3>
               <p class="cad-sheet-spec" id="cad-spec-pa1">Nhà dài 15,0 m · Sân Trước 10,33–11,58 m · Hiên 1,5 m · Khách 3,65 m + thang chữ L · Bếp · WC 1 &amp; Giặt sấy trong nhà · PN1 · Sân Sau trọn 3,0–3,45 m.</p>
             </div>
-            <div class="cad-sheet-actions">
-              <button type="button" class="cad-zoom-trigger" data-cad-open="pa1">🔍 Phóng to đọc số</button>
-              <a class="cad-goto-link" href="phuong-an-1/PA1_TRINH_CHIEU_CHU_NHA.html">Xem 3D PA1 →</a>
-            </div>
-          </div>
-          <button type="button" class="cad-preview-btn" data-cad-open="pa1" aria-label="Phóng to bản vẽ kỹ thuật Phương án 1">
-            <img id="cad-img-pa1" src="phuong-an-1/references/plan_tret.png" alt="Bản vẽ mặt bằng tầng Trệt Phương án 1 tỉ lệ 1/100" loading="lazy">
-            <span class="cad-tap-hint">Chạm vào bản vẽ PA1 để phóng to (hỗ trợ cuộn chuột / chạm 2 lần)</span>
-          </button>
-        </article>
+            <button type="button" class="map-img-wrap" data-cad-open="pa1" aria-label="Phóng to bản vẽ kỹ thuật Phương án 1">
+              <img id="cad-img-pa1" src="phuong-an-1/references/plan_tret.png" alt="Bản vẽ mặt bằng tầng Trệt Phương án 1 tỉ lệ 1/100" loading="lazy" decoding="async" />
+              <div class="map-zoom-hint">Chạm để phóng to đọc kích thước · Cuộn chuột / chụm 2 ngón</div>
+            </button>
+          </article>
 
-        <!-- PA2 CAD Sheet -->
-        <article class="cad-sheet-card">
-          <div class="cad-sheet-head">
-            <div class="cad-sheet-meta">
-              <span class="cad-plan-badge cad-b2">Phương án 2 · Nhà 14,0 m (4 trục)</span>
+          <!-- PA2 CAD Sheet -->
+          <article class="cad-sheet-card">
+            <div class="cad-sheet-head">
+              <div class="shot-meta-row">
+                <span class="shot-crumb">PHƯƠNG ÁN 2 · NHÀ 14,0 M (4 TRỤC)</span>
+                <div class="cad-sheet-actions">
+                  <button type="button" class="card-act-btn primary" data-cad-open="pa2">Phóng to đọc số</button>
+                  <a class="card-act-btn" href="phuong-an-2/PA2_TRINH_CHIEU_CHU_NHA.html">Xem 3D PA2 →</a>
+                </div>
+              </div>
               <h3 class="cad-sheet-title" id="cad-title-pa2">PA2 — Mặt Bằng Bố Trí Tầng Trệt (+0.400)</h3>
               <p class="cad-sheet-spec" id="cad-spec-pa2">Nhà dài 14,0 m · Sân Trước rộng hơn 11,33–12,65 m · Khách rộng trọn 4,65 m + Tủ thờ · Thang chữ U giữa nhà có phòng KHO · Bếp · PN1 14,3 m² · WC 1 (3 khoang) &amp; Giặt sấy ở Sân Sau.</p>
             </div>
-            <div class="cad-sheet-actions">
-              <button type="button" class="cad-zoom-trigger" data-cad-open="pa2">🔍 Phóng to đọc số</button>
-              <a class="cad-goto-link" href="phuong-an-2/PA2_TRINH_CHIEU_CHU_NHA.html">Xem 3D PA2 →</a>
-            </div>
-          </div>
-          <button type="button" class="cad-preview-btn" data-cad-open="pa2" aria-label="Phóng to bản vẽ kỹ thuật Phương án 2">
-            <img id="cad-img-pa2" src="phuong-an-2/references/plan_tret.png" alt="Bản vẽ mặt bằng tầng Trệt Phương án 2 tỉ lệ 1/100" loading="lazy">
-            <span class="cad-tap-hint">Chạm vào bản vẽ PA2 để phóng to (hỗ trợ cuộn chuột / chạm 2 lần)</span>
-          </button>
-        </article>
-      </div>
-      </div>
-    </section>
-
-    <section class="section" aria-labelledby="compare-heading">
-      <div class="container">
-        <h2 class="section-title" id="compare-heading">3. So Sánh Nhanh Khác Biệt Giữa 2 Phương Án</h2>
-        <div class="cmp-box">
-          <div class="cmp-toolbar">
-            <p class="section-desc" style="margin-bottom:0;">Tổng hợp theo bản vẽ thiết kế cơ sở (12/2026) — hai phương án dùng chung vật liệu và ánh sáng buổi sáng để gia đình dễ so sánh.</p>
-            <div class="cmp-filter-group" role="group" aria-label="Lọc bảng so sánh">
-              <button type="button" class="filter-pill active" data-cmp-filter="all">Hiện tất cả (8 mục)</button>
-              <button type="button" class="filter-pill" data-cmp-filter="diff">Chỉ điểm khác biệt lớn (6 mục)</button>
-            </div>
-          </div>
-
-      <div class="cmp-mobile-list" id="cmp-mobile-list">
-          <article class="cmp-mcard diff-row">
-            <div class="cmp-mcard-head">Chiều dài khối nhà</div>
-            <div class="cmp-mcard-grid">
-              <div class="cmp-mcell cmp-mcell-1">
-                <span class="cmp-mlabel">Phương án 1</span>
-                <p>15,0 m (5 trục — ưu tiên không gian trong nhà +1m)</p>
-              </div>
-              <div class="cmp-mcell cmp-mcell-2">
-                <span class="cmp-mlabel">Phương án 2</span>
-                <p>14,0 m (4 trục — nhường +1m ra Sân Trước)</p>
-              </div>
-            </div>
-            <div class="cmp-mcard-note">💡 PA1 rộng hơn ở phần nhà ở; PA2 rộng hơn ở sân trước.</div>
+            <button type="button" class="map-img-wrap" data-cad-open="pa2" aria-label="Phóng to bản vẽ kỹ thuật Phương án 2">
+              <img id="cad-img-pa2" src="phuong-an-2/references/plan_tret.png" alt="Bản vẽ mặt bằng tầng Trệt Phương án 2 tỉ lệ 1/100" loading="lazy" decoding="async" />
+              <div class="map-zoom-hint">Chạm để phóng to đọc kích thước · Cuộn chuột / chụm 2 ngón</div>
+            </button>
           </article>
-          <article class="cmp-mcard std-row">
-            <div class="cmp-mcard-head">Sân Trước &amp; Hiên</div>
-            <div class="cmp-mcard-grid">
-              <div class="cmp-mcell cmp-mcell-1">
-                <span class="cmp-mlabel">Phương án 1</span>
-                <p>10,33 m (Bắc) / 11,65 m (Nam) · Hiên sâu ~1,5 m có bồn cây NE</p>
-              </div>
-              <div class="cmp-mcell cmp-mcell-2">
-                <span class="cmp-mlabel">Phương án 2</span>
-                <p>11,33 m (Bắc) / 12,65 m (Nam) · Hiên sâu 1,2 m thoáng rộng</p>
-              </div>
-            </div>
-            <div class="cmp-mcard-note">💡 PA2 đậu ô tô và ngồi bàn trà mái che rộng rãi hơn.</div>
-          </article>
-          <article class="cmp-mcard diff-row">
-            <div class="cmp-mcard-head">Phòng Khách (Trệt)</div>
-            <div class="cmp-mcard-grid">
-              <div class="cmp-mcell cmp-mcell-1">
-                <span class="cmp-mlabel">Phương án 1</span>
-                <p>Dài 5,0 m · Rộng thông thủy 3,65 m (do thang áp tường Bắc) · Cửa 2,70 m</p>
-              </div>
-              <div class="cmp-mcell cmp-mcell-2">
-                <span class="cmp-mlabel">Phương án 2</span>
-                <p>Dài 4,4 m · Rộng trọn 4,65 m (vuông vức toàn ngang) · Cửa 3,35 m</p>
-              </div>
-            </div>
-            <div class="cmp-mcard-note">💡 PA2 phòng khách bề thế, lấy sáng mặt tiền mạnh hơn.</div>
-          </article>
-          <article class="cmp-mcard diff-row">
-            <div class="cmp-mcard-head">Cầu thang &amp; Phòng Kho</div>
-            <div class="cmp-mcard-grid">
-              <div class="cmp-mcell cmp-mcell-1">
-                <span class="cmp-mlabel">Phương án 1</span>
-                <p>Thang chữ L ngay Phòng Khách (dưới gầm đặt kệ tivi trang trí)</p>
-              </div>
-              <div class="cmp-mcell cmp-mcell-2">
-                <span class="cmp-mlabel">Phương án 2</span>
-                <p>Thang chữ U đặt giữa nhà · Có thêm phòng KHO kín dưới gầm thang</p>
-              </div>
-            </div>
-            <div class="cmp-mcard-note">💡 PA2 giấu thang gọn gàng vào lõi giữa và có chỗ chứa đồ.</div>
-          </article>
-          <article class="cmp-mcard diff-row">
-            <div class="cmp-mcard-head">Khu Thờ Cúng</div>
-            <div class="cmp-mcard-grid">
-              <div class="cmp-mcell cmp-mcell-1">
-                <span class="cmp-mlabel">Phương án 1</span>
-                <p>GIAN THỜ riêng biệt trên Lầu 1 (2,9 × 3,65 m), nhìn ra ban công trước</p>
-              </div>
-              <div class="cmp-mcell cmp-mcell-2">
-                <span class="cmp-mlabel">Phương án 2</span>
-                <p>Tủ thờ đặt tại góc Tây-Bắc Phòng Khách (Trệt), tựa Trục 2</p>
-              </div>
-            </div>
-            <div class="cmp-mcard-note">💡 PA1 trang nghiêm tách biệt sinh hoạt; PA2 tiện người lớn tuổi.</div>
-          </article>
-          <article class="cmp-mcard diff-row">
-            <div class="cmp-mcard-head">Phòng Ngủ Lầu 1 (PN2 &amp; PN3)</div>
-            <div class="cmp-mcard-grid">
-              <div class="cmp-mcell cmp-mcell-1">
-                <span class="cmp-mlabel">Phương án 1</span>
-                <p>PN2: 3,9 × 3,5 m (có hành lang ra B.Công sau) · PN3: 4,75 × 2,65 m</p>
-              </div>
-              <div class="cmp-mcell cmp-mcell-2">
-                <span class="cmp-mlabel">Phương án 2</span>
-                <p>Cả PN2 (4,2 × 4,65 m) &amp; PN3 (4,4 × 4,65 m) rộng trọn chiều ngang nhà</p>
-              </div>
-            </div>
-            <div class="cmp-mcard-note">💡 Khác biệt lớn nhất: hai phòng ngủ Lầu 1 của PA2 rộng ~20 m²/phòng.</div>
-          </article>
-          <article class="cmp-mcard diff-row">
-            <div class="cmp-mcard-head">Sân Sau &amp; WC Trệt</div>
-            <div class="cmp-mcard-grid">
-              <div class="cmp-mcell cmp-mcell-1">
-                <span class="cmp-mlabel">Phương án 1</span>
-                <p>Sân sau rộng trọn ngang (3,0–3,45 × 4,65 m) · WC 1 &amp; Giặt sấy ở trong nhà</p>
-              </div>
-              <div class="cmp-mcell cmp-mcell-2">
-                <span class="cmp-mlabel">Phương án 2</span>
-                <p>WC 1 tách 3 khoang riêng &amp; Giặt sấy đẩy ra góc Nam Sân Sau</p>
-              </div>
-            </div>
-            <div class="cmp-mcard-note">💡 PA1 giữ trọn sân sau và đi vệ sinh trong nhà tiện khi mưa gió.</div>
-          </article>
-          <article class="cmp-mcard std-row">
-            <div class="cmp-mcard-head">Giếng trời &amp; Ban công sau</div>
-            <div class="cmp-mcard-grid">
-              <div class="cmp-mcell cmp-mcell-1">
-                <span class="cmp-mlabel">Phương án 1</span>
-                <p>1 lõi giếng trời giữa nhà + Ban công sau Lầu 1 (1,0 m) riêng tư</p>
-              </div>
-              <div class="cmp-mcell cmp-mcell-2">
-                <span class="cmp-mlabel">Phương án 2</span>
-                <p>2 giếng trời trên mái (khe thang + bếp) · Không có ban công sau</p>
-              </div>
-            </div>
-            <div class="cmp-mcard-note">💡 PA1 thêm ban công sau hóng gió đồng ruộng; PA2 đối lưu 2 giếng trời.</div>
-          </article>
-      </div>
-
-      <div class="cmp-table-wrap">
-        <table class="cmp-table" id="cmp-table">
-          <thead>
-            <tr>
-              <th scope="col">Hạng mục</th>
-              <th scope="col">Phương Án 1 (PA1 — 15,0 m)</th>
-              <th scope="col">Phương Án 2 (PA2 — 14,0 m)</th>
-              <th scope="col">Gợi ý chọn cho gia đình</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr class="diff-row">
-              <th scope="row">Chiều dài khối nhà</th>
-              <td>15,0 m (5 trục — ưu tiên không gian trong nhà +1m)</td>
-              <td>14,0 m (4 trục — nhường +1m ra Sân Trước)</td>
-              <td class="cmp-note-cell">PA1 rộng hơn ở phần nhà ở; PA2 rộng hơn ở sân trước.</td>
-            </tr>
-            <tr class="std-row">
-              <th scope="row">Sân Trước &amp; Hiên</th>
-              <td>10,33 m (Bắc) / 11,65 m (Nam) · Hiên sâu ~1,5 m có bồn cây NE</td>
-              <td>11,33 m (Bắc) / 12,65 m (Nam) · Hiên sâu 1,2 m thoáng rộng</td>
-              <td class="cmp-note-cell">PA2 đậu ô tô và ngồi bàn trà mái che rộng rãi hơn.</td>
-            </tr>
-            <tr class="diff-row">
-              <th scope="row">Phòng Khách (Trệt)</th>
-              <td>Dài 5,0 m · Rộng thông thủy 3,65 m (do thang áp tường Bắc) · Cửa 2,70 m</td>
-              <td>Dài 4,4 m · Rộng trọn 4,65 m (vuông vức toàn ngang) · Cửa 3,35 m</td>
-              <td class="cmp-note-cell">PA2 phòng khách bề thế, lấy sáng mặt tiền mạnh hơn.</td>
-            </tr>
-            <tr class="diff-row">
-              <th scope="row">Cầu thang &amp; Phòng Kho</th>
-              <td>Thang chữ L ngay Phòng Khách (dưới gầm đặt kệ tivi trang trí)</td>
-              <td>Thang chữ U đặt giữa nhà · Có thêm phòng KHO kín dưới gầm thang</td>
-              <td class="cmp-note-cell">PA2 giấu thang gọn gàng vào lõi giữa và có chỗ chứa đồ.</td>
-            </tr>
-            <tr class="diff-row">
-              <th scope="row">Khu Thờ Cúng</th>
-              <td>GIAN THỜ riêng biệt trên Lầu 1 (2,9 × 3,65 m), nhìn ra ban công trước</td>
-              <td>Tủ thờ đặt tại góc Tây-Bắc Phòng Khách (Trệt), tựa Trục 2</td>
-              <td class="cmp-note-cell">PA1 trang nghiêm tách biệt sinh hoạt; PA2 tiện người lớn tuổi.</td>
-            </tr>
-            <tr class="diff-row">
-              <th scope="row">Phòng Ngủ Lầu 1 (PN2 &amp; PN3)</th>
-              <td>PN2: 3,9 × 3,5 m (có hành lang ra B.Công sau) · PN3: 4,75 × 2,65 m</td>
-              <td>Cả PN2 (4,2 × 4,65 m) &amp; PN3 (4,4 × 4,65 m) rộng trọn chiều ngang nhà</td>
-              <td class="cmp-note-cell">Khác biệt lớn nhất: hai phòng ngủ Lầu 1 của PA2 rộng ~20 m²/phòng.</td>
-            </tr>
-            <tr class="diff-row">
-              <th scope="row">Sân Sau &amp; WC Trệt</th>
-              <td>Sân sau rộng trọn ngang (3,0–3,45 × 4,65 m) · WC 1 &amp; Giặt sấy ở trong nhà</td>
-              <td>WC 1 tách 3 khoang riêng &amp; Giặt sấy đẩy ra góc Nam Sân Sau</td>
-              <td class="cmp-note-cell">PA1 giữ trọn sân sau và đi vệ sinh trong nhà tiện khi mưa gió.</td>
-            </tr>
-            <tr class="std-row">
-              <th scope="row">Giếng trời &amp; Ban công sau</th>
-              <td>1 lõi giếng trời giữa nhà + Ban công sau Lầu 1 (1,0 m) riêng tư</td>
-              <td>2 giếng trời trên mái (khe thang + bếp) · Không có ban công sau</td>
-              <td class="cmp-note-cell">PA1 thêm ban công sau hóng gió đồng ruộng; PA2 đối lưu 2 giếng trời.</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-      </div>
-    </section>
-
-    <section class="section" aria-labelledby="site-heading">
-      <div class="container">
-        <h2 class="section-title" id="site-heading">4. Bối Cảnh Thực Tế Tại 80 Nguyễn Chí Thanh</h2>
-        <p class="section-desc">Toàn bộ phối cảnh ngoại thất và sân vườn của cả hai phương án đều bám sát hiện trạng thực địa này:</p>
-        <div class="site-card">
-          <div class="site-photos">
-            <div class="site-photo-item">
-              <img src="phuong-an-1/references/site_streetview_80nct.jpg" alt="Hiện trạng mặt đường Nguyễn Chí Thanh nhìn vào khu đất số 80" loading="lazy">
-              <span class="site-photo-cap">Đường Nguyễn Chí Thanh (03/2025)</span>
-            </div>
-            <div class="site-photo-item">
-              <img src="phuong-an-1/references/site_satellite_80nct.jpg" alt="Ảnh vệ tinh vị trí khu đất 80 Nguyễn Chí Thanh, Quảng Ngãi" loading="lazy">
-              <span class="site-photo-cap">Vị trí lô đất &amp; vùng cây xanh phía sau</span>
-            </div>
-          </div>
-          <div class="site-info">
-            <ul>
-              <li><strong>San nền bằng nhà màu đỏ bên cạnh (số 82 NCT):</strong> Hiện trạng vườn có độ dốc xuống, khi thi công sẽ đổ đất nâng nền phẳng ngang cốt mặt bằng nhà màu đỏ và vỉa hè.</li>
-              <li><strong>Hai nhà lân cận:</strong> Bên trái nhìn từ đường vào (Trục A phía Nam) là nhà màu đỏ 2 tầng; bên phải (Trục B phía Bắc) là nhà màu xanh nhạt 2 tầng — hai vách hông xây kín 200mm.</li>
-              <li><strong>Xem nhanh qua lại:</strong> Trong mỗi trang phương án luôn có nút <strong>⌂ Trang tổng hợp</strong> và nút chuyển trực tiếp giữa <strong>PA1 ⇄ PA2</strong> ở phía trên cùng.</li>
-            </ul>
-          </div>
         </div>
       </div>
-    </section>
-  </main>
+    </div>
+  </section>
 
-  <footer class="portal-footer">
-    <div class="container portal-footer-inner">
-      <span><strong>80 Nguyễn Chí Thanh, P. Nghĩa Lộ, Quảng Ngãi</strong> · Hồ sơ trình chiếu chủ đầu tư (Ông Hồ Kỳ Nhân)</span>
-      <span>Chạm vào ảnh hoặc bản vẽ kỹ thuật để phóng to đọc chi tiết</span>
+  <!-- Section 3: Comparison -->
+  <section class="section" id="section-compare" aria-labelledby="compare-heading">
+    <div class="container">
+      <h2 class="section-title" id="compare-heading">3. So Sánh Nhanh Khác Biệt Giữa 2 Phương Án</h2>
+      <div class="maps-box">
+        <div class="cmp-toolbar">
+          <p class="section-desc" style="margin-bottom:0;">Tổng hợp theo bản vẽ thiết kế cơ sở (12/2026) — hai phương án dùng chung vật liệu và ánh sáng buổi sáng để gia đình dễ so sánh.</p>
+          <div class="mode-switch" role="group" aria-label="Lọc bảng so sánh">
+            <button type="button" class="mode-btn active" data-cmp-filter="all">Tất cả (8)</button>
+            <button type="button" class="mode-btn" data-cmp-filter="diff">Khác biệt lớn (6)</button>
+          </div>
+        </div>
+
+        <div class="cmp-mobile-list" id="cmp-mobile-list">
+            <article class="cmp-mcard diff-row">
+              <div class="cmp-mcard-head">Chiều dài khối nhà</div>
+              <div class="cmp-mcard-grid">
+                <div class="cmp-mcell cmp-mcell-1">
+                  <span class="cmp-mlabel">Phương án 1</span>
+                  <p>15,0 m (5 trục — ưu tiên không gian trong nhà +1m)</p>
+                </div>
+                <div class="cmp-mcell cmp-mcell-2">
+                  <span class="cmp-mlabel">Phương án 2</span>
+                  <p>14,0 m (4 trục — nhường +1m ra Sân Trước)</p>
+                </div>
+              </div>
+              <div class="cmp-mcard-note">💡 PA1 rộng hơn ở phần nhà ở; PA2 rộng hơn ở sân trước.</div>
+            </article>
+            <article class="cmp-mcard std-row">
+              <div class="cmp-mcard-head">Sân Trước &amp; Hiên</div>
+              <div class="cmp-mcard-grid">
+                <div class="cmp-mcell cmp-mcell-1">
+                  <span class="cmp-mlabel">Phương án 1</span>
+                  <p>10,33 m (Bắc) / 11,65 m (Nam) · Hiên sâu ~1,5 m có bồn cây NE</p>
+                </div>
+                <div class="cmp-mcell cmp-mcell-2">
+                  <span class="cmp-mlabel">Phương án 2</span>
+                  <p>11,33 m (Bắc) / 12,65 m (Nam) · Hiên sâu 1,2 m thoáng rộng</p>
+                </div>
+              </div>
+              <div class="cmp-mcard-note">💡 PA2 đậu ô tô và ngồi bàn trà mái che rộng rãi hơn.</div>
+            </article>
+            <article class="cmp-mcard diff-row">
+              <div class="cmp-mcard-head">Phòng Khách (Trệt)</div>
+              <div class="cmp-mcard-grid">
+                <div class="cmp-mcell cmp-mcell-1">
+                  <span class="cmp-mlabel">Phương án 1</span>
+                  <p>Dài 5,0 m · Rộng thông thủy 3,65 m (do thang áp tường Bắc) · Cửa 2,70 m</p>
+                </div>
+                <div class="cmp-mcell cmp-mcell-2">
+                  <span class="cmp-mlabel">Phương án 2</span>
+                  <p>Dài 4,4 m · Rộng trọn 4,65 m (vuông vức toàn ngang) · Cửa 3,35 m</p>
+                </div>
+              </div>
+              <div class="cmp-mcard-note">💡 PA2 phòng khách bề thế, lấy sáng mặt tiền mạnh hơn.</div>
+            </article>
+            <article class="cmp-mcard diff-row">
+              <div class="cmp-mcard-head">Cầu thang &amp; Phòng Kho</div>
+              <div class="cmp-mcard-grid">
+                <div class="cmp-mcell cmp-mcell-1">
+                  <span class="cmp-mlabel">Phương án 1</span>
+                  <p>Thang chữ L ngay Phòng Khách (dưới gầm đặt kệ tivi trang trí)</p>
+                </div>
+                <div class="cmp-mcell cmp-mcell-2">
+                  <span class="cmp-mlabel">Phương án 2</span>
+                  <p>Thang chữ U đặt giữa nhà · Có thêm phòng KHO kín dưới gầm thang</p>
+                </div>
+              </div>
+              <div class="cmp-mcard-note">💡 PA2 giấu thang gọn gàng vào lõi giữa và có chỗ chứa đồ.</div>
+            </article>
+            <article class="cmp-mcard diff-row">
+              <div class="cmp-mcard-head">Khu Thờ Cúng</div>
+              <div class="cmp-mcard-grid">
+                <div class="cmp-mcell cmp-mcell-1">
+                  <span class="cmp-mlabel">Phương án 1</span>
+                  <p>GIAN THỜ riêng biệt trên Lầu 1 (2,9 × 3,65 m), nhìn ra ban công trước</p>
+                </div>
+                <div class="cmp-mcell cmp-mcell-2">
+                  <span class="cmp-mlabel">Phương án 2</span>
+                  <p>Tủ thờ đặt tại góc Tây-Bắc Phòng Khách (Trệt), tựa Trục 2</p>
+                </div>
+              </div>
+              <div class="cmp-mcard-note">💡 PA1 trang nghiêm tách biệt sinh hoạt; PA2 tiện người lớn tuổi.</div>
+            </article>
+            <article class="cmp-mcard diff-row">
+              <div class="cmp-mcard-head">Phòng Ngủ Lầu 1 (PN2 &amp; PN3)</div>
+              <div class="cmp-mcard-grid">
+                <div class="cmp-mcell cmp-mcell-1">
+                  <span class="cmp-mlabel">Phương án 1</span>
+                  <p>PN2: 3,9 × 3,5 m (có hành lang ra B.Công sau) · PN3: 4,75 × 2,65 m</p>
+                </div>
+                <div class="cmp-mcell cmp-mcell-2">
+                  <span class="cmp-mlabel">Phương án 2</span>
+                  <p>Cả PN2 (4,2 × 4,65 m) &amp; PN3 (4,4 × 4,65 m) rộng trọn chiều ngang nhà</p>
+                </div>
+              </div>
+              <div class="cmp-mcard-note">💡 Khác biệt lớn nhất: hai phòng ngủ Lầu 1 của PA2 rộng ~20 m²/phòng.</div>
+            </article>
+            <article class="cmp-mcard diff-row">
+              <div class="cmp-mcard-head">Sân Sau &amp; WC Trệt</div>
+              <div class="cmp-mcard-grid">
+                <div class="cmp-mcell cmp-mcell-1">
+                  <span class="cmp-mlabel">Phương án 1</span>
+                  <p>Sân sau rộng trọn ngang (3,0–3,45 × 4,65 m) · WC 1 &amp; Giặt sấy ở trong nhà</p>
+                </div>
+                <div class="cmp-mcell cmp-mcell-2">
+                  <span class="cmp-mlabel">Phương án 2</span>
+                  <p>WC 1 tách 3 khoang riêng &amp; Giặt sấy đẩy ra góc Nam Sân Sau</p>
+                </div>
+              </div>
+              <div class="cmp-mcard-note">💡 PA1 giữ trọn sân sau và đi vệ sinh trong nhà tiện khi mưa gió.</div>
+            </article>
+            <article class="cmp-mcard std-row">
+              <div class="cmp-mcard-head">Giếng trời &amp; Ban công sau</div>
+              <div class="cmp-mcard-grid">
+                <div class="cmp-mcell cmp-mcell-1">
+                  <span class="cmp-mlabel">Phương án 1</span>
+                  <p>1 lõi giếng trời giữa nhà + Ban công sau Lầu 1 (1,0 m) riêng tư</p>
+                </div>
+                <div class="cmp-mcell cmp-mcell-2">
+                  <span class="cmp-mlabel">Phương án 2</span>
+                  <p>2 giếng trời trên mái (khe thang + bếp) · Không có ban công sau</p>
+                </div>
+              </div>
+              <div class="cmp-mcard-note">💡 PA1 thêm ban công sau hóng gió đồng ruộng; PA2 đối lưu 2 giếng trời.</div>
+            </article>
+        </div>
+
+        <div class="cmp-table-wrap">
+          <table class="cmp-table" id="cmp-table">
+            <thead>
+              <tr>
+                <th scope="col">Hạng mục</th>
+                <th scope="col">Phương Án 1 (PA1 — 15,0 m)</th>
+                <th scope="col">Phương Án 2 (PA2 — 14,0 m)</th>
+                <th scope="col">Gợi ý chọn cho gia đình</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="diff-row">
+                <th scope="row">Chiều dài khối nhà</th>
+                <td>15,0 m (5 trục — ưu tiên không gian trong nhà +1m)</td>
+                <td>14,0 m (4 trục — nhường +1m ra Sân Trước)</td>
+                <td class="cmp-note-cell">PA1 rộng hơn ở phần nhà ở; PA2 rộng hơn ở sân trước.</td>
+              </tr>
+              <tr class="std-row">
+                <th scope="row">Sân Trước &amp; Hiên</th>
+                <td>10,33 m (Bắc) / 11,65 m (Nam) · Hiên sâu ~1,5 m có bồn cây NE</td>
+                <td>11,33 m (Bắc) / 12,65 m (Nam) · Hiên sâu 1,2 m thoáng rộng</td>
+                <td class="cmp-note-cell">PA2 đậu ô tô và ngồi bàn trà mái che rộng rãi hơn.</td>
+              </tr>
+              <tr class="diff-row">
+                <th scope="row">Phòng Khách (Trệt)</th>
+                <td>Dài 5,0 m · Rộng thông thủy 3,65 m (do thang áp tường Bắc) · Cửa 2,70 m</td>
+                <td>Dài 4,4 m · Rộng trọn 4,65 m (vuông vức toàn ngang) · Cửa 3,35 m</td>
+                <td class="cmp-note-cell">PA2 phòng khách bề thế, lấy sáng mặt tiền mạnh hơn.</td>
+              </tr>
+              <tr class="diff-row">
+                <th scope="row">Cầu thang &amp; Phòng Kho</th>
+                <td>Thang chữ L ngay Phòng Khách (dưới gầm đặt kệ tivi trang trí)</td>
+                <td>Thang chữ U đặt giữa nhà · Có thêm phòng KHO kín dưới gầm thang</td>
+                <td class="cmp-note-cell">PA2 giấu thang gọn gàng vào lõi giữa và có chỗ chứa đồ.</td>
+              </tr>
+              <tr class="diff-row">
+                <th scope="row">Khu Thờ Cúng</th>
+                <td>GIAN THỜ riêng biệt trên Lầu 1 (2,9 × 3,65 m), nhìn ra ban công trước</td>
+                <td>Tủ thờ đặt tại góc Tây-Bắc Phòng Khách (Trệt), tựa Trục 2</td>
+                <td class="cmp-note-cell">PA1 trang nghiêm tách biệt sinh hoạt; PA2 tiện người lớn tuổi.</td>
+              </tr>
+              <tr class="diff-row">
+                <th scope="row">Phòng Ngủ Lầu 1 (PN2 &amp; PN3)</th>
+                <td>PN2: 3,9 × 3,5 m (có hành lang ra B.Công sau) · PN3: 4,75 × 2,65 m</td>
+                <td>Cả PN2 (4,2 × 4,65 m) &amp; PN3 (4,4 × 4,65 m) rộng trọn chiều ngang nhà</td>
+                <td class="cmp-note-cell">Khác biệt lớn nhất: hai phòng ngủ Lầu 1 của PA2 rộng ~20 m²/phòng.</td>
+              </tr>
+              <tr class="diff-row">
+                <th scope="row">Sân Sau &amp; WC Trệt</th>
+                <td>Sân sau rộng trọn ngang (3,0–3,45 × 4,65 m) · WC 1 &amp; Giặt sấy ở trong nhà</td>
+                <td>WC 1 tách 3 khoang riêng &amp; Giặt sấy đẩy ra góc Nam Sân Sau</td>
+                <td class="cmp-note-cell">PA1 giữ trọn sân sau và đi vệ sinh trong nhà tiện khi mưa gió.</td>
+              </tr>
+              <tr class="std-row">
+                <th scope="row">Giếng trời &amp; Ban công sau</th>
+                <td>1 lõi giếng trời giữa nhà + Ban công sau Lầu 1 (1,0 m) riêng tư</td>
+                <td>2 giếng trời trên mái (khe thang + bếp) · Không có ban công sau</td>
+                <td class="cmp-note-cell">PA1 thêm ban công sau hóng gió đồng ruộng; PA2 đối lưu 2 giếng trời.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 4: Real-World Site Context (1:1 .ba-wrapper Parity) -->
+  <section class="section" id="section-site" aria-labelledby="site-heading">
+    <div class="container">
+      <h2 class="section-title" id="site-heading">4. Bối Cảnh Thực Tế Tại 80 Nguyễn Chí Thanh</h2>
+      <p class="section-desc">Toàn bộ phối cảnh ngoại thất và sân vườn của cả hai phương án đều bám sát hiện trạng thực địa này:</p>
+
+      <div class="ba-wrapper">
+        <div class="ba-grid">
+          <div class="ba-card">
+            <div class="ba-head before">
+              <span>HIỆN TRẠNG ĐƯỜNG PHỐ (03/2025)</span>
+              <span>Ảnh thực tế</span>
+            </div>
+            <div class="ba-img-box" onclick="openStaticLightbox('phuong-an-1/references/site_streetview_80nct.jpg', 'Hiện trạng 80 Nguyễn Chí Thanh (03/2025)', 'Lô đất kẹp giữa nhà màu đỏ 2 tầng (bên trái) và nhà màu xanh nhạt (bên phải). Khi xây dựng sẽ đổ đất san nền phẳng ngang cốt nhà đỏ và vỉa hè.')">
+              <img src="phuong-an-1/references/site_streetview_80nct.jpg" alt="Hiện trạng mặt đường Nguyễn Chí Thanh nhìn vào khu đất số 80" loading="lazy" decoding="async" />
+              <div class="ba-tap-badge">Chạm để phóng to</div>
+            </div>
+            <div class="ba-body">
+              Góc nhìn thẳng từ đường Nguyễn Chí Thanh vào lô đất số 80 (ngang <strong>5,05m</strong>). Nền đất hiện tại thấp hơn đường nhưng khi thi công sẽ đổ đất nâng phẳng ngang nhà màu đỏ bên trái.
+            </div>
+          </div>
+
+          <div class="ba-card">
+            <div class="ba-head after">
+              <span>VỊ TRÍ LÔ ĐẤT TỪ TRÊN CAO</span>
+              <span>Ảnh vệ tinh khu vực</span>
+            </div>
+            <div class="ba-img-box" onclick="openStaticLightbox('phuong-an-1/references/site_satellite_80nct.jpg', 'Ảnh vệ tinh khu đất 80 Nguyễn Chí Thanh', 'Chiều sâu hai cạnh xéo theo mặt đường Nguyễn Chí Thanh: cạnh Bắc 28,33m, cạnh Nam 30,11m; phía sau là vùng ruộng và cây xanh thoáng mát.')">
+              <img src="phuong-an-1/references/site_satellite_80nct.jpg" alt="Ảnh vệ tinh vị trí khu đất 80 Nguyễn Chí Thanh, Quảng Ngãi" loading="lazy" decoding="async" />
+              <div class="ba-tap-badge">Chạm để phóng to</div>
+            </div>
+            <div class="ba-body">
+              Bao quát thế đất vát ~14,7° theo trục đường Nguyễn Chí Thanh (dài <strong>28,33–30,11m</strong>) cùng khoảng cây xanh và ruộng thoáng phía sau nhà.
+            </div>
+          </div>
+        </div>
+
+        <div class="ba-notes">
+          <div class="ba-note-pill"><strong>1. San nền bằng nhà màu đỏ 82 NCT:</strong> Toàn bộ Sân Trước (+0,050m), Hiên (+0,350m) và Trệt (+0,400m) tôn nền phẳng ngang nhà đỏ bên trái và mép đường.</div>
+          <div class="ba-note-pill"><strong>2. Hai nhà hàng xóm vách kín:</strong> Trục A phía Nam giáp nhà đỏ 2 tầng; Trục B phía Bắc giáp nhà xanh nhạt — hai tường biên xây kín 200mm.</div>
+          <div class="ba-note-pill"><strong>3. Chuyển nhanh giữa 2 phương án:</strong> Trong từng trang chi tiết luôn có nút <strong>⌂ Trang tổng hợp</strong> và nút chuyển trực tiếp <strong>PA1 ⇄ PA2</strong> trên đầu trang.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <strong>80 Nguyễn Chí Thanh · Hồ Sơ Phối Cảnh &amp; Bản Vẽ Nhà Ông Hồ Kỳ Nhân</strong> — P. Nghĩa Lộ, Tỉnh Quảng Ngãi.<br />
+      Chạm bất kỳ bản vẽ hoặc hình ảnh nào để phóng to xem rõ từng chi tiết.
     </div>
   </footer>
 
-  <!-- CAD Fullscreen Lightbox Modal -->
-  <div id="cad-lightbox" class="cad-lightbox is-hidden" role="dialog" aria-modal="true" aria-labelledby="cad-lb-title">
-    <div class="cad-lb-top">
-      <div class="cad-lb-title-wrap"><span id="cad-lb-title">Bản vẽ kỹ thuật</span></div>
-      <div class="cad-lb-top-actions">
-        <button type="button" id="cad-lb-swap-plan" class="cad-lb-btn cad-lb-swap">⇄ Đổi sang PA2 (cùng tầng)</button>
-        <button type="button" id="cad-lb-close" class="cad-lb-btn cad-lb-close" aria-label="Đóng khung phóng to">✕ Đóng</button>
+  <!-- Exact PA1/PA2 Unified Edge-to-Edge Interactive Zoom & Pan Lightbox -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true">
+    <div class="lb-top">
+      <div class="lb-title-wrap">
+        <span class="lb-counter" id="lb-counter">1/6</span>
+        <div class="lb-title" id="lb-title"></div>
+      </div>
+      <div class="lb-top-actions">
+        <button type="button" class="lb-btn" id="lb-cap-toggle" onclick="toggleLbInfo()" aria-label="Chi tiết bản vẽ">ⓘ <span class="lb-cap-lbl">Chi tiết</span></button>
+        <button type="button" class="lb-btn lb-close-btn" onclick="closeLightbox()" aria-label="Đóng">✕</button>
       </div>
     </div>
 
-    <div class="cad-lb-stage" id="cad-lb-stage">
-      <div class="cad-lb-paper" id="cad-lb-paper">
-        <img id="cad-lb-img" alt="Bản vẽ kỹ thuật chi tiết">
-      </div>
+    <div class="lb-stage" id="lb-stage">
+      <button type="button" class="lb-nav lb-prev" id="lb-prev" onclick="stepLightbox(-1)" aria-label="Bản vẽ trước">‹</button>
+      <img id="lb-img" src="" alt="" draggable="false" />
+      <button type="button" class="lb-nav lb-next" id="lb-next" onclick="stepLightbox(1)" aria-label="Bản vẽ sau">›</button>
     </div>
 
-    <div class="cad-lb-bar">
-      <div class="cad-lb-bar-group" role="group" aria-label="Chọn tầng trong khung phóng to">
-        <button type="button" class="cad-lb-pill active" data-lb-floor="tret">Trệt</button>
-        <button type="button" class="cad-lb-pill" data-lb-floor="lau_1">Lầu 1</button>
-        <button type="button" class="cad-lb-pill" data-lb-floor="tang_mai">Mái</button>
-      </div>
+    <div class="lb-info-drawer" id="lb-info-drawer">
+      <div class="lb-orient" id="lb-orient"></div>
+      <div class="lb-caption" id="lb-caption"></div>
+    </div>
 
-      <div class="cad-lb-bar-group" role="group" aria-label="Chế độ bản vẽ trong khung phóng to">
-        <button type="button" class="cad-lb-pill active" data-lb-mode="clean">Bản vẽ gốc</button>
-        <button type="button" class="cad-lb-pill" data-lb-mode="cam">Vị trí góc nhìn</button>
-      </div>
+    <div class="lb-toast" id="lb-toast">Cuộn chuột, chụm 2 ngón hoặc chạm đúp để phóng to · Chạm 1 lần ẩn thanh nút</div>
 
-      <div class="cad-lb-bar-group" role="group" aria-label="Phóng to thu nhỏ">
-        <button type="button" id="cad-zoom-out" class="cad-lb-btn" aria-label="Thu nhỏ">−</button>
-        <button type="button" id="cad-zoom-reset" class="cad-lb-btn">100%</button>
-        <button type="button" id="cad-zoom-in" class="cad-lb-btn" aria-label="Phóng to">+</button>
-        <span id="cad-lb-zoom-label" class="cad-lb-zoom-badge">100%</span>
-      </div>
+    <div class="lb-bottom-dock" id="lb-bottom-dock">
+      <button type="button" class="lb-btn" id="lb-btn-prev" onclick="stepLightbox(-1)" aria-label="Bản vẽ trước">‹</button>
+      <button type="button" class="lb-btn" id="lb-btn-zout" onclick="stepZoom(-1)" aria-label="Thu nhỏ">−</button>
+      <button type="button" class="lb-btn lb-zoom-reset" id="lb-btn-zreset" onclick="resetZoom(true)" aria-label="Đặt lại 100%">100%</button>
+      <button type="button" class="lb-btn" id="lb-btn-zin" onclick="stepZoom(1)" aria-label="Phóng to">+</button>
+      <button type="button" class="lb-btn" id="lb-btn-next" onclick="stepLightbox(1)" aria-label="Bản vẽ sau">›</button>
+      <span class="lb-dock-sep" id="lb-dock-sep"></span>
+      <button type="button" class="lb-btn lb-mode-btn" id="lb-btn-swap" onclick="swapLightboxPlan()">⇄ PA2</button>
+      <button type="button" class="lb-btn lb-mode-btn" id="lb-btn-mode" onclick="toggleLightboxMode()">Vị trí góc nhìn</button>
     </div>
   </div>
 
   <script>
     const CAD_DATA = {"pa1": {"short_label": "PA1", "badge": "Phương án 1 · Nhà 15,0 m (5 trục)", "href": "phuong-an-1/PA1_TRINH_CHIEU_CHU_NHA.html", "clean": {"tret": "phuong-an-1/references/plan_tret.png", "lau_1": "phuong-an-1/references/plan_lau_1.png", "tang_mai": "phuong-an-1/references/plan_tang_mai.png"}, "cam": {"tret": "phuong-an-1/references/camera_map_tret.png", "lau_1": "phuong-an-1/references/camera_map_lau_1.png", "tang_mai": "phuong-an-1/references/camera_map_tang_mai.png"}, "floors": {"tret": {"title": "PA1 — Mặt Bằng Bố Trí Tầng Trệt (+0.400)", "spec": "Nhà dài 15,0 m · Sân Trước 10,33–11,58 m · Hiên 1,5 m · Khách 3,65 m + thang chữ L · Bếp · WC 1 & Giặt sấy trong nhà · PN1 · Sân Sau trọn 3,0–3,45 m.", "alt": "Bản vẽ mặt bằng tầng Trệt Phương án 1 tỉ lệ 1/100"}, "lau_1": {"title": "PA1 — Mặt Bằng Bố Trí Lầu 1 (+4.200)", "spec": "Gian Thờ riêng 2,9 × 3,65 m nhìn ra Ban Công trước 1,5 m · PN3 (4,75 × 2,65 m) · Khu Giặt sấy + Lavabo · Thông tầng giữa nhà · WC 2 · PN2 · Ban công sau 1,0 m.", "alt": "Bản vẽ mặt bằng Lầu 1 Phương án 1 tỉ lệ 1/100"}, "tang_mai": {"title": "PA1 — Mặt Bằng Tầng Mái (+7.800)", "spec": "Mái tôn giả ngói / BTCT dốc trước sau · 1 ô mái kính giếng trời trung tâm (2,41 × 2,68 m) · Ô kỹ thuật / bồn nước + năng lượng mặt trời & ô hở sau.", "alt": "Bản vẽ mặt bằng Tầng Mái Phương án 1 tỉ lệ 1/100"}}}, "pa2": {"short_label": "PA2", "badge": "Phương án 2 · Nhà 14,0 m (4 trục)", "href": "phuong-an-2/PA2_TRINH_CHIEU_CHU_NHA.html", "clean": {"tret": "phuong-an-2/references/plan_tret.png", "lau_1": "phuong-an-2/references/plan_lau_1.png", "tang_mai": "phuong-an-2/references/plan_tang_mai.png"}, "cam": {"tret": "phuong-an-2/references/camera_map_tret.png", "lau_1": "phuong-an-2/references/camera_map_lau_1.png", "tang_mai": "phuong-an-2/references/camera_map_tang_mai.png"}, "floors": {"tret": {"title": "PA2 — Mặt Bằng Bố Trí Tầng Trệt (+0.400)", "spec": "Nhà dài 14,0 m · Sân Trước rộng hơn 11,33–12,65 m · Khách rộng trọn 4,65 m + Tủ thờ · Thang chữ U giữa nhà có phòng KHO · Bếp · PN1 14,3 m² · WC 1 (3 khoang) & Giặt sấy ở Sân Sau.", "alt": "Bản vẽ mặt bằng tầng Trệt Phương án 2 tỉ lệ 1/100"}, "lau_1": {"title": "PA2 — Mặt Bằng Bố Trí Lầu 1 (+4.200)", "spec": "Cả PN3 trước (4,4 × 4,65 m, cửa 4 cánh ra Ban Công 1,2 m) và PN2 sau (4,2 × 4,65 m) rộng trọn chiều ngang nhà · 2 ô Thông tầng (khe thang & bếp) · Giặt sấy · WC 2.", "alt": "Bản vẽ mặt bằng Lầu 1 Phương án 2 tỉ lệ 1/100"}, "tang_mai": {"title": "PA2 — Mặt Bằng Tầng Mái", "spec": "Mái lợp tôn / BTCT + 2 ô mái kính lấy sáng giếng trời (khe thang + khu bếp Nam) · Ô kỹ thuật bồn nước, thái dương năng & mái che Sân Sau.", "alt": "Bản vẽ mặt bằng Tầng Mái Phương án 2 tỉ lệ 1/100"}}}};
+    const CAD_SLIDES = [
+      { plan: 'pa1', floor: 'tret' },
+      { plan: 'pa2', floor: 'tret' },
+      { plan: 'pa1', floor: 'lau_1' },
+      { plan: 'pa2', floor: 'lau_1' },
+      { plan: 'pa1', floor: 'tang_mai' },
+      { plan: 'pa2', floor: 'tang_mai' },
+    ];
+    const ZOOM_STEPS = [1, 1.5, 2.25, 3.25, 4.25, 5];
 
-    (function () {
-      var SCALE_KEY = "nct_portal_text_scale";
-      var scaleButtons = Array.prototype.slice.call(document.querySelectorAll(".scale-btn"));
+    let cadFloor = 'tret';
+    let cadMode = 'clean';
+    let lbActiveIdx = 0;
+    let lbStaticMode = false;
+    let lbInfoOpen = false;
+    let lbHudHidden = false;
+    let toastTimer = null;
+    let pendingTapTimer = null;
+    let suppressNextClick = false;
 
-      function applyTextScale(rawVal) {
-        var val = parseFloat(rawVal);
-        if (isNaN(val) || val < 0.85 || val > 1.25) {
-          val = 1;
-        }
-        document.documentElement.style.setProperty("--text-scale", String(val));
-        scaleButtons.forEach(function (btn) {
-          var btnVal = parseFloat(btn.getAttribute("data-scale"));
-          btn.classList.toggle("active", Math.abs(btnVal - val) < 0.01);
-        });
-        try {
-          window.localStorage.setItem(SCALE_KEY, String(val));
-        } catch (err) {}
+    // Shared Zoom & Pan State (1:1 PA1/PA2 Engine)
+    let lbScale = 1;
+    let lbCommittedScale = 1;
+    let lbPanX = 0;
+    let lbPanY = 0;
+    let isPointerDragging = false;
+    let pointerDidMove = false;
+    let dragStartX = 0;
+    let dragStartY = 0;
+    let dragBasePanX = 0;
+    let dragBasePanY = 0;
+
+    let touchMode = 'none';
+    let tStartX = 0;
+    let tStartY = 0;
+    let tStartTime = 0;
+    let tBasePanX = 0;
+    let tBasePanY = 0;
+    let lastTapTime = 0;
+    let lastTapX = 0;
+    let lastTapY = 0;
+    let pinchStartDist = 0;
+    let pinchStartScale = 1;
+    let pinchStartMidX = 0;
+    let pinchStartMidY = 0;
+    let pinchStartPanX = 0;
+    let pinchStartPanY = 0;
+
+    // Shared Reading Text Scale Control (A- | A | A+) decoupled from UI chrome
+    function applyTextScale(scaleVal, save) {
+      const s = Number(scaleVal) || 1;
+      document.documentElement.style.setProperty('--text-scale', String(s));
+      document.querySelectorAll('.font-btn').forEach(b => {
+        b.classList.toggle('active', Math.abs(Number(b.dataset.scale) - s) < 0.02);
+      });
+      if (save) {
+        try { localStorage.setItem('nct_text_scale', String(s)); } catch (e) {}
       }
-
+    }
+    (function initFontPreference() {
       try {
-        var saved = window.localStorage.getItem(SCALE_KEY);
-        if (saved) {
-          applyTextScale(saved);
-        }
-      } catch (err) {}
-
-      scaleButtons.forEach(function (btn) {
-        btn.addEventListener("click", function () {
-          applyTextScale(btn.getAttribute("data-scale"));
-        });
-      });
-
-      /* Comparison Filter */
-      var filterButtons = Array.prototype.slice.call(document.querySelectorAll("[data-cmp-filter]"));
-      var stdItems = Array.prototype.slice.call(document.querySelectorAll(".std-row"));
-
-      filterButtons.forEach(function (btn) {
-        btn.addEventListener("click", function () {
-          var mode = btn.getAttribute("data-cmp-filter");
-          filterButtons.forEach(function (b) {
-            b.classList.toggle("active", b === btn);
-          });
-          var hideStd = mode === "diff";
-          stdItems.forEach(function (el) {
-            el.classList.toggle("is-hidden", hideStd);
-          });
-        });
-      });
-
-      /* Inline CAD Technical Drawings Switcher */
-      var cadFloor = "tret";
-      var cadMode = "clean";
-      var floorTabs = Array.prototype.slice.call(document.querySelectorAll("[data-cad-floor]"));
-      var modeBtns = Array.prototype.slice.call(document.querySelectorAll("[data-cad-mode]"));
-      var elTitlePa1 = document.getElementById("cad-title-pa1");
-      var elSpecPa1 = document.getElementById("cad-spec-pa1");
-      var elImgPa1 = document.getElementById("cad-img-pa1");
-      var elTitlePa2 = document.getElementById("cad-title-pa2");
-      var elSpecPa2 = document.getElementById("cad-spec-pa2");
-      var elImgPa2 = document.getElementById("cad-img-pa2");
-
-      function updateInlineCadCards() {
-        var p1Floor = CAD_DATA.pa1.floors[cadFloor];
-        var p2Floor = CAD_DATA.pa2.floors[cadFloor];
-        elTitlePa1.textContent = p1Floor.title;
-        elSpecPa1.textContent = p1Floor.spec;
-        elImgPa1.src = CAD_DATA.pa1[cadMode][cadFloor];
-        elImgPa1.alt = p1Floor.alt;
-
-        elTitlePa2.textContent = p2Floor.title;
-        elSpecPa2.textContent = p2Floor.spec;
-        elImgPa2.src = CAD_DATA.pa2[cadMode][cadFloor];
-        elImgPa2.alt = p2Floor.alt;
-
-        floorTabs.forEach(function (t) {
-          var isAct = t.getAttribute("data-cad-floor") === cadFloor;
-          t.classList.toggle("active", isAct);
-          t.setAttribute("aria-selected", isAct ? "true" : "false");
-        });
-        modeBtns.forEach(function (b) {
-          b.classList.toggle("active", b.getAttribute("data-cad-mode") === cadMode);
-        });
-      }
-
-      floorTabs.forEach(function (t) {
-        t.addEventListener("click", function () {
-          cadFloor = t.getAttribute("data-cad-floor") || "tret";
-          updateInlineCadCards();
-        });
-      });
-
-      modeBtns.forEach(function (b) {
-        b.addEventListener("click", function () {
-          cadMode = b.getAttribute("data-cad-mode") || "clean";
-          updateInlineCadCards();
-        });
-      });
-
-      /* CAD Lightbox Modal */
-      var lbRoot = document.getElementById("cad-lightbox");
-      var lbTitle = document.getElementById("cad-lb-title");
-      var lbSwapBtn = document.getElementById("cad-lb-swap-plan");
-      var lbCloseBtn = document.getElementById("cad-lb-close");
-      var lbStage = document.getElementById("cad-lb-stage");
-      var lbPaper = document.getElementById("cad-lb-paper");
-      var lbImg = document.getElementById("cad-lb-img");
-      var lbZoomOut = document.getElementById("cad-zoom-out");
-      var lbZoomReset = document.getElementById("cad-zoom-reset");
-      var lbZoomIn = document.getElementById("cad-zoom-in");
-      var lbZoomLabel = document.getElementById("cad-lb-zoom-label");
-      var lbFloorPills = Array.prototype.slice.call(document.querySelectorAll("[data-lb-floor]"));
-      var lbModePills = Array.prototype.slice.call(document.querySelectorAll("[data-lb-mode]"));
-
-      var lbPlan = "pa1";
-      var lbZoom = 1;
-
-      function applyLightboxZoom() {
-        var stageW = Math.max(240, lbStage.clientWidth - 28);
-        var stageH = Math.max(160, lbStage.clientHeight - 28);
-        var aspect = (lbImg.naturalWidth && lbImg.naturalHeight) ? (lbImg.naturalWidth / lbImg.naturalHeight) : (5220 / 1660);
-        var fitW = Math.min(stageW, stageH * aspect);
-        var targetW = Math.max(200, Math.round(fitW * lbZoom));
-        lbImg.style.width = targetW + "px";
-        lbZoomLabel.textContent = Math.round(lbZoom * 100) + "%";
-      }
-
-      function setLightboxZoom(nextZoom, resetScroll) {
-        lbZoom = Math.min(5, Math.max(1, nextZoom));
-        applyLightboxZoom();
-        if (resetScroll || lbZoom <= 1.01) {
-          lbStage.scrollLeft = 0;
-          lbStage.scrollTop = 0;
-        }
-      }
-
-      function setLightboxZoomAtPoint(nextZoom, clientX, clientY) {
-        var clamped = Math.min(5, Math.max(1, nextZoom));
-        var stageRect = lbStage.getBoundingClientRect();
-        var imgRect = lbImg.getBoundingClientRect();
-        var rx = imgRect.width > 0 ? (clientX - imgRect.left) / imgRect.width : 0.5;
-        var ry = imgRect.height > 0 ? (clientY - imgRect.top) / imgRect.height : 0.5;
-        var offsetX = clientX - stageRect.left;
-        var offsetY = clientY - stageRect.top;
-
-        lbZoom = clamped;
-        applyLightboxZoom();
-
-        if (lbZoom <= 1.01) {
-          lbStage.scrollLeft = 0;
-          lbStage.scrollTop = 0;
+        const savedScale = localStorage.getItem('nct_text_scale')
+          || localStorage.getItem('nct_portal_text_scale')
+          || localStorage.getItem('pa1_text_scale')
+          || localStorage.getItem('pa2_text_scale');
+        if (savedScale && ['0.92', '1', '1.16'].includes(savedScale)) {
+          applyTextScale(Number(savedScale), false);
           return;
         }
-
-        var newRect = lbImg.getBoundingClientRect();
-        var imgLeftInContent = newRect.left - stageRect.left + lbStage.scrollLeft;
-        var imgTopInContent = newRect.top - stageRect.top + lbStage.scrollTop;
-        lbStage.scrollLeft = Math.max(0, imgLeftInContent + rx * newRect.width - offsetX);
-        lbStage.scrollTop = Math.max(0, imgTopInContent + ry * newRect.height - offsetY);
-      }
-
-      function zoomAtStageCenter(nextZoom) {
-        var rect = lbStage.getBoundingClientRect();
-        setLightboxZoomAtPoint(nextZoom, rect.left + rect.width / 2, rect.top + rect.height / 2);
-      }
-
-      function renderLightboxContent() {
-        var meta = CAD_DATA[lbPlan].floors[cadFloor];
-        var nextSrc = CAD_DATA[lbPlan][cadMode][cadFloor];
-        var otherLabel = lbPlan === "pa1" ? "PA2" : "PA1";
-        lbTitle.textContent = meta.title + (cadMode === "cam" ? " · Kèm vị trí góc nhìn" : " · Bản vẽ gốc");
-        lbSwapBtn.textContent = "⇄ Đổi sang " + otherLabel + " (cùng tầng)";
-        if (lbImg.getAttribute("src") !== nextSrc) {
-          lbImg.setAttribute("src", nextSrc);
-        }
-        lbImg.setAttribute("alt", meta.alt);
-        lbFloorPills.forEach(function (p) {
-          p.classList.toggle("active", p.getAttribute("data-lb-floor") === cadFloor);
-        });
-        lbModePills.forEach(function (p) {
-          p.classList.toggle("active", p.getAttribute("data-lb-mode") === cadMode);
-        });
-        applyLightboxZoom();
-      }
-
-      function openCadLightbox(planKey) {
-        lbPlan = planKey === "pa2" ? "pa2" : "pa1";
-        lbZoom = 1;
-        lbRoot.classList.remove("is-hidden");
-        document.body.style.overflow = "hidden";
-        renderLightboxContent();
-        window.requestAnimationFrame(function () {
-          setLightboxZoom(1, true);
-        });
-      }
-
-      function closeCadLightbox() {
-        lbRoot.classList.add("is-hidden");
-        document.body.style.overflow = "";
-      }
-
-      lbImg.addEventListener("load", applyLightboxZoom);
-
-      Array.prototype.slice.call(document.querySelectorAll("[data-cad-open]")).forEach(function (el) {
-        el.addEventListener("click", function () {
-          openCadLightbox(el.getAttribute("data-cad-open"));
-        });
-      });
-
-      lbCloseBtn.addEventListener("click", closeCadLightbox);
-      lbSwapBtn.addEventListener("click", function () {
-        lbPlan = lbPlan === "pa1" ? "pa2" : "pa1";
-        renderLightboxContent();
-      });
-
-      lbFloorPills.forEach(function (p) {
-        p.addEventListener("click", function () {
-          cadFloor = p.getAttribute("data-lb-floor") || "tret";
-          updateInlineCadCards();
-          renderLightboxContent();
-        });
-      });
-
-      lbModePills.forEach(function (p) {
-        p.addEventListener("click", function () {
-          cadMode = p.getAttribute("data-lb-mode") || "clean";
-          updateInlineCadCards();
-          renderLightboxContent();
-        });
-      });
-
-      lbZoomIn.addEventListener("click", function () {
-        zoomAtStageCenter(lbZoom + 0.5);
-      });
-      lbZoomOut.addEventListener("click", function () {
-        zoomAtStageCenter(lbZoom - 0.5);
-      });
-      lbZoomReset.addEventListener("click", function () {
-        setLightboxZoom(1, true);
-      });
-
-      lbPaper.addEventListener("dblclick", function (ev) {
-        setLightboxZoomAtPoint(lbZoom > 1.25 ? 1 : 2.5, ev.clientX, ev.clientY);
-      });
-
-      lbStage.addEventListener("wheel", function (ev) {
-        ev.preventDefault();
-        var factor = ev.deltaY < 0 ? 1.18 : (1 / 1.18);
-        setLightboxZoomAtPoint(lbZoom * factor, ev.clientX, ev.clientY);
-      }, { passive: false });
-
-      /* 2-finger pinch zoom & double-tap on touch devices */
-      var isPinching = false;
-      var pinchStartDist = 0;
-      var pinchStartZoom = 1;
-      var lastTapTs = 0;
-
-      lbStage.addEventListener("touchstart", function (ev) {
-        if (ev.touches.length === 2) {
-          isPinching = true;
-          var t0 = ev.touches[0];
-          var t1 = ev.touches[1];
-          pinchStartDist = Math.hypot(t0.clientX - t1.clientX, t0.clientY - t1.clientY);
-          pinchStartZoom = lbZoom;
-        }
-      }, { passive: true });
-
-      lbStage.addEventListener("touchmove", function (ev) {
-        if (isPinching && ev.touches.length === 2) {
-          ev.preventDefault();
-          var t0 = ev.touches[0];
-          var t1 = ev.touches[1];
-          var dist = Math.hypot(t0.clientX - t1.clientX, t0.clientY - t1.clientY);
-          var mx = (t0.clientX + t1.clientX) / 2;
-          var my = (t0.clientY + t1.clientY) / 2;
-          setLightboxZoomAtPoint(pinchStartZoom * (dist / Math.max(10, pinchStartDist)), mx, my);
-        }
-      }, { passive: false });
-
-      lbStage.addEventListener("touchend", function (ev) {
-        if (isPinching) {
-          if (ev.touches.length === 0) {
-            isPinching = false;
-            lastTapTs = 0;
-          }
-          return;
-        }
-        if (ev.touches.length === 0 && ev.changedTouches.length === 1 && ev.target.closest("#cad-lb-paper")) {
-          var now = Date.now();
-          if (now - lastTapTs < 300) {
-            ev.preventDefault();
-            var ct = ev.changedTouches[0];
-            setLightboxZoomAtPoint(lbZoom > 1.25 ? 1 : 2.5, ct.clientX, ct.clientY);
-            lastTapTs = 0;
-          } else {
-            lastTapTs = now;
-          }
-        }
-      }, { passive: false });
-
-      /* Desktop mouse drag-to-pan */
-      var isDragging = false;
-      var startX = 0;
-      var startY = 0;
-      var scrollStartX = 0;
-      var scrollStartY = 0;
-
-      lbStage.addEventListener("mousedown", function (ev) {
-        if (lbZoom <= 1.01 || ev.button !== 0) {
-          return;
-        }
-        isDragging = true;
-        startX = ev.clientX;
-        startY = ev.clientY;
-        scrollStartX = lbStage.scrollLeft;
-        scrollStartY = lbStage.scrollTop;
-        lbStage.classList.add("dragging");
-      });
-
-      window.addEventListener("mousemove", function (ev) {
-        if (!isDragging) {
-          return;
-        }
-        lbStage.scrollLeft = scrollStartX - (ev.clientX - startX);
-        lbStage.scrollTop = scrollStartY - (ev.clientY - startY);
-      });
-
-      window.addEventListener("mouseup", function () {
-        if (isDragging) {
-          isDragging = false;
-          lbStage.classList.remove("dragging");
-        }
-      });
-
-      window.addEventListener("keydown", function (ev) {
-        if (lbRoot.classList.contains("is-hidden")) {
-          return;
-        }
-        if (ev.key === "Escape") {
-          closeCadLightbox();
-        } else if (ev.key === "+" || ev.key === "=") {
-          setLightboxZoom(lbZoom + 0.5, false);
-        } else if (ev.key === "-") {
-          setLightboxZoom(lbZoom - 0.5, false);
-        }
-      });
-
-      window.addEventListener("resize", function () {
-        if (!lbRoot.classList.contains("is-hidden")) {
-          applyLightboxZoom();
-        }
-      });
+      } catch (e) {}
+      applyTextScale(1, false);
     })();
+    document.querySelectorAll('.font-btn').forEach(btn => {
+      btn.addEventListener('click', () => applyTextScale(Number(btn.dataset.scale), true));
+    });
+
+    // Sticky Toolbar Quick-Jump & Active Section Highlight
+    const jumpTabs = Array.from(document.querySelectorAll('.tab-btn[data-jump]'));
+    jumpTabs.forEach(btn => {
+      btn.addEventListener('click', () => {
+        const sel = btn.dataset.jump;
+        const targetEl = sel ? document.querySelector(sel) : null;
+        jumpTabs.forEach(b => b.classList.toggle('active', b === btn));
+        if (targetEl) targetEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      });
+    });
+
+    if ('IntersectionObserver' in window) {
+      const sectionTargets = jumpTabs
+        .map(b => document.querySelector(b.dataset.jump))
+        .filter(Boolean);
+      const secObs = new IntersectionObserver((entries) => {
+        const visible = entries.filter(e => e.isIntersecting).sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top);
+        if (visible.length > 0) {
+          const id = '#' + visible[0].target.id;
+          jumpTabs.forEach(b => b.classList.toggle('active', b.dataset.jump === id));
+        }
+      }, { rootMargin: '-95px 0px -55% 0px', threshold: 0.05 });
+      sectionTargets.forEach(sec => secObs.observe(sec));
+    }
+
+    // Comparison Filter
+    const cmpBtns = Array.from(document.querySelectorAll('[data-cmp-filter]'));
+    const stdRows = Array.from(document.querySelectorAll('.std-row'));
+    cmpBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        const mode = btn.dataset.cmpFilter;
+        cmpBtns.forEach(b => b.classList.toggle('active', b === btn));
+        const hideStd = mode === 'diff';
+        stdRows.forEach(el => el.classList.toggle('is-hidden', hideStd));
+      });
+    });
+
+    // Inline CAD Technical Drawings Switcher
+    const floorTabs = Array.from(document.querySelectorAll('[data-cad-floor]'));
+    const cadModeBtns = Array.from(document.querySelectorAll('[data-cad-mode]'));
+    const elTitlePa1 = document.getElementById('cad-title-pa1');
+    const elSpecPa1 = document.getElementById('cad-spec-pa1');
+    const elImgPa1 = document.getElementById('cad-img-pa1');
+    const elTitlePa2 = document.getElementById('cad-title-pa2');
+    const elSpecPa2 = document.getElementById('cad-spec-pa2');
+    const elImgPa2 = document.getElementById('cad-img-pa2');
+
+    function updateInlineCadCards() {
+      const p1Floor = CAD_DATA.pa1.floors[cadFloor];
+      const p2Floor = CAD_DATA.pa2.floors[cadFloor];
+      elTitlePa1.textContent = p1Floor.title;
+      elSpecPa1.textContent = p1Floor.spec;
+      elImgPa1.src = CAD_DATA.pa1[cadMode][cadFloor];
+      elImgPa1.alt = p1Floor.alt;
+
+      elTitlePa2.textContent = p2Floor.title;
+      elSpecPa2.textContent = p2Floor.spec;
+      elImgPa2.src = CAD_DATA.pa2[cadMode][cadFloor];
+      elImgPa2.alt = p2Floor.alt;
+
+      floorTabs.forEach(t => {
+        const isAct = t.dataset.cadFloor === cadFloor;
+        t.classList.toggle('active', isAct);
+        t.setAttribute('aria-selected', isAct ? 'true' : 'false');
+      });
+      cadModeBtns.forEach(b => {
+        b.classList.toggle('active', b.dataset.cadMode === cadMode);
+      });
+    }
+
+    floorTabs.forEach(t => {
+      t.addEventListener('click', () => {
+        cadFloor = t.dataset.cadFloor || 'tret';
+        updateInlineCadCards();
+      });
+    });
+
+    cadModeBtns.forEach(b => {
+      b.addEventListener('click', () => {
+        cadMode = b.dataset.cadMode || 'clean';
+        updateInlineCadCards();
+      });
+    });
+
+    // Lightbox & Interactive Zoom/Pan Engine (1:1 PA1/PA2 Engine)
+    const lbEl = document.getElementById('lightbox');
+    const lbStage = document.getElementById('lb-stage');
+    const lbImg = document.getElementById('lb-img');
+    const lbCounter = document.getElementById('lb-counter');
+    const lbTitle = document.getElementById('lb-title');
+    const lbOrient = document.getElementById('lb-orient');
+    const lbCaption = document.getElementById('lb-caption');
+    const lbInfoDrawer = document.getElementById('lb-info-drawer');
+    const lbCapToggle = document.getElementById('lb-cap-toggle');
+    const lbToast = document.getElementById('lb-toast');
+    const lbPrev = document.getElementById('lb-prev');
+    const lbNext = document.getElementById('lb-next');
+    const lbBtnPrev = document.getElementById('lb-btn-prev');
+    const lbBtnNext = document.getElementById('lb-btn-next');
+    const lbDockSep = document.getElementById('lb-dock-sep');
+    const lbBtnSwap = document.getElementById('lb-btn-swap');
+    const lbBtnMode = document.getElementById('lb-btn-mode');
+    const lbBtnZReset = document.getElementById('lb-btn-zreset');
+
+    function clamp(val, min, max) {
+      return Math.max(min, Math.min(max, val));
+    }
+
+    function getStageContentBox() {
+      const cs = window.getComputedStyle(lbStage);
+      const padX = (parseFloat(cs.paddingLeft) || 0) + (parseFloat(cs.paddingRight) || 0);
+      const padY = (parseFloat(cs.paddingTop) || 0) + (parseFloat(cs.paddingBottom) || 0);
+      const w = Math.max(100, (lbStage.clientWidth || window.innerWidth) - padX);
+      const h = Math.max(100, (lbStage.clientHeight || window.innerHeight) - padY);
+      return [w, h];
+    }
+
+    function computeBaseFitSize() {
+      const [cw, ch] = getStageContentBox();
+      const nw = lbImg.naturalWidth;
+      const nh = lbImg.naturalHeight;
+      if (nw > 0 && nh > 0) {
+        const fit = Math.min(cw / nw, ch / nh);
+        return [nw * fit, nh * fit];
+      }
+      const s = lbCommittedScale > 0 ? lbCommittedScale : 1;
+      return [(lbImg.offsetWidth || cw) / s, (lbImg.offsetHeight || ch) / s];
+    }
+
+    function clampPan(px, py, s) {
+      if (s <= 1.01) return [0, 0];
+      const [baseW, baseH] = computeBaseFitSize();
+      const sw = lbStage.clientWidth || window.innerWidth;
+      const sh = lbStage.clientHeight || window.innerHeight;
+      const maxX = Math.max(0, (baseW * s - sw) / 2 + 24);
+      const maxY = Math.max(0, (baseH * s - sh) / 2 + 24);
+      return [clamp(px, -maxX, maxX), clamp(py, -maxY, maxY)];
+    }
+
+    function applyZoomTransform(animate, livePinch = false) {
+      if (lbScale <= 1.01) {
+        lbImg.style.transition = animate ? 'transform 0.16s ease-out' : 'none';
+        lbImg.style.maxWidth = '100%';
+        lbImg.style.maxHeight = '100%';
+        lbImg.style.width = '';
+        lbImg.style.height = '';
+        lbImg.style.transform = 'translate3d(0px, 0px, 0)';
+        lbCommittedScale = 1;
+      } else if (livePinch) {
+        const relScale = lbScale / (lbCommittedScale || 1);
+        lbImg.style.transition = 'none';
+        lbImg.style.transform = `translate3d(${lbPanX.toFixed(1)}px, ${lbPanY.toFixed(1)}px, 0) scale(${relScale.toFixed(4)})`;
+      } else {
+        const [baseW, baseH] = computeBaseFitSize();
+        lbImg.style.transition = 'none';
+        lbImg.style.maxWidth = 'none';
+        lbImg.style.maxHeight = 'none';
+        lbImg.style.width = (baseW * lbScale).toFixed(1) + 'px';
+        lbImg.style.height = (baseH * lbScale).toFixed(1) + 'px';
+        lbImg.style.transform = `translate3d(${lbPanX.toFixed(1)}px, ${lbPanY.toFixed(1)}px, 0)`;
+        lbCommittedScale = lbScale;
+      }
+      const pct = Math.round(lbScale * 100) + '%';
+      lbBtnZReset.textContent = pct;
+      lbStage.classList.toggle('is-zoomed', lbScale > 1.01);
+    }
+
+    function recomputeLightboxLayout() {
+      if (!lbEl.classList.contains('open')) return;
+      [lbPanX, lbPanY] = clampPan(lbPanX, lbPanY, lbScale);
+      applyZoomTransform(false, false);
+    }
+
+    function resetZoom(animate) {
+      lbScale = 1;
+      lbCommittedScale = 1;
+      lbPanX = 0;
+      lbPanY = 0;
+      applyZoomTransform(Boolean(animate), false);
+    }
+
+    function setZoomAtClientPoint(newScale, clientX, clientY, animate) {
+      const clampedScale = clamp(newScale, 1, 5);
+      if (clampedScale <= 1.01) {
+        resetZoom(animate);
+        return;
+      }
+      const rect = lbStage.getBoundingClientRect();
+      const cx = rect.left + rect.width / 2;
+      const cy = rect.top + rect.height / 2;
+      const dx = (clientX !== undefined ? clientX : cx) - cx;
+      const dy = (clientY !== undefined ? clientY : cy) - cy;
+      const ratio = clampedScale / lbScale;
+      const rawX = dx - (dx - lbPanX) * ratio;
+      const rawY = dy - (dy - lbPanY) * ratio;
+      lbScale = clampedScale;
+      [lbPanX, lbPanY] = clampPan(rawX, rawY, lbScale);
+      applyZoomTransform(Boolean(animate), false);
+    }
+
+    function stepZoom(dir) {
+      if (dir > 0) {
+        const next = ZOOM_STEPS.find(z => z > lbScale + 0.05) || ZOOM_STEPS[ZOOM_STEPS.length - 1];
+        setZoomAtClientPoint(next, undefined, undefined, true);
+      } else {
+        const rev = [...ZOOM_STEPS].reverse();
+        const prev = rev.find(z => z < lbScale - 0.05) || 1;
+        setZoomAtClientPoint(prev, undefined, undefined, true);
+      }
+    }
+
+    function toggleDoubleTapZoom(clientX, clientY) {
+      if (lbScale > 1.05) {
+        resetZoom(true);
+      } else {
+        setZoomAtClientPoint(2.25, clientX, clientY, true);
+      }
+    }
+
+    function setLbInfoOpen(open) {
+      lbInfoOpen = Boolean(open);
+      lbInfoDrawer.classList.toggle('open', lbInfoOpen);
+      lbCapToggle.classList.toggle('active', lbInfoOpen);
+      if (lbInfoOpen) lbToast.classList.remove('show');
+      if (lbInfoOpen && lbHudHidden) setHudHidden(false);
+    }
+
+    function toggleLbInfo() {
+      setLbInfoOpen(!lbInfoOpen);
+    }
+
+    function setHudHidden(hidden) {
+      lbHudHidden = Boolean(hidden);
+      lbEl.classList.toggle('hud-hidden', lbHudHidden);
+      if (lbHudHidden) setLbInfoOpen(false);
+      requestAnimationFrame(() => recomputeLightboxLayout());
+    }
+
+    function toggleHud() {
+      setHudHidden(!lbHudHidden);
+    }
+
+    let lbToastShownOnce = false;
+    function showLbToast() {
+      try {
+        if (sessionStorage.getItem('nct_lb_hint_seen') === '1') return;
+        sessionStorage.setItem('nct_lb_hint_seen', '1');
+      } catch (e) {}
+      if (lbToastShownOnce) return;
+      lbToastShownOnce = true;
+      if (toastTimer) clearTimeout(toastTimer);
+      lbToast.classList.add('show');
+      toastTimer = setTimeout(() => lbToast.classList.remove('show'), 1800);
+    }
+
+    function updateLightboxContent() {
+      const slide = CAD_SLIDES[lbActiveIdx] || CAD_SLIDES[0];
+      if (cadFloor !== slide.floor) {
+        cadFloor = slide.floor;
+        updateInlineCadCards();
+      }
+      const meta = CAD_DATA[slide.plan].floors[slide.floor];
+      const otherLabel = slide.plan === 'pa1' ? 'PA2' : 'PA1';
+      lbImg.classList.add('is-cad');
+      lbImg.src = CAD_DATA[slide.plan][cadMode][slide.floor];
+      lbImg.alt = meta.alt;
+      lbCounter.textContent = `${lbActiveIdx + 1}/${CAD_SLIDES.length}`;
+      lbTitle.textContent = meta.title + (cadMode === 'cam' ? ' · Kèm vị trí góc nhìn' : ' · Bản vẽ gốc');
+      lbOrient.textContent = CAD_DATA[slide.plan].badge + '  ·  ' + (cadMode === 'cam' ? 'Kèm ký hiệu vị trí góc nhìn' : 'Bản vẽ kích thước gốc');
+      lbCaption.textContent = meta.spec;
+      lbBtnPrev.style.display = 'inline-flex';
+      lbBtnNext.style.display = 'inline-flex';
+      lbDockSep.style.display = 'inline-block';
+      lbBtnSwap.style.display = 'inline-flex';
+      lbBtnMode.style.display = 'inline-flex';
+      lbBtnSwap.textContent = `⇄ ${otherLabel}`;
+      lbBtnMode.textContent = cadMode === 'clean' ? 'Vị trí góc nhìn' : 'Bản vẽ gốc';
+      lbBtnMode.classList.toggle('active', cadMode === 'cam');
+      resetZoom(false);
+    }
+
+    function openCadLightbox(planKey) {
+      const idx = CAD_SLIDES.findIndex(s => s.plan === planKey && s.floor === cadFloor);
+      lbActiveIdx = idx >= 0 ? idx : 0;
+      lbStaticMode = false;
+      lbEl.classList.remove('is-static');
+      setLbInfoOpen(false);
+      setHudHidden(false);
+      updateLightboxContent();
+      lbEl.classList.add('open');
+      document.body.style.overflow = 'hidden';
+      showLbToast();
+    }
+
+    function openStaticLightbox(src, title, desc) {
+      lbStaticMode = true;
+      lbEl.classList.add('is-static');
+      lbImg.classList.remove('is-cad');
+      lbImg.src = src;
+      lbImg.alt = title;
+      lbCounter.textContent = 'HIỆN TRẠNG';
+      lbTitle.textContent = title;
+      lbOrient.textContent = '';
+      lbCaption.textContent = desc;
+      setLbInfoOpen(false);
+      setHudHidden(false);
+      lbBtnPrev.style.display = 'none';
+      lbBtnNext.style.display = 'none';
+      lbDockSep.style.display = 'none';
+      lbBtnSwap.style.display = 'none';
+      lbBtnMode.style.display = 'none';
+      resetZoom(false);
+      lbEl.classList.add('open');
+      document.body.style.overflow = 'hidden';
+      showLbToast();
+    }
+
+    function swapLightboxPlan() {
+      if (lbStaticMode) return;
+      const cur = CAD_SLIDES[lbActiveIdx] || CAD_SLIDES[0];
+      const nextPlan = cur.plan === 'pa1' ? 'pa2' : 'pa1';
+      const nextIdx = CAD_SLIDES.findIndex(s => s.plan === nextPlan && s.floor === cur.floor);
+      if (nextIdx >= 0) {
+        lbActiveIdx = nextIdx;
+        updateLightboxContent();
+      }
+    }
+
+    function toggleLightboxMode() {
+      if (lbStaticMode) return;
+      cadMode = cadMode === 'clean' ? 'cam' : 'clean';
+      updateInlineCadCards();
+      updateLightboxContent();
+    }
+
+    function stepLightbox(delta) {
+      if (lbStaticMode) return;
+      lbActiveIdx = (lbActiveIdx + delta + CAD_SLIDES.length) % CAD_SLIDES.length;
+      updateLightboxContent();
+    }
+
+    function closeLightbox() {
+      if (pendingTapTimer) { clearTimeout(pendingTapTimer); pendingTapTimer = null; }
+      setLbInfoOpen(false);
+      setHudHidden(false);
+      lbEl.classList.remove('open');
+      document.body.style.overflow = '';
+      resetZoom(false);
+    }
+
+    document.querySelectorAll('[data-cad-open]').forEach(el => {
+      el.addEventListener('click', () => openCadLightbox(el.dataset.cadOpen || 'pa1'));
+    });
+
+    // Touch Pinch / Pan / Double-Tap / Single-Tap HUD / Swipe Handlers
+    lbStage.addEventListener('touchstart', (e) => {
+      if (e.target.closest('.lb-nav')) return;
+      if (e.touches.length === 2) {
+        if (pendingTapTimer) { clearTimeout(pendingTapTimer); pendingTapTimer = null; }
+        e.preventDefault();
+        touchMode = 'pinch';
+        const t0 = e.touches[0], t1 = e.touches[1];
+        pinchStartDist = Math.hypot(t1.clientX - t0.clientX, t1.clientY - t0.clientY) || 1;
+        pinchStartScale = lbScale;
+        pinchStartMidX = (t0.clientX + t1.clientX) / 2;
+        pinchStartMidY = (t0.clientY + t1.clientY) / 2;
+        pinchStartPanX = lbPanX;
+        pinchStartPanY = lbPanY;
+      } else if (e.touches.length === 1) {
+        const t = e.touches[0];
+        const now = Date.now();
+        const distTap = Math.hypot(t.clientX - lastTapX, t.clientY - lastTapY);
+        if (now - lastTapTime < 280 && distTap < 36) {
+          if (pendingTapTimer) { clearTimeout(pendingTapTimer); pendingTapTimer = null; }
+          e.preventDefault();
+          lastTapTime = 0;
+          touchMode = 'none';
+          suppressNextClick = true;
+          setTimeout(() => { suppressNextClick = false; }, 450);
+          toggleDoubleTapZoom(t.clientX, t.clientY);
+          return;
+        }
+        lastTapTime = now;
+        lastTapX = t.clientX;
+        lastTapY = t.clientY;
+        touchMode = 'pan';
+        tStartX = t.clientX;
+        tStartY = t.clientY;
+        tStartTime = now;
+        tBasePanX = lbPanX;
+        tBasePanY = lbPanY;
+      }
+    }, { passive: false });
+
+    lbStage.addEventListener('touchmove', (e) => {
+      if (touchMode === 'pinch' && e.touches.length === 2) {
+        e.preventDefault();
+        const t0 = e.touches[0], t1 = e.touches[1];
+        const curDist = Math.hypot(t1.clientX - t0.clientX, t1.clientY - t0.clientY) || 1;
+        const curMidX = (t0.clientX + t1.clientX) / 2;
+        const curMidY = (t0.clientY + t1.clientY) / 2;
+        const nextScale = clamp(pinchStartScale * (curDist / pinchStartDist), 1, 5);
+
+        const rect = lbStage.getBoundingClientRect();
+        const cx = rect.left + rect.width / 2;
+        const cy = rect.top + rect.height / 2;
+        const dx = pinchStartMidX - cx;
+        const dy = pinchStartMidY - cy;
+        const ratio = nextScale / pinchStartScale;
+        const rawX = dx - (dx - pinchStartPanX) * ratio + (curMidX - pinchStartMidX);
+        const rawY = dy - (dy - pinchStartPanY) * ratio + (curMidY - pinchStartMidY);
+
+        lbScale = nextScale;
+        [lbPanX, lbPanY] = clampPan(rawX, rawY, lbScale);
+        applyZoomTransform(false, true);
+      } else if (touchMode === 'pan' && e.touches.length === 1) {
+        const t = e.touches[0];
+        if (lbScale > 1.01) {
+          e.preventDefault();
+          const rawX = tBasePanX + (t.clientX - tStartX);
+          const rawY = tBasePanY + (t.clientY - tStartY);
+          [lbPanX, lbPanY] = clampPan(rawX, rawY, lbScale);
+          applyZoomTransform(false, false);
+        }
+      }
+    }, { passive: false });
+
+    lbStage.addEventListener('touchend', (e) => {
+      if (touchMode === 'pinch' && e.touches.length < 2) {
+        touchMode = 'none';
+        if (lbScale <= 1.01) {
+          resetZoom(true);
+        } else {
+          recomputeLightboxLayout();
+        }
+        return;
+      }
+      if (touchMode === 'pan' && e.changedTouches.length === 1 && e.touches.length === 0) {
+        const t = e.changedTouches[0];
+        const dx = t.clientX - tStartX;
+        const dy = t.clientY - tStartY;
+        const dist = Math.hypot(dx, dy);
+        const dt = Date.now() - tStartTime;
+        if (lbScale <= 1.01 && !lbStaticMode && Math.abs(dx) > 55 && Math.abs(dy) < 65 && dt < 480) {
+          stepLightbox(dx < 0 ? 1 : -1);
+        } else if (dist < 10 && dt < 260) {
+          suppressNextClick = true;
+          setTimeout(() => { suppressNextClick = false; }, 450);
+          pendingTapTimer = setTimeout(() => {
+            pendingTapTimer = null;
+            if (lbInfoOpen) setLbInfoOpen(false);
+            else toggleHud();
+          }, 280);
+        }
+      }
+      if (e.touches.length === 0) {
+        touchMode = 'none';
+        if (lbScale <= 1.01) resetZoom(true);
+      }
+    }, { passive: true });
+
+    lbImg.addEventListener('load', recomputeLightboxLayout);
+    window.addEventListener('resize', recomputeLightboxLayout);
+    window.addEventListener('orientationchange', () => setTimeout(recomputeLightboxLayout, 180));
+
+    // Desktop Mouse Wheel Zoom, Drag Pan, Double Click & Single Click HUD Toggle
+    lbStage.addEventListener('wheel', (e) => {
+      e.preventDefault();
+      const factor = e.deltaY < 0 ? 1.18 : 1 / 1.18;
+      setZoomAtClientPoint(lbScale * factor, e.clientX, e.clientY, false);
+    }, { passive: false });
+
+    lbStage.addEventListener('dblclick', (e) => {
+      if (e.target.closest('.lb-nav')) return;
+      if (pendingTapTimer) { clearTimeout(pendingTapTimer); pendingTapTimer = null; }
+      toggleDoubleTapZoom(e.clientX, e.clientY);
+    });
+
+    lbStage.addEventListener('click', (e) => {
+      if (suppressNextClick || pointerDidMove || e.target.closest('.lb-nav')) {
+        pointerDidMove = false;
+        return;
+      }
+      if (pendingTapTimer) clearTimeout(pendingTapTimer);
+      pendingTapTimer = setTimeout(() => {
+        pendingTapTimer = null;
+        if (lbInfoOpen) setLbInfoOpen(false);
+        else toggleHud();
+      }, 240);
+    });
+
+    lbStage.addEventListener('mousedown', (e) => {
+      if (e.target.closest('.lb-nav') || lbScale <= 1.01) return;
+      e.preventDefault();
+      isPointerDragging = true;
+      pointerDidMove = false;
+      dragStartX = e.clientX;
+      dragStartY = e.clientY;
+      dragBasePanX = lbPanX;
+      dragBasePanY = lbPanY;
+      lbStage.classList.add('is-dragging');
+    });
+
+    window.addEventListener('mousemove', (e) => {
+      if (!isPointerDragging) return;
+      const dx = e.clientX - dragStartX;
+      const dy = e.clientY - dragStartY;
+      if (Math.hypot(dx, dy) > 4) pointerDidMove = true;
+      [lbPanX, lbPanY] = clampPan(dragBasePanX + dx, dragBasePanY + dy, lbScale);
+      applyZoomTransform(false, false);
+    });
+
+    window.addEventListener('mouseup', () => {
+      if (!isPointerDragging) return;
+      isPointerDragging = false;
+      lbStage.classList.remove('is-dragging');
+    });
+
+    // Keyboard Shortcuts
+    document.addEventListener('keydown', (e) => {
+      if (!lbEl.classList.contains('open')) return;
+      if (e.key === 'Escape') closeLightbox();
+      else if (e.key === 'ArrowLeft') stepLightbox(-1);
+      else if (e.key === 'ArrowRight') stepLightbox(1);
+      else if (e.key === '+' || e.key === '=') stepZoom(1);
+      else if (e.key === '-' || e.key === '_') stepZoom(-1);
+      else if (e.key === '0') resetZoom(true);
+    });
   </script>
 </body>
 </html>
