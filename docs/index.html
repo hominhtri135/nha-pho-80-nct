@@ -204,7 +204,7 @@
       color: var(--muted);
     }
 
-    /* Option Selector Cards */
+    /* Option Selector Cards (entire card is a single link) */
     .plan-grid {
       display: grid;
       grid-template-columns: minmax(0, 1fr);
@@ -214,18 +214,28 @@
 
     .plan-card {
       background: var(--card);
-      border: 1px solid var(--border);
+      border: 1.5px solid var(--border);
       border-radius: var(--radius);
       overflow: hidden;
       box-shadow: 0 6px 20px rgba(20, 26, 33, 0.06);
       display: flex;
       flex-direction: column;
-      transition: transform 0.18s ease, box-shadow 0.18s ease;
+      text-decoration: none;
+      cursor: pointer;
+      transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
     }
 
-    .plan-card:hover {
+    .plan-card:hover,
+    .plan-card:focus-visible {
       transform: translateY(-2px);
-      box-shadow: 0 10px 28px rgba(20, 26, 33, 0.1);
+      border-color: var(--gold);
+      box-shadow: 0 10px 28px rgba(20, 26, 33, 0.12);
+      outline: 2px solid rgba(194, 155, 108, 0.45);
+      outline-offset: 2px;
+    }
+
+    .plan-card:active {
+      transform: scale(0.995);
     }
 
     .plan-cover-link {
@@ -331,13 +341,8 @@
       border-radius: 12px;
       font-size: 0.96rem;
       font-weight: 800;
-      text-decoration: none;
       text-align: center;
-      transition: filter 0.15s ease, transform 0.12s ease;
-    }
-
-    .plan-cta:active {
-      transform: scale(0.99);
+      transition: filter 0.15s ease;
     }
 
     .cta-primary {
@@ -346,7 +351,7 @@
       border: 2px solid var(--slate);
     }
 
-    .cta-primary:hover {
+    .plan-card:hover .cta-primary {
       background: #2C3540;
     }
 
@@ -356,8 +361,375 @@
       border: 2px solid #9E7442;
     }
 
-    .cta-gold:hover {
+    .plan-card:hover .cta-gold {
       filter: brightness(1.06);
+    }
+
+    /* Section 2: CAD Technical Drawings Viewer */
+    .cad-section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 15px;
+      margin-bottom: 24px;
+      box-shadow: 0 4px 14px rgba(20, 26, 33, 0.04);
+    }
+
+    .cad-controls {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin: 12px 0 14px;
+      padding: 10px 11px;
+      background: #F6F4EE;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+    }
+
+    .cad-tabs,
+    .cad-mode-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      align-items: center;
+    }
+
+    .cad-tab,
+    .cad-mode-btn {
+      appearance: none;
+      border: 1px solid #D3CEC2;
+      background: #FFFFFF;
+      color: var(--slate);
+      font-size: 0.84rem;
+      font-weight: 800;
+      min-height: 40px;
+      padding: 7px 13px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+    }
+
+    .cad-tab.active {
+      background: var(--slate);
+      color: #FFFFFF;
+      border-color: var(--slate);
+    }
+
+    .cad-mode-btn.active {
+      background: #9E7442;
+      color: #FFFFFF;
+      border-color: #9E7442;
+    }
+
+    .cad-pdf-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      min-height: 40px;
+      padding: 7px 13px;
+      border-radius: 10px;
+      background: #FFFFFF;
+      border: 1px solid #C9C1B2;
+      color: var(--slate);
+      font-size: 0.82rem;
+      font-weight: 800;
+      text-decoration: none;
+      transition: border-color 0.15s ease, background 0.15s ease;
+    }
+
+    .cad-pdf-btn:hover {
+      border-color: var(--slate);
+      background: #FAF8F3;
+    }
+
+    .cad-sheets-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .cad-sheet-card {
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 12px;
+      background: #FDFCF9;
+    }
+
+    .cad-sheet-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+
+    .cad-sheet-meta {
+      min-width: 0;
+      flex: 1 1 320px;
+    }
+
+    .cad-plan-badge {
+      display: inline-block;
+      font-size: 0.72rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+      padding: 3px 9px;
+      border-radius: 999px;
+      margin-bottom: 4px;
+    }
+
+    .cad-b1 {
+      background: #E8EEF5;
+      color: var(--slate);
+      border: 1px solid #C7D3E3;
+    }
+
+    .cad-b2 {
+      background: #F9EFE2;
+      color: #7D521B;
+      border: 1px solid #E8CFA9;
+    }
+
+    .cad-sheet-title {
+      margin: 0 0 3px;
+      font-size: 1rem;
+      font-weight: 800;
+      color: var(--slate);
+      line-height: 1.3;
+    }
+
+    .cad-sheet-spec {
+      margin: 0;
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+
+    .cad-sheet-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+    }
+
+    .cad-zoom-trigger {
+      appearance: none;
+      border: 1.5px solid var(--slate);
+      background: var(--slate);
+      color: #FFFFFF;
+      font-size: 0.82rem;
+      font-weight: 800;
+      min-height: 40px;
+      padding: 7px 13px;
+      border-radius: 10px;
+      cursor: pointer;
+    }
+
+    .cad-zoom-trigger:hover {
+      background: #2C3540;
+    }
+
+    .cad-goto-link {
+      display: inline-flex;
+      align-items: center;
+      min-height: 40px;
+      padding: 7px 12px;
+      border-radius: 10px;
+      border: 1px solid #CFC8B8;
+      background: #FFFFFF;
+      color: var(--slate);
+      font-size: 0.82rem;
+      font-weight: 800;
+      text-decoration: none;
+    }
+
+    .cad-goto-link:hover {
+      border-color: var(--gold);
+      background: #FAF6EE;
+    }
+
+    .cad-preview-btn {
+      display: block;
+      width: 100%;
+      appearance: none;
+      padding: 6px;
+      border: 1px solid #DCD7CC;
+      border-radius: 10px;
+      background: #FFFFFF;
+      cursor: zoom-in;
+      text-align: center;
+      transition: border-color 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .cad-preview-btn:hover {
+      border-color: var(--gold);
+      box-shadow: 0 4px 14px rgba(20, 26, 33, 0.08);
+    }
+
+    .cad-preview-btn img {
+      width: 100%;
+      height: auto;
+      border-radius: 6px;
+    }
+
+    .cad-tap-hint {
+      display: inline-block;
+      margin-top: 6px;
+      font-size: 0.76rem;
+      font-weight: 700;
+      color: #49525E;
+    }
+
+    /* Full-Screen CAD Lightbox Modal */
+    .cad-lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 9999;
+      height: 100dvh;
+      width: 100%;
+      background: #11151A;
+      color: #F7F5F0;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .cad-lb-top {
+      flex: 0 0 auto;
+      min-height: 48px;
+      background: #181D24;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+      padding: 6px 10px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .cad-lb-title-wrap {
+      font-size: 0.86rem;
+      font-weight: 800;
+      color: #FFFFFF;
+      min-width: 0;
+      flex: 1 1 200px;
+    }
+
+    .cad-lb-top-actions {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .cad-lb-btn {
+      appearance: none;
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      background: rgba(255, 255, 255, 0.08);
+      color: #FFFFFF;
+      font-size: 0.8rem;
+      font-weight: 800;
+      min-height: 36px;
+      padding: 6px 11px;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+
+    .cad-lb-btn:hover {
+      background: rgba(255, 255, 255, 0.18);
+    }
+
+    .cad-lb-swap {
+      border-color: rgba(194, 155, 108, 0.72);
+      background: rgba(194, 155, 108, 0.2);
+      color: #F7DFBC;
+    }
+
+    .cad-lb-close {
+      background: #8E2C2C;
+      border-color: #B44949;
+    }
+
+    .cad-lb-stage {
+      flex: 1 1 auto;
+      min-height: 0;
+      overflow: auto;
+      -webkit-overflow-scrolling: touch;
+      background: #1B2027;
+      display: flex;
+      padding: 10px;
+      cursor: grab;
+    }
+
+    .cad-lb-stage.dragging {
+      cursor: grabbing;
+    }
+
+    .cad-lb-paper {
+      margin: auto;
+      flex: 0 0 auto;
+      background: #FFFFFF;
+      border-radius: 6px;
+      padding: 6px;
+      box-shadow: 0 12px 34px rgba(0, 0, 0, 0.45);
+    }
+
+    .cad-lb-paper img {
+      display: block;
+      max-width: none;
+      height: auto;
+      user-select: none;
+      -webkit-user-drag: none;
+    }
+
+    .cad-lb-bar {
+      flex: 0 0 auto;
+      min-height: 46px;
+      background: #181D24;
+      border-top: 1px solid rgba(255, 255, 255, 0.14);
+      padding: 6px 10px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .cad-lb-bar-group {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      flex-wrap: wrap;
+    }
+
+    .cad-lb-pill {
+      appearance: none;
+      border: 1px solid rgba(255, 255, 255, 0.24);
+      background: rgba(255, 255, 255, 0.06);
+      color: #E2E6EB;
+      font-size: 0.78rem;
+      font-weight: 800;
+      min-height: 34px;
+      padding: 5px 10px;
+      border-radius: 999px;
+      cursor: pointer;
+    }
+
+    .cad-lb-pill.active {
+      background: var(--gold);
+      color: #161A1E;
+      border-color: var(--gold);
+    }
+
+    .cad-lb-zoom-badge {
+      font-size: 0.78rem;
+      font-weight: 800;
+      color: var(--gold-soft);
+      min-width: 44px;
+      text-align: center;
     }
 
     /* Comparison Section */
@@ -680,6 +1052,23 @@
       .plan-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
       }
+      .cad-lb-top {
+        min-height: 38px;
+        padding: 4px 8px;
+      }
+      .cad-lb-bar {
+        min-height: 38px;
+        padding: 4px 8px;
+      }
+      .cad-lb-btn,
+      .cad-lb-pill {
+        min-height: 30px;
+        padding: 4px 8px;
+        font-size: 0.74rem;
+      }
+      .cad-lb-title-wrap {
+        font-size: 0.78rem;
+      }
     }
   </style>
 </head>
@@ -698,7 +1087,7 @@
 
       <h1>Hồ Sơ Phối Cảnh 3D Nhà Phố — Ông Hồ Kỳ Nhân</h1>
       <p class="hero-sub">
-        Một địa chỉ duy nhất để gia đình mở xem trọn bộ ảnh mô phỏng, sơ đồ camera từng tầng và so sánh trực quan giữa <strong>Phương án 1</strong> &amp; <strong>Phương án 2</strong>.
+        Một địa chỉ duy nhất để gia đình mở xem trọn bộ ảnh mô phỏng, bản vẽ kỹ thuật CAD chi tiết từng tầng và so sánh trực quan giữa <strong>Phương án 1</strong> &amp; <strong>Phương án 2</strong>.
       </p>
 
       <div class="kpi-grid">
@@ -730,16 +1119,16 @@
     <section aria-labelledby="choose-plan-heading">
       <div class="sec-head">
         <h2 class="sec-title" id="choose-plan-heading">1. Chọn Phương Án Để Xem Trọn Bộ Ảnh 3D</h2>
-        <p class="sec-desc">Chạm vào ảnh hoặc nút bên dưới để mở trang xem chi tiết từng tầng (hỗ trợ phóng to khi xem trên điện thoại).</p>
+        <p class="sec-desc">Nhấn vào bất kỳ thẻ Phương án 1 hoặc Phương án 2 để chuyển ngay sang trang xem chi tiết phối cảnh 3D từng phòng.</p>
       </div>
 
       <div class="plan-grid">
         <!-- Phuong An 1 -->
-        <article class="plan-card">
-          <a class="plan-cover-link" href="phuong-an-1/">
+        <a class="plan-card" href="phuong-an-1/">
+          <div class="plan-cover-link">
             <img src="assets/raw/PA1-S01-TRET-ANCHOR-EXTERIOR.webp" alt="Phối cảnh mặt tiền Phương án 1 — 80 Nguyễn Chí Thanh" loading="eager">
             <span class="cover-pill">PA1 · Nhà 15,0m · 25 góc ảnh</span>
-          </a>
+          </div>
           <div class="plan-body">
             <span class="status-badge badge-ok">✓ Đã kiểm duyệt QA/QC đồng bộ CAD &amp; Street View</span>
             <h3 class="plan-title">Phương Án 1 (PA1) — Gian Thờ Lầu 1 &amp; Sân Sau Trọn Vẹn</h3>
@@ -750,16 +1139,16 @@
               <li><strong>Cầu thang chữ L sát Trục B:</strong> Đi thẳng từ Phòng Khách; gầm thang bố trí kệ TV trang trí.</li>
               <li><strong>Đầy đủ 25 góc ảnh:</strong> Trệt, Lầu 1, Tầng Mái, đường luồng 2 chiều &amp; mô hình cắt mái 3D.</li>
             </ul>
-            <a class="plan-cta cta-primary" href="phuong-an-1/">Mở Bộ Ảnh Phương Án 1 (25 góc) →</a>
+            <span class="plan-cta cta-primary">Mở Bộ Ảnh Phương Án 1 (25 góc) →</span>
           </div>
-        </article>
+        </a>
 
         <!-- Phuong An 2 -->
-        <article class="plan-card">
-          <a class="plan-cover-link" href="phuong-an-2/">
+        <a class="plan-card" href="phuong-an-2/">
+          <div class="plan-cover-link">
             <img src="phuong-an-2/assets/raw/PA2-S01-TRET-EXT-STREET.webp" alt="Phối cảnh mặt tiền Phương án 2 — 80 Nguyễn Chí Thanh" loading="eager">
             <span class="cover-pill">PA2 · Nhà 14,0m · 21 góc ảnh</span>
-          </a>
+          </div>
           <div class="plan-body">
             <span class="status-badge badge-draft">⚡ Bản dựng nhanh 21 góc (chờ rà soát QA/QC chi tiết)</span>
             <h3 class="plan-title">Phương Án 2 (PA2) — Phòng Ngủ &amp; Phòng Khách Rộng Trọn 4,65 m</h3>
@@ -770,8 +1159,70 @@
               <li><strong>Thang chữ U giữa nhà có phòng KHO &amp; 2 Giếng trời:</strong> Lưu trữ gọn gàng, bếp rất sáng.</li>
               <li><strong>Tủ thờ đặt tại Trệt &amp; WC 1 tách 3 khoang:</strong> Đẩy WC 1 lùi ra góc Nam Sân Sau có mái che.</li>
             </ul>
-            <a class="plan-cta cta-gold" href="phuong-an-2/">Mở Bộ Ảnh Phương Án 2 (21 góc) →</a>
+            <span class="plan-cta cta-gold">Mở Bộ Ảnh Phương Án 2 (21 góc) →</span>
           </div>
+        </a>
+      </div>
+    </section>
+
+    <section class="cad-section" id="cad-drawings" aria-labelledby="cad-heading">
+      <div class="sec-head">
+        <h2 class="sec-title" id="cad-heading">2. Xem Bản Vẽ Kỹ Thuật Chi Tiết 2 Phương Án (Tỉ lệ 1/100)</h2>
+        <p class="sec-desc">Đối chiếu thẳng mặt bằng kích thước mm của PA1 &amp; PA2 theo từng tầng, hoặc bật lớp ký hiệu góc chụp 3D. Chạm vào bản vẽ để phóng to sắc nét.</p>
+      </div>
+
+      <div class="cad-controls">
+        <div class="cad-tabs" role="tablist" aria-label="Chọn tầng bản vẽ kỹ thuật">
+          <button type="button" role="tab" aria-selected="true" class="cad-tab active" data-cad-floor="tret">Tầng Trệt (+0.400)</button>
+          <button type="button" role="tab" aria-selected="false" class="cad-tab" data-cad-floor="lau_1">Lầu 1 (+4.200)</button>
+          <button type="button" role="tab" aria-selected="false" class="cad-tab" data-cad-floor="tang_mai">Tầng Mái (+7.800)</button>
+        </div>
+
+        <div class="cad-mode-group" role="group" aria-label="Chế độ hiển thị bản vẽ">
+          <button type="button" class="cad-mode-btn active" data-cad-mode="clean">Bản vẽ CAD sạch</button>
+          <button type="button" class="cad-mode-btn" data-cad-mode="cam">Kèm vị trí góc chụp</button>
+        </div>
+
+        <a class="cad-pdf-btn" href="assets/HSTK_CO_SO_80_NCT.pdf" target="_blank" rel="noopener">📄 Mở file PDF bản vẽ gốc (6 trang A3)</a>
+      </div>
+
+      <div class="cad-sheets-stack">
+        <!-- PA1 CAD Sheet -->
+        <article class="cad-sheet-card">
+          <div class="cad-sheet-head">
+            <div class="cad-sheet-meta">
+              <span class="cad-plan-badge cad-b1">Phương án 1 · Nhà 15,0 m (5 trục)</span>
+              <h3 class="cad-sheet-title" id="cad-title-pa1">PA1 — Mặt Bằng Bố Trí Tầng Trệt (+0.400)</h3>
+              <p class="cad-sheet-spec" id="cad-spec-pa1">Nhà dài 15,0 m · Sân Trước 10,33–11,58 m · Hiên 1,5 m · Khách 3,65 m + thang chữ L · Bếp · WC 1 &amp; Giặt sấy trong nhà · PN1 · Sân Sau trọn 3,0–3,45 m.</p>
+            </div>
+            <div class="cad-sheet-actions">
+              <button type="button" class="cad-zoom-trigger" data-cad-open="pa1">🔍 Phóng to đọc số</button>
+              <a class="cad-goto-link" href="phuong-an-1/">Xem 3D PA1 →</a>
+            </div>
+          </div>
+          <button type="button" class="cad-preview-btn" data-cad-open="pa1" aria-label="Phóng to bản vẽ kỹ thuật Phương án 1">
+            <img id="cad-img-pa1" src="assets/plans/plan_tret.webp" alt="Bản vẽ mặt bằng tầng Trệt Phương án 1 tỉ lệ 1/100" loading="lazy">
+            <span class="cad-tap-hint">Chạm vào bản vẽ PA1 để phóng to đọc chi tiết kích thước mm</span>
+          </button>
+        </article>
+
+        <!-- PA2 CAD Sheet -->
+        <article class="cad-sheet-card">
+          <div class="cad-sheet-head">
+            <div class="cad-sheet-meta">
+              <span class="cad-plan-badge cad-b2">Phương án 2 · Nhà 14,0 m (4 trục)</span>
+              <h3 class="cad-sheet-title" id="cad-title-pa2">PA2 — Mặt Bằng Bố Trí Tầng Trệt (+0.400)</h3>
+              <p class="cad-sheet-spec" id="cad-spec-pa2">Nhà dài 14,0 m · Sân Trước rộng hơn 11,33–12,65 m · Khách rộng trọn 4,65 m + Tủ thờ · Thang chữ U giữa nhà có phòng KHO · Bếp · PN1 14,3 m² · WC 1 (3 khoang) &amp; Giặt sấy ở Sân Sau.</p>
+            </div>
+            <div class="cad-sheet-actions">
+              <button type="button" class="cad-zoom-trigger" data-cad-open="pa2">🔍 Phóng to đọc số</button>
+              <a class="cad-goto-link" href="phuong-an-2/">Xem 3D PA2 →</a>
+            </div>
+          </div>
+          <button type="button" class="cad-preview-btn" data-cad-open="pa2" aria-label="Phóng to bản vẽ kỹ thuật Phương án 2">
+            <img id="cad-img-pa2" src="phuong-an-2/assets/plans/plan_tret.webp" alt="Bản vẽ mặt bằng tầng Trệt Phương án 2 tỉ lệ 1/100" loading="lazy">
+            <span class="cad-tap-hint">Chạm vào bản vẽ PA2 để phóng to đọc chi tiết kích thước mm</span>
+          </button>
         </article>
       </div>
     </section>
@@ -779,7 +1230,7 @@
     <section class="cmp-box" aria-labelledby="compare-heading">
       <div class="cmp-toolbar">
         <div>
-          <h2 class="sec-title" id="compare-heading">2. So Sánh Nhanh Khác Biệt Giữa 2 Phương Án</h2>
+          <h2 class="sec-title" id="compare-heading">3. So Sánh Nhanh Khác Biệt Giữa 2 Phương Án</h2>
           <p class="sec-desc">Tổng hợp theo hồ sơ bản vẽ cơ sở (Archido 12/2026) — hai bên dùng cùng vật liệu &amp; ánh sáng 09:45 AM để dễ đối chiếu.</p>
         </div>
         <div class="cmp-filter-group" role="group" aria-label="Lọc bảng so sánh">
@@ -979,7 +1430,7 @@
         </div>
       </div>
       <div class="site-info">
-        <h2 id="site-heading">3. Bối Cảnh Thực Tế Tại 80 Nguyễn Chí Thanh</h2>
+        <h2 id="site-heading">4. Bối Cảnh Thực Tế Tại 80 Nguyễn Chí Thanh</h2>
         <p class="sec-desc">Toàn bộ phối cảnh ngoại thất và sân vườn của cả PA1 &amp; PA2 đều bám sát hiện trạng thực địa này:</p>
         <ul>
           <li><strong>San nền bằng nhà màu đỏ bên cạnh (số 82 NCT):</strong> Hiện trạng vườn có độ dốc xuống, khi thi công sẽ đổ đất nâng nền phẳng ngang cốt mặt bằng nhà màu đỏ và vỉa hè.</li>
@@ -991,11 +1442,50 @@
 
     <footer class="portal-footer">
       <span>Hồ sơ trình chiếu chủ đầu tư · 80 Nguyễn Chí Thanh, P. Nghĩa Lộ, Quảng Ngãi</span>
-      <span>Chạm vào ảnh trong từng phương án để bật chế độ phóng to / chú thích kích thước</span>
+      <span>Chạm vào ảnh hoặc bản vẽ kỹ thuật để phóng to đọc chi tiết</span>
     </footer>
   </main>
 
+  <!-- CAD Fullscreen Lightbox Modal -->
+  <div id="cad-lightbox" class="cad-lightbox is-hidden" role="dialog" aria-modal="true" aria-labelledby="cad-lb-title">
+    <div class="cad-lb-top">
+      <div class="cad-lb-title-wrap"><span id="cad-lb-title">Bản vẽ kỹ thuật</span></div>
+      <div class="cad-lb-top-actions">
+        <button type="button" id="cad-lb-swap-plan" class="cad-lb-btn cad-lb-swap">⇄ Đổi sang PA2 (cùng tầng)</button>
+        <button type="button" id="cad-lb-close" class="cad-lb-btn cad-lb-close" aria-label="Đóng khung phóng to">✕ Đóng</button>
+      </div>
+    </div>
+
+    <div class="cad-lb-stage" id="cad-lb-stage">
+      <div class="cad-lb-paper" id="cad-lb-paper">
+        <img id="cad-lb-img" alt="Bản vẽ kỹ thuật chi tiết">
+      </div>
+    </div>
+
+    <div class="cad-lb-bar">
+      <div class="cad-lb-bar-group" role="group" aria-label="Chọn tầng trong khung phóng to">
+        <button type="button" class="cad-lb-pill active" data-lb-floor="tret">Trệt</button>
+        <button type="button" class="cad-lb-pill" data-lb-floor="lau_1">Lầu 1</button>
+        <button type="button" class="cad-lb-pill" data-lb-floor="tang_mai">Mái</button>
+      </div>
+
+      <div class="cad-lb-bar-group" role="group" aria-label="Chế độ bản vẽ trong khung phóng to">
+        <button type="button" class="cad-lb-pill active" data-lb-mode="clean">CAD sạch</button>
+        <button type="button" class="cad-lb-pill" data-lb-mode="cam">Góc máy</button>
+      </div>
+
+      <div class="cad-lb-bar-group" role="group" aria-label="Phóng to thu nhỏ">
+        <button type="button" id="cad-zoom-out" class="cad-lb-btn" aria-label="Thu nhỏ">−</button>
+        <button type="button" id="cad-zoom-reset" class="cad-lb-btn">100%</button>
+        <button type="button" id="cad-zoom-in" class="cad-lb-btn" aria-label="Phóng to">+</button>
+        <span id="cad-lb-zoom-label" class="cad-lb-zoom-badge">100%</span>
+      </div>
+    </div>
+  </div>
+
   <script>
+    const CAD_DATA = {"pa1": {"short_label": "PA1", "badge": "Phương án 1 · Nhà 15,0 m (5 trục)", "href": "phuong-an-1/", "clean": {"tret": "assets/plans/plan_tret.webp", "lau_1": "assets/plans/plan_lau_1.webp", "tang_mai": "assets/plans/plan_tang_mai.webp"}, "cam": {"tret": "assets/maps/camera_map_tret.webp", "lau_1": "assets/maps/camera_map_lau_1.webp", "tang_mai": "assets/maps/camera_map_tang_mai.webp"}, "floors": {"tret": {"title": "PA1 — Mặt Bằng Bố Trí Tầng Trệt (+0.400)", "spec": "Nhà dài 15,0 m · Sân Trước 10,33–11,58 m · Hiên 1,5 m · Khách 3,65 m + thang chữ L · Bếp · WC 1 & Giặt sấy trong nhà · PN1 · Sân Sau trọn 3,0–3,45 m.", "alt": "Bản vẽ mặt bằng tầng Trệt Phương án 1 tỉ lệ 1/100"}, "lau_1": {"title": "PA1 — Mặt Bằng Bố Trí Lầu 1 (+4.200)", "spec": "Gian Thờ riêng 2,9 × 3,65 m nhìn ra Ban Công trước 1,5 m · PN3 (4,75 × 2,65 m) · Khu Giặt sấy + Lavabo · Thông tầng giữa nhà · WC 2 · PN2 · Ban công sau 1,0 m.", "alt": "Bản vẽ mặt bằng Lầu 1 Phương án 1 tỉ lệ 1/100"}, "tang_mai": {"title": "PA1 — Mặt Bằng Tầng Mái (+7.800)", "spec": "Mái tôn giả ngói / BTCT dốc trước sau · 1 ô mái kính giếng trời trung tâm (2,41 × 2,68 m) · Ô kỹ thuật / bồn nước + năng lượng mặt trời & ô hở sau.", "alt": "Bản vẽ mặt bằng Tầng Mái Phương án 1 tỉ lệ 1/100"}}}, "pa2": {"short_label": "PA2", "badge": "Phương án 2 · Nhà 14,0 m (4 trục)", "href": "phuong-an-2/", "clean": {"tret": "phuong-an-2/assets/plans/plan_tret.webp", "lau_1": "phuong-an-2/assets/plans/plan_lau_1.webp", "tang_mai": "phuong-an-2/assets/plans/plan_tang_mai.webp"}, "cam": {"tret": "phuong-an-2/assets/maps/camera_map_tret.webp", "lau_1": "phuong-an-2/assets/maps/camera_map_lau_1.webp", "tang_mai": "phuong-an-2/assets/maps/camera_map_tang_mai.webp"}, "floors": {"tret": {"title": "PA2 — Mặt Bằng Bố Trí Tầng Trệt (+0.400)", "spec": "Nhà dài 14,0 m · Sân Trước rộng hơn 11,33–12,65 m · Khách rộng trọn 4,65 m + Tủ thờ · Thang chữ U giữa nhà có phòng KHO · Bếp · PN1 14,3 m² · WC 1 (3 khoang) & Giặt sấy ở Sân Sau.", "alt": "Bản vẽ mặt bằng tầng Trệt Phương án 2 tỉ lệ 1/100"}, "lau_1": {"title": "PA2 — Mặt Bằng Bố Trí Lầu 1 (+4.200)", "spec": "Cả PN3 trước (4,4 × 4,65 m, cửa 4 cánh ra Ban Công 1,2 m) và PN2 sau (4,2 × 4,65 m) rộng trọn chiều ngang nhà · 2 ô Thông tầng (khe thang & bếp) · Giặt sấy · WC 2.", "alt": "Bản vẽ mặt bằng Lầu 1 Phương án 2 tỉ lệ 1/100"}, "tang_mai": {"title": "PA2 — Mặt Bằng Tầng Mái", "spec": "Mái lợp tôn / BTCT + 2 ô mái kính lấy sáng giếng trời (khe thang + khu bếp Nam) · Ô kỹ thuật bồn nước, thái dương năng & mái che Sân Sau.", "alt": "Bản vẽ mặt bằng Tầng Mái Phương án 2 tỉ lệ 1/100"}}}};
+
     (function () {
       var SCALE_KEY = "nct_portal_text_scale";
       var scaleButtons = Array.prototype.slice.call(document.querySelectorAll(".scale-btn"));
@@ -1028,6 +1518,7 @@
         });
       });
 
+      /* Comparison Filter */
       var filterButtons = Array.prototype.slice.call(document.querySelectorAll("[data-cmp-filter]"));
       var stdItems = Array.prototype.slice.call(document.querySelectorAll(".std-row"));
 
@@ -1042,6 +1533,236 @@
             el.classList.toggle("is-hidden", hideStd);
           });
         });
+      });
+
+      /* Inline CAD Technical Drawings Switcher */
+      var cadFloor = "tret";
+      var cadMode = "clean";
+      var floorTabs = Array.prototype.slice.call(document.querySelectorAll("[data-cad-floor]"));
+      var modeBtns = Array.prototype.slice.call(document.querySelectorAll("[data-cad-mode]"));
+      var elTitlePa1 = document.getElementById("cad-title-pa1");
+      var elSpecPa1 = document.getElementById("cad-spec-pa1");
+      var elImgPa1 = document.getElementById("cad-img-pa1");
+      var elTitlePa2 = document.getElementById("cad-title-pa2");
+      var elSpecPa2 = document.getElementById("cad-spec-pa2");
+      var elImgPa2 = document.getElementById("cad-img-pa2");
+
+      function updateInlineCadCards() {
+        var p1Floor = CAD_DATA.pa1.floors[cadFloor];
+        var p2Floor = CAD_DATA.pa2.floors[cadFloor];
+        elTitlePa1.textContent = p1Floor.title;
+        elSpecPa1.textContent = p1Floor.spec;
+        elImgPa1.src = CAD_DATA.pa1[cadMode][cadFloor];
+        elImgPa1.alt = p1Floor.alt;
+
+        elTitlePa2.textContent = p2Floor.title;
+        elSpecPa2.textContent = p2Floor.spec;
+        elImgPa2.src = CAD_DATA.pa2[cadMode][cadFloor];
+        elImgPa2.alt = p2Floor.alt;
+
+        floorTabs.forEach(function (t) {
+          var isAct = t.getAttribute("data-cad-floor") === cadFloor;
+          t.classList.toggle("active", isAct);
+          t.setAttribute("aria-selected", isAct ? "true" : "false");
+        });
+        modeBtns.forEach(function (b) {
+          b.classList.toggle("active", b.getAttribute("data-cad-mode") === cadMode);
+        });
+      }
+
+      floorTabs.forEach(function (t) {
+        t.addEventListener("click", function () {
+          cadFloor = t.getAttribute("data-cad-floor") || "tret";
+          updateInlineCadCards();
+        });
+      });
+
+      modeBtns.forEach(function (b) {
+        b.addEventListener("click", function () {
+          cadMode = b.getAttribute("data-cad-mode") || "clean";
+          updateInlineCadCards();
+        });
+      });
+
+      /* CAD Lightbox Modal */
+      var lbRoot = document.getElementById("cad-lightbox");
+      var lbTitle = document.getElementById("cad-lb-title");
+      var lbSwapBtn = document.getElementById("cad-lb-swap-plan");
+      var lbCloseBtn = document.getElementById("cad-lb-close");
+      var lbStage = document.getElementById("cad-lb-stage");
+      var lbPaper = document.getElementById("cad-lb-paper");
+      var lbImg = document.getElementById("cad-lb-img");
+      var lbZoomOut = document.getElementById("cad-zoom-out");
+      var lbZoomReset = document.getElementById("cad-zoom-reset");
+      var lbZoomIn = document.getElementById("cad-zoom-in");
+      var lbZoomLabel = document.getElementById("cad-lb-zoom-label");
+      var lbFloorPills = Array.prototype.slice.call(document.querySelectorAll("[data-lb-floor]"));
+      var lbModePills = Array.prototype.slice.call(document.querySelectorAll("[data-lb-mode]"));
+
+      var lbPlan = "pa1";
+      var lbZoom = 1;
+
+      function applyLightboxZoom() {
+        var stageW = Math.max(240, lbStage.clientWidth - 28);
+        var stageH = Math.max(160, lbStage.clientHeight - 28);
+        var aspect = (lbImg.naturalWidth && lbImg.naturalHeight) ? (lbImg.naturalWidth / lbImg.naturalHeight) : (5220 / 1660);
+        var fitW = Math.min(stageW, stageH * aspect);
+        var targetW = Math.max(200, Math.round(fitW * lbZoom));
+        lbImg.style.width = targetW + "px";
+        lbZoomLabel.textContent = Math.round(lbZoom * 100) + "%";
+      }
+
+      function setLightboxZoom(nextZoom, resetScroll) {
+        lbZoom = Math.min(4.5, Math.max(1, nextZoom));
+        applyLightboxZoom();
+        if (resetScroll || lbZoom <= 1.01) {
+          lbStage.scrollLeft = 0;
+          lbStage.scrollTop = 0;
+        }
+      }
+
+      function renderLightboxContent() {
+        var meta = CAD_DATA[lbPlan].floors[cadFloor];
+        var nextSrc = CAD_DATA[lbPlan][cadMode][cadFloor];
+        var otherLabel = lbPlan === "pa1" ? "PA2" : "PA1";
+        lbTitle.textContent = meta.title + (cadMode === "cam" ? " · Kèm góc máy" : " · CAD sạch");
+        lbSwapBtn.textContent = "⇄ Đổi sang " + otherLabel + " (cùng tầng)";
+        if (lbImg.getAttribute("src") !== nextSrc) {
+          lbImg.setAttribute("src", nextSrc);
+        }
+        lbImg.setAttribute("alt", meta.alt);
+        lbFloorPills.forEach(function (p) {
+          p.classList.toggle("active", p.getAttribute("data-lb-floor") === cadFloor);
+        });
+        lbModePills.forEach(function (p) {
+          p.classList.toggle("active", p.getAttribute("data-lb-mode") === cadMode);
+        });
+        applyLightboxZoom();
+      }
+
+      function openCadLightbox(planKey) {
+        lbPlan = planKey === "pa2" ? "pa2" : "pa1";
+        lbZoom = 1;
+        lbRoot.classList.remove("is-hidden");
+        document.body.style.overflow = "hidden";
+        renderLightboxContent();
+        window.requestAnimationFrame(function () {
+          setLightboxZoom(1, true);
+        });
+      }
+
+      function closeCadLightbox() {
+        lbRoot.classList.add("is-hidden");
+        document.body.style.overflow = "";
+      }
+
+      lbImg.addEventListener("load", applyLightboxZoom);
+
+      Array.prototype.slice.call(document.querySelectorAll("[data-cad-open]")).forEach(function (el) {
+        el.addEventListener("click", function () {
+          openCadLightbox(el.getAttribute("data-cad-open"));
+        });
+      });
+
+      lbCloseBtn.addEventListener("click", closeCadLightbox);
+      lbSwapBtn.addEventListener("click", function () {
+        lbPlan = lbPlan === "pa1" ? "pa2" : "pa1";
+        renderLightboxContent();
+      });
+
+      lbFloorPills.forEach(function (p) {
+        p.addEventListener("click", function () {
+          cadFloor = p.getAttribute("data-lb-floor") || "tret";
+          updateInlineCadCards();
+          renderLightboxContent();
+        });
+      });
+
+      lbModePills.forEach(function (p) {
+        p.addEventListener("click", function () {
+          cadMode = p.getAttribute("data-lb-mode") || "clean";
+          updateInlineCadCards();
+          renderLightboxContent();
+        });
+      });
+
+      lbZoomIn.addEventListener("click", function () {
+        setLightboxZoom(lbZoom + 0.5, false);
+      });
+      lbZoomOut.addEventListener("click", function () {
+        setLightboxZoom(lbZoom - 0.5, false);
+      });
+      lbZoomReset.addEventListener("click", function () {
+        setLightboxZoom(1, true);
+      });
+
+      lbPaper.addEventListener("dblclick", function () {
+        setLightboxZoom(lbZoom > 1.25 ? 1 : 2.5, lbZoom > 1.25);
+      });
+
+      var lastTapTs = 0;
+      lbPaper.addEventListener("touchend", function (ev) {
+        var now = Date.now();
+        if (now - lastTapTs < 300) {
+          ev.preventDefault();
+          setLightboxZoom(lbZoom > 1.25 ? 1 : 2.5, lbZoom > 1.25);
+          lastTapTs = 0;
+        } else {
+          lastTapTs = now;
+        }
+      }, { passive: false });
+
+      /* Desktop mouse drag-to-pan */
+      var isDragging = false;
+      var startX = 0;
+      var startY = 0;
+      var scrollStartX = 0;
+      var scrollStartY = 0;
+
+      lbStage.addEventListener("mousedown", function (ev) {
+        if (lbZoom <= 1.01 || ev.button !== 0) {
+          return;
+        }
+        isDragging = true;
+        startX = ev.clientX;
+        startY = ev.clientY;
+        scrollStartX = lbStage.scrollLeft;
+        scrollStartY = lbStage.scrollTop;
+        lbStage.classList.add("dragging");
+      });
+
+      window.addEventListener("mousemove", function (ev) {
+        if (!isDragging) {
+          return;
+        }
+        lbStage.scrollLeft = scrollStartX - (ev.clientX - startX);
+        lbStage.scrollTop = scrollStartY - (ev.clientY - startY);
+      });
+
+      window.addEventListener("mouseup", function () {
+        if (isDragging) {
+          isDragging = false;
+          lbStage.classList.remove("dragging");
+        }
+      });
+
+      window.addEventListener("keydown", function (ev) {
+        if (lbRoot.classList.contains("is-hidden")) {
+          return;
+        }
+        if (ev.key === "Escape") {
+          closeCadLightbox();
+        } else if (ev.key === "+" || ev.key === "=") {
+          setLightboxZoom(lbZoom + 0.5, false);
+        } else if (ev.key === "-") {
+          setLightboxZoom(lbZoom - 0.5, false);
+        }
+      });
+
+      window.addEventListener("resize", function () {
+        if (!lbRoot.classList.contains("is-hidden")) {
+          applyLightboxZoom();
+        }
       });
     })();
   </script>

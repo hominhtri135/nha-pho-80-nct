@@ -38,13 +38,13 @@ nha-pho-80-nct/
 ├── validate_data.py                         # Script kiểm định toán học tự động (Python 3 chuẩn)
 ├── docs/                                    # Gói web tĩnh nhẹ cho GitHub Pages (WebP tối ưu di động)
 │   ├── .nojekyll
-│   ├── index.html                           # Trang cổng xem chung duy nhất (chọn PA1, PA2 & so sánh nhanh)
-│   ├── assets/                              # WebP 25 ảnh gốc, 25 thẻ 3200px, 3 bản đồ CAD PA1
+│   ├── index.html                           # Cổng xem chung: chọn PA1/PA2, xem bản vẽ kỹ thuật CAD 2 phương án & so sánh nhanh
+│   ├── assets/                              # WebP 25 ảnh gốc, 25 thẻ 3200px, 3 bản đồ camera, 3 mặt bằng CAD sạch (plans/*.webp) & HSTK_CO_SO_80_NCT.pdf
 │   ├── phuong-an-1/                         # Lookbook di động 25/25 góc PA1 (dùng chung ../assets/)
 │   │   └── index.html
 │   └── phuong-an-2/                         # Lookbook di động 21/21 góc PA2 (bản dựng nhanh chờ QA/QC)
 │       ├── index.html
-│       └── assets/{raw,annotated,maps}/*.webp
+│       └── assets/{raw,annotated,maps,plans}/*.webp
 ├── phuong-an-1/                             # Dữ liệu & bộ ảnh đầy đủ Phương án 1 (nhà 15,0m — Gian Thờ Lầu 1)
 │   ├── PA1_TRINH_CHIEU_CHU_NHA.html         # Trình chiếu ngoại tuyến dùng ảnh PNG full-res
 │   ├── 00_TONG_QUAN_CHO_CHU_NHA.md          # Diễn giải tiếng Việt 3 phần (Cố định CAD / Tùy chỉnh / Thiếu sót)
