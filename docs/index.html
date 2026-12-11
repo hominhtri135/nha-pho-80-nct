@@ -1975,17 +1975,29 @@
       toastTimer = setTimeout(() => lbToast.classList.remove('show'), 1800);
     }
 
-    function updateLightboxContent() {
+    const preloadedCadUrls = new Set();
+    function preloadCadUrl(url) {
+      if (!url || preloadedCadUrls.has(url)) return;
+      preloadedCadUrls.add(url);
+      const im = new Image();
+      im.src = url;
+    }
+
+    function updateLightboxContent(preserveView = false) {
       const slide = CAD_SLIDES[lbActiveIdx] || CAD_SLIDES[0];
       if (cadFloor !== slide.floor) {
         cadFloor = slide.floor;
         updateInlineCadCards();
       }
       const meta = CAD_DATA[slide.plan].floors[slide.floor];
-      const otherLabel = slide.plan === 'pa1' ? 'PA2' : 'PA1';
+      const otherPlan = slide.plan === 'pa1' ? 'pa2' : 'pa1';
+      const otherLabel = otherPlan === 'pa2' ? 'PA2' : 'PA1';
+      const otherMode = cadMode === 'clean' ? 'cam' : 'clean';
       lbImg.classList.add('is-cad');
       lbImg.src = CAD_DATA[slide.plan][cadMode][slide.floor];
       lbImg.alt = meta.alt;
+      preloadCadUrl(CAD_DATA[otherPlan][cadMode][slide.floor]);
+      preloadCadUrl(CAD_DATA[slide.plan][otherMode][slide.floor]);
       lbCounter.textContent = `${lbActiveIdx + 1}/${CAD_SLIDES.length}`;
       lbTitle.textContent = meta.title + (cadMode === 'cam' ? ' · Kèm vị trí góc nhìn' : ' · Bản vẽ gốc');
       lbOrient.textContent = CAD_DATA[slide.plan].badge + '  ·  ' + (cadMode === 'cam' ? 'Kèm ký hiệu vị trí góc nhìn' : 'Bản vẽ kích thước gốc');
@@ -1998,7 +2010,11 @@
       lbBtnSwap.textContent = `⇄ ${otherLabel}`;
       lbBtnMode.textContent = cadMode === 'clean' ? 'Vị trí góc nhìn' : 'Bản vẽ gốc';
       lbBtnMode.classList.toggle('active', cadMode === 'cam');
-      resetZoom(false);
+      if (preserveView) {
+        recomputeLightboxLayout();
+      } else {
+        resetZoom(false);
+      }
     }
 
     function openCadLightbox(planKey) {
@@ -2008,7 +2024,7 @@
       lbEl.classList.remove('is-static');
       setLbInfoOpen(false);
       setHudHidden(false);
-      updateLightboxContent();
+      updateLightboxContent(false);
       lbEl.classList.add('open');
       document.body.style.overflow = 'hidden';
       showLbToast();
@@ -2044,7 +2060,7 @@
       const nextIdx = CAD_SLIDES.findIndex(s => s.plan === nextPlan && s.floor === cur.floor);
       if (nextIdx >= 0) {
         lbActiveIdx = nextIdx;
-        updateLightboxContent();
+        updateLightboxContent(true);
       }
     }
 
@@ -2052,13 +2068,15 @@
       if (lbStaticMode) return;
       cadMode = cadMode === 'clean' ? 'cam' : 'clean';
       updateInlineCadCards();
-      updateLightboxContent();
+      updateLightboxContent(true);
     }
 
     function stepLightbox(delta) {
       if (lbStaticMode) return;
+      const prevFloor = (CAD_SLIDES[lbActiveIdx] || CAD_SLIDES[0]).floor;
       lbActiveIdx = (lbActiveIdx + delta + CAD_SLIDES.length) % CAD_SLIDES.length;
-      updateLightboxContent();
+      const nextFloor = CAD_SLIDES[lbActiveIdx].floor;
+      updateLightboxContent(nextFloor === prevFloor);
     }
 
     function closeLightbox() {
