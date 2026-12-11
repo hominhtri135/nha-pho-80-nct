@@ -32,25 +32,25 @@
   "surrounding_context_by_cad_axis": {
     "AXIS_A_SOUTH": {
       "neighbor_id": "RED_HOUSE_AXIS_A",
-      "description": "Existing 2-story reddish/terracotta house (nha mau do) with red vertical slatted metal fence/gate, pink-red bougainvillea climbing the front gate pier, and 2F open front terrace under light corrugated metal awning.",
+      "description": "Existing 2-story reddish/terracotta house (82 Nguyen Chi Thanh / nha mau do) with red vertical slatted metal fence and gate, distinctive vertical terracotta gate pier with 4 circular cutouts on its north edge, pink-red bougainvillea climbing the front gate pier, and 2F open front terrace under light corrugated metal awning.",
       "provenance": {
         "tag": "SITE_PHOTO_FACT",
-        "source_ref": "references/site_streetview_80nct.jpg"
+        "source_ref": "references/site_sv_80nct_front_wsw.jpg"
       }
     },
     "AXIS_B_NORTH": {
       "neighbor_id": "GREEN_HOUSE_AXIS_B",
-      "description": "Existing 2-story pale-green / yellow-green townhouse with solid blind plaster side wall, white/light-grey perforated sliding metal gate, and dense green vine canopy overhead.",
+      "description": "Existing 2-story pale-green / yellow-green townhouse (78 Nguyen Chi Thanh) with solid blind plaster side wall, white/light-grey perforated sliding metal gate, and dense green vine canopy overhead.",
       "provenance": {
         "tag": "SITE_PHOTO_FACT",
-        "source_ref": "references/site_streetview_80nct.jpg"
+        "source_ref": "references/site_sv_80nct_front_wsw.jpg"
       }
     },
     "FRONT_ENE": {
-      "description": "Two-lane asphalt Duong Nguyen Chi Thanh, concrete sidewalk apron, realistic overhead neighborhood utility wires, greenery across road.",
+      "description": "~6.5m wide weathered light-grey two-lane asphalt Duong Nguyen Chi Thanh meeting a flush raw poured-concrete shoulder/apron (~2.0m deep with thin flat drainage seam — NO raised granite urban sidewalk curb, NO red-brick sidewalk on left). Overhead dark neighborhood utility cables and concrete poles on the East side. Directly across the road (looking East-Northeast): open low-fenced sandy setback/concrete side alley beside a white 2-story modern house with 5 vertical upper parapet slots, pale-blue/white house with silver metal gate, cream 2.5-story house behind left, and tall dark-green broadleaf trees on the SE side — NEVER mirrored red/green houses across the street.",
       "provenance": {
         "tag": "SITE_PHOTO_FACT",
-        "source_ref": "references/site_streetview_80nct.jpg"
+        "source_ref": "references/site_sv_80nct_opposite_ene.jpg"
       }
     },
     "REAR_WSW": {
@@ -59,6 +59,42 @@
         "tag": "SITE_PHOTO_FACT",
         "source_ref": "references/site_satellite_80nct.jpg"
       }
+    }
+  },
+  "streetview_panorama_refs": {
+    "captured_via": "chrome-devtools MCP Google Street View (March 2025 imagery)",
+    "panoids": [
+      {
+        "panoid": "8YvA9Z7-bOQB61ImGQGRsg",
+        "lat": 15.1235708,
+        "lon": 108.7783687,
+        "url": "https://maps.app.goo.gl/BKP2daWXtSZFeU277",
+        "provenance": {
+          "tag": "SITE_PHOTO_FACT",
+          "source_ref": "references/site_sv_80nct_front_wsw.jpg"
+        }
+      },
+      {
+        "panoid": "P9DsklSFwximUWuRt82I6g",
+        "lat": 15.1234823,
+        "lon": 108.7783898,
+        "url": "https://maps.app.goo.gl/BKP2daWXtSZFeU277",
+        "provenance": {
+          "tag": "SITE_PHOTO_FACT",
+          "source_ref": "references/site_sv_82nct_opposite_alley.jpg"
+        }
+      }
+    ],
+    "reference_images": [
+      "references/site_sv_80nct_front_wsw.jpg",
+      "references/site_sv_80nct_opposite_ene.jpg",
+      "references/site_sv_82nct_opposite_alley.jpg",
+      "references/site_sv_80nct_road_north.jpg",
+      "references/site_sv_80nct_road_south.jpg"
+    ],
+    "provenance": {
+      "tag": "SITE_PHOTO_FACT",
+      "source_ref": "references/site_sv_80nct_front_wsw.jpg"
     }
   },
   "front_tree_reconciliation": {

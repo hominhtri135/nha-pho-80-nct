@@ -1,0 +1,420 @@
+{
+  "schema_version": "1.0.0",
+  "option_id": "PA2",
+  "status": "FAST_DRAFT_21_OF_21_PENDING_QA_QC",
+  "generation_engine": "antigravity_image_generator_direct",
+  "qa_qc_policy": "Fast-track direct generation without QA/QC gate per homeowner preview request; comprehensive CAD & cross-shot QA/QC deferred to next pass.",
+  "summary_counts": {
+    "total_shots": 21,
+    "official_manifest_shots": 19,
+    "bonus_cutaways": 2,
+    "tret_shots": 7,
+    "lau_1_shots": 7,
+    "tang_mai_shots": 5,
+    "docs_bundle_raw_webp": 21,
+    "docs_bundle_annotated_webp": 21,
+    "docs_bundle_maps_webp": 3,
+    "docs_bundle_total_mb": 31.64
+  },
+  "shots": [
+    {
+      "index": 1,
+      "shot_id": "PA2-S01-TRET-EXT-STREET",
+      "floor_id": "tret",
+      "is_bonus": false,
+      "generation_wave": "wave_0_anchor",
+      "raw_file": "renders/raw/PA2-S01-TRET-EXT-STREET.png",
+      "raw_size_px": [
+        1248,
+        832
+      ],
+      "annotated_file": "renders/annotated/01_PA2-S01-TRET-EXT-STREET.png",
+      "annotated_size_px": [
+        3200,
+        3335
+      ],
+      "verdict": "FAST_DRAFT_UNAUDITED",
+      "qa_qc_status": "PENDING_FOLLOWUP_REVIEW"
+    },
+    {
+      "index": 2,
+      "shot_id": "PA2-S07-TRET-SAN-TRUOC-YARD",
+      "floor_id": "tret",
+      "is_bonus": false,
+      "generation_wave": "wave_1_tret",
+      "raw_file": "renders/raw/PA2-S07-TRET-SAN-TRUOC-YARD.png",
+      "raw_size_px": [
+        1248,
+        832
+      ],
+      "annotated_file": "renders/annotated/02_PA2-S07-TRET-SAN-TRUOC-YARD.png",
+      "annotated_size_px": [
+        3200,
+        3335
+      ],
+      "verdict": "FAST_DRAFT_UNAUDITED",
+      "qa_qc_status": "PENDING_FOLLOWUP_REVIEW"
+    },
+    {
+      "index": 3,
+      "shot_id": "PA2-S02-TRET-ANCHOR-LIVING-KITCHEN",
+      "floor_id": "tret",
+      "is_bonus": false,
+      "generation_wave": "wave_0_anchor",
+      "raw_file": "renders/raw/PA2-S02-TRET-ANCHOR-LIVING-KITCHEN.png",
+      "raw_size_px": [
+        1248,
+        832
+      ],
+      "annotated_file": "renders/annotated/03_PA2-S02-TRET-ANCHOR-LIVING-KITCHEN.png",
+      "annotated_size_px": [
+        3200,
+        3335
+      ],
+      "verdict": "FAST_DRAFT_UNAUDITED",
+      "qa_qc_status": "PENDING_FOLLOWUP_REVIEW"
+    },
+    {
+      "index": 4,
+      "shot_id": "PA2-S03-TRET-REVERSE-LIVING-HIEN",
+      "floor_id": "tret",
+      "is_bonus": false,
+      "generation_wave": "wave_1_tret",
+      "raw_file": "renders/raw/PA2-S03-TRET-REVERSE-LIVING-HIEN.png",
+      "raw_size_px": [
+        1248,
+        832
+      ],
+      "annotated_file": "renders/annotated/04_PA2-S03-TRET-REVERSE-LIVING-HIEN.png",
+      "annotated_size_px": [
+        3200,
+        3335
+      ],
+      "verdict": "FAST_DRAFT_UNAUDITED",
+      "qa_qc_status": "PENDING_FOLLOWUP_REVIEW"
+    },
+    {
+      "index": 5,
+      "shot_id": "PA2-S04-TRET-KITCHEN-STAIR-VOID",
+      "floor_id": "tret",
+      "is_bonus": false,
+      "generation_wave": "wave_1_tret",
+      "raw_file": "renders/raw/PA2-S04-TRET-KITCHEN-STAIR-VOID.png",
+      "raw_size_px": [
+        1248,
+        832
+      ],
+      "annotated_file": "renders/annotated/05_PA2-S04-TRET-KITCHEN-STAIR-VOID.png",
+      "annotated_size_px": [
+        3200,
+        3335
+      ],
+      "verdict": "FAST_DRAFT_UNAUDITED",
+      "qa_qc_status": "PENDING_FOLLOWUP_REVIEW"
+    },
+    {
+      "index": 6,
+      "shot_id": "PA2-S05-TRET-PN1-BEDROOM",
+      "floor_id": "tret",
+      "is_bonus": false,
+      "generation_wave": "wave_1_tret",
+      "raw_file": "renders/raw/PA2-S05-TRET-PN1-BEDROOM.png",
+      "raw_size_px": [
+        1248,
+        832
+      ],
+      "annotated_file": "renders/annotated/06_PA2-S05-TRET-PN1-BEDROOM.png",
+      "annotated_size_px": [
+        3200,
+        3335
+      ],
+      "verdict": "FAST_DRAFT_UNAUDITED",
+      "qa_qc_status": "PENDING_FOLLOWUP_REVIEW"
+    },
+    {
+      "index": 7,
+      "shot_id": "PA2-S06-TRET-SAN-SAU-WC1",
+      "floor_id": "tret",
+      "is_bonus": false,
+      "generation_wave": "wave_0_anchor",
+      "raw_file": "renders/raw/PA2-S06-TRET-SAN-SAU-WC1.png",
+      "raw_size_px": [
+        1248,
+        832
+      ],
+      "annotated_file": "renders/annotated/07_PA2-S06-TRET-SAN-SAU-WC1.png",
+      "annotated_size_px": [
+        3200,
+        3335
+      ],
+      "verdict": "FAST_DRAFT_UNAUDITED",
+      "qa_qc_status": "PENDING_FOLLOWUP_REVIEW"
+    },
+    {
+      "index": 8,
+      "shot_id": "PA2-B01-CUTAWAY-TRET",
+      "floor_id": "tret",
+      "is_bonus": true,
+      "generation_wave": "wave_2_bonus_cutaway",
+      "raw_file": "renders/raw/PA2-B01-CUTAWAY-TRET.png",
+      "raw_size_px": [
+        1248,
+        832
+      ],
+      "annotated_file": "renders/annotated/08_PA2-B01-CUTAWAY-TRET.png",
+      "annotated_size_px": [
+        3200,
+        3335
+      ],
+      "verdict": "FAST_DRAFT_UNAUDITED",
+      "qa_qc_status": "PENDING_FOLLOWUP_REVIEW"
+    },
+    {
+      "index": 9,
+      "shot_id": "PA2-S08-LAU1-ANCHOR-HALL-STAIR",
+      "floor_id": "lau_1",
+      "is_bonus": false,
+      "generation_wave": "wave_0_anchor",
+      "raw_file": "renders/raw/PA2-S08-LAU1-ANCHOR-HALL-STAIR.png",
+      "raw_size_px": [
+        1248,
+        832
+      ],
+      "annotated_file": "renders/annotated/09_PA2-S08-LAU1-ANCHOR-HALL-STAIR.png",
+      "annotated_size_px": [
+        3200,
+        3335
+      ],
+      "verdict": "FAST_DRAFT_UNAUDITED",
+      "qa_qc_status": "PENDING_FOLLOWUP_REVIEW"
+    },
+    {
+      "index": 10,
+      "shot_id": "PA2-S09-LAU1-REVERSE-HALL-STAIR",
+      "floor_id": "lau_1",
+      "is_bonus": false,
+      "generation_wave": "wave_1_lau1",
+      "raw_file": "renders/raw/PA2-S09-LAU1-REVERSE-HALL-STAIR.png",
+      "raw_size_px": [
+        1248,
+        832
+      ],
+      "annotated_file": "renders/annotated/10_PA2-S09-LAU1-REVERSE-HALL-STAIR.png",
+      "annotated_size_px": [
+        3200,
+        3335
+      ],
+      "verdict": "FAST_DRAFT_UNAUDITED",
+      "qa_qc_status": "PENDING_FOLLOWUP_REVIEW"
+    },
+    {
+      "index": 11,
+      "shot_id": "PA2-S12-LAU1-GIAT-SAY-VOID",
+      "floor_id": "lau_1",
+      "is_bonus": false,
+      "generation_wave": "wave_1_lau1",
+      "raw_file": "renders/raw/PA2-S12-LAU1-GIAT-SAY-VOID.png",
+      "raw_size_px": [
+        1248,
+        832
+      ],
+      "annotated_file": "renders/annotated/11_PA2-S12-LAU1-GIAT-SAY-VOID.png",
+      "annotated_size_px": [
+        3200,
+        3335
+      ],
+      "verdict": "FAST_DRAFT_UNAUDITED",
+      "qa_qc_status": "PENDING_FOLLOWUP_REVIEW"
+    },
+    {
+      "index": 12,
+      "shot_id": "PA2-S11-LAU1-WC2-BATH",
+      "floor_id": "lau_1",
+      "is_bonus": false,
+      "generation_wave": "wave_0_anchor",
+      "raw_file": "renders/raw/PA2-S11-LAU1-WC2-BATH.png",
+      "raw_size_px": [
+        1248,
+        832
+      ],
+      "annotated_file": "renders/annotated/12_PA2-S11-LAU1-WC2-BATH.png",
+      "annotated_size_px": [
+        3200,
+        3335
+      ],
+      "verdict": "FAST_DRAFT_UNAUDITED",
+      "qa_qc_status": "PENDING_FOLLOWUP_REVIEW"
+    },
+    {
+      "index": 13,
+      "shot_id": "PA2-S10-LAU1-PN2-REAR-SUITE",
+      "floor_id": "lau_1",
+      "is_bonus": false,
+      "generation_wave": "wave_2_lau1",
+      "raw_file": "renders/raw/PA2-S10-LAU1-PN2-REAR-SUITE.png",
+      "raw_size_px": [
+        1248,
+        832
+      ],
+      "annotated_file": "renders/annotated/13_PA2-S10-LAU1-PN2-REAR-SUITE.png",
+      "annotated_size_px": [
+        3200,
+        3335
+      ],
+      "verdict": "FAST_DRAFT_UNAUDITED",
+      "qa_qc_status": "PENDING_FOLLOWUP_REVIEW"
+    },
+    {
+      "index": 14,
+      "shot_id": "PA2-S13-LAU1-PN3-FRONT-SUITE",
+      "floor_id": "lau_1",
+      "is_bonus": false,
+      "generation_wave": "wave_1_lau1",
+      "raw_file": "renders/raw/PA2-S13-LAU1-PN3-FRONT-SUITE.png",
+      "raw_size_px": [
+        1248,
+        832
+      ],
+      "annotated_file": "renders/annotated/14_PA2-S13-LAU1-PN3-FRONT-SUITE.png",
+      "annotated_size_px": [
+        3200,
+        3335
+      ],
+      "verdict": "FAST_DRAFT_UNAUDITED",
+      "qa_qc_status": "PENDING_FOLLOWUP_REVIEW"
+    },
+    {
+      "index": 15,
+      "shot_id": "PA2-S14-LAU1-BCONG-STREET",
+      "floor_id": "lau_1",
+      "is_bonus": false,
+      "generation_wave": "wave_1_lau1",
+      "raw_file": "renders/raw/PA2-S14-LAU1-BCONG-STREET.png",
+      "raw_size_px": [
+        1248,
+        832
+      ],
+      "annotated_file": "renders/annotated/15_PA2-S14-LAU1-BCONG-STREET.png",
+      "annotated_size_px": [
+        3200,
+        3335
+      ],
+      "verdict": "FAST_DRAFT_UNAUDITED",
+      "qa_qc_status": "PENDING_FOLLOWUP_REVIEW"
+    },
+    {
+      "index": 16,
+      "shot_id": "PA2-B02-CUTAWAY-LAU1",
+      "floor_id": "lau_1",
+      "is_bonus": true,
+      "generation_wave": "wave_2_bonus_cutaway",
+      "raw_file": "renders/raw/PA2-B02-CUTAWAY-LAU1.png",
+      "raw_size_px": [
+        1248,
+        832
+      ],
+      "annotated_file": "renders/annotated/16_PA2-B02-CUTAWAY-LAU1.png",
+      "annotated_size_px": [
+        3200,
+        3335
+      ],
+      "verdict": "FAST_DRAFT_UNAUDITED",
+      "qa_qc_status": "PENDING_FOLLOWUP_REVIEW"
+    },
+    {
+      "index": 17,
+      "shot_id": "PA2-S15-MAI-ANCHOR-OBLIQUE-FRONT",
+      "floor_id": "tang_mai",
+      "is_bonus": false,
+      "generation_wave": "wave_0_anchor",
+      "raw_file": "renders/raw/PA2-S15-MAI-ANCHOR-OBLIQUE-FRONT.png",
+      "raw_size_px": [
+        1248,
+        832
+      ],
+      "annotated_file": "renders/annotated/17_PA2-S15-MAI-ANCHOR-OBLIQUE-FRONT.png",
+      "annotated_size_px": [
+        3200,
+        3335
+      ],
+      "verdict": "FAST_DRAFT_UNAUDITED",
+      "qa_qc_status": "PENDING_FOLLOWUP_REVIEW"
+    },
+    {
+      "index": 18,
+      "shot_id": "PA2-S16-MAI-ROOF-DECK-WEST",
+      "floor_id": "tang_mai",
+      "is_bonus": false,
+      "generation_wave": "wave_1_tang_mai",
+      "raw_file": "renders/raw/PA2-S16-MAI-ROOF-DECK-WEST.png",
+      "raw_size_px": [
+        1248,
+        832
+      ],
+      "annotated_file": "renders/annotated/18_PA2-S16-MAI-ROOF-DECK-WEST.png",
+      "annotated_size_px": [
+        3200,
+        3335
+      ],
+      "verdict": "FAST_DRAFT_UNAUDITED",
+      "qa_qc_status": "PENDING_FOLLOWUP_REVIEW"
+    },
+    {
+      "index": 19,
+      "shot_id": "PA2-S17-MAI-ROOF-MEP-EAST",
+      "floor_id": "tang_mai",
+      "is_bonus": false,
+      "generation_wave": "wave_1_tang_mai",
+      "raw_file": "renders/raw/PA2-S17-MAI-ROOF-MEP-EAST.png",
+      "raw_size_px": [
+        1248,
+        832
+      ],
+      "annotated_file": "renders/annotated/19_PA2-S17-MAI-ROOF-MEP-EAST.png",
+      "annotated_size_px": [
+        3200,
+        3335
+      ],
+      "verdict": "FAST_DRAFT_UNAUDITED",
+      "qa_qc_status": "PENDING_FOLLOWUP_REVIEW"
+    },
+    {
+      "index": 20,
+      "shot_id": "PA2-S18-MAI-NORTH-SKYLIGHT-DETAIL",
+      "floor_id": "tang_mai",
+      "is_bonus": false,
+      "generation_wave": "wave_2_tang_mai",
+      "raw_file": "renders/raw/PA2-S18-MAI-NORTH-SKYLIGHT-DETAIL.png",
+      "raw_size_px": [
+        1248,
+        832
+      ],
+      "annotated_file": "renders/annotated/20_PA2-S18-MAI-NORTH-SKYLIGHT-DETAIL.png",
+      "annotated_size_px": [
+        3200,
+        3335
+      ],
+      "verdict": "FAST_DRAFT_UNAUDITED",
+      "qa_qc_status": "PENDING_FOLLOWUP_REVIEW"
+    },
+    {
+      "index": 21,
+      "shot_id": "PA2-S19-MAI-REAR-OBLIQUE-AERIAL",
+      "floor_id": "tang_mai",
+      "is_bonus": false,
+      "generation_wave": "wave_1_tang_mai",
+      "raw_file": "renders/raw/PA2-S19-MAI-REAR-OBLIQUE-AERIAL.png",
+      "raw_size_px": [
+        1248,
+        832
+      ],
+      "annotated_file": "renders/annotated/21_PA2-S19-MAI-REAR-OBLIQUE-AERIAL.png",
+      "annotated_size_px": [
+        3200,
+        3335
+      ],
+      "verdict": "FAST_DRAFT_UNAUDITED",
+      "qa_qc_status": "PENDING_FOLLOWUP_REVIEW"
+    }
+  ]
+}

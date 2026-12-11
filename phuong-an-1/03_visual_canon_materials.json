@@ -31,21 +31,60 @@
       "pergola_clear_underside_height_mm": 2600
     },
     "doors_above_local_floor_mm": {
-      "main_4_panel_folding_door_tret": {"sill_rel_mm": 0, "lintel_rel_mm": 2800},
-      "balcony_4_panel_folding_door_lau_1": {"sill_rel_mm": 0, "lintel_rel_mm": 2600},
-      "san_sau_french_double_door": {"sill_rel_mm": 0, "lintel_rel_mm": 2400},
-      "bedroom_or_corridor_single_door": {"sill_rel_mm": 0, "lintel_rel_mm": 2200},
-      "wc_single_door": {"sill_rel_mm": 0, "lintel_rel_mm": 2100},
-      "kho_under_stair_door_pa2": {"sill_rel_mm": 0, "lintel_rel_mm": 1950},
-      "front_4_panel_folding_gate": {"sill_rel_mm": 0, "lintel_rel_mm": 2200}
+      "main_4_panel_folding_door_tret": {
+        "sill_rel_mm": 0,
+        "lintel_rel_mm": 2800
+      },
+      "balcony_4_panel_folding_door_lau_1": {
+        "sill_rel_mm": 0,
+        "lintel_rel_mm": 2600
+      },
+      "san_sau_french_double_door": {
+        "sill_rel_mm": 0,
+        "lintel_rel_mm": 2400
+      },
+      "bedroom_or_corridor_single_door": {
+        "sill_rel_mm": 0,
+        "lintel_rel_mm": 2200
+      },
+      "wc_single_door": {
+        "sill_rel_mm": 0,
+        "lintel_rel_mm": 2100
+      },
+      "kho_under_stair_door_pa2": {
+        "sill_rel_mm": 0,
+        "lintel_rel_mm": 1950
+      },
+      "front_4_panel_folding_gate": {
+        "sill_rel_mm": 0,
+        "lintel_rel_mm": 2200
+      }
     },
     "windows_above_local_floor_mm": {
-      "san_sau_sidelight_windows": {"sill_rel_mm": 900, "lintel_rel_mm": 2400},
-      "lightwell_bedroom_window": {"sill_rel_mm": 900, "lintel_rel_mm": 2200},
-      "lightwell_wc_high_privacy_window": {"sill_rel_mm": 1650, "lintel_rel_mm": 2200},
-      "stair_landing_window_pa1": {"sill_rel_mm": 1000, "lintel_rel_mm": 2400},
-      "interior_hallway_sliding_window_pa1_pn3": {"sill_rel_mm": 1000, "lintel_rel_mm": 2200},
-      "lau_1_rear_pn2_windows_pa2": {"sill_rel_mm": 800, "lintel_rel_mm": 2400}
+      "san_sau_sidelight_windows": {
+        "sill_rel_mm": 900,
+        "lintel_rel_mm": 2400
+      },
+      "lightwell_bedroom_window": {
+        "sill_rel_mm": 900,
+        "lintel_rel_mm": 2200
+      },
+      "lightwell_wc_high_privacy_window": {
+        "sill_rel_mm": 1650,
+        "lintel_rel_mm": 2200
+      },
+      "stair_landing_window_pa1": {
+        "sill_rel_mm": 1000,
+        "lintel_rel_mm": 2400
+      },
+      "interior_hallway_sliding_window_pa1_pn3": {
+        "sill_rel_mm": 1000,
+        "lintel_rel_mm": 2200
+      },
+      "lau_1_rear_pn2_windows_pa2": {
+        "sill_rel_mm": 800,
+        "lintel_rel_mm": 2400
+      }
     }
   },
   "lighting_and_atmosphere": {
@@ -71,9 +110,15 @@
     "provenance": "VISUAL_CANON_LOCK",
     "render_style": "Clean photorealistic contemporary Vietnamese residential architectural photography, natural daylight editorial aesthetic (NOT glossy CGI, NOT ultra-luxury showroom).",
     "aspect_ratio": "3:2",
-    "sensor_size_mm": [36.0, 24.0],
+    "sensor_size_mm": [
+      36.0,
+      24.0
+    ],
     "minimum_lens_mm_equiv": 24,
-    "recommended_lens_range_mm": [24, 35],
+    "recommended_lens_range_mm": [
+      24,
+      35
+    ],
     "lens_fov_formula": "hfov_deg = 2 * atan(18.0 / lens_mm_equiv), vfov_deg = 2 * atan(12.0 / lens_mm_equiv)",
     "vertical_lines_rule": "Strictly plumb vertical edges (zero keystoning, zero fisheye barrel distortion).",
     "eye_level_above_local_floor_mm": 1500,
@@ -135,8 +180,8 @@
       "descriptor": "slim matte-charcoal powder-coated aluminum frames (#2B2D30) with clear tempered glass and two-layer light sheer white + warm taupe curtains"
     },
     "front_folding_gate": {
-      "hex": "#2B2D30",
-      "descriptor": "4-panel folding matte-charcoal steel frame gate with clean vertical dark-charcoal metal slats and warm wood-tone accent infill (2200mm height)"
+      "hex": "#B88B58",
+      "descriptor": "pure-white gently arched gate portal frame with flanking matte-black wall sconces and warm vertical natural wood-slat folding gate leaves framed in slim matte-charcoal steel (2200mm height)"
     },
     "kitchen_millwork": {
       "hex": "#B88B58",
@@ -147,8 +192,8 @@
       "descriptor": "crisp white glazed ceramic toilet and lavabo (#FFFFFF), matte-black/chrome mixer faucets, frameless clear glass shower enclosure"
     },
     "facade_exterior_stucco": {
-      "hex": "#EAE6DF",
-      "descriptor": "smooth matte warm light-sand exterior stucco (#EAE6DF) with matte-charcoal aluminum trim/louvers (#2B2D30) and warm oak-tone exterior balcony soffit (#A87D50)"
+      "hex": "#F6F5F2",
+      "descriptor": "crisp smooth matte pure warm-white architectural stucco (#F6F5F2) with sculpted softly rounded arch corners, curved solid white balcony parapet with integrated lush green foliage, warm oak wood soffits (#A87D50), and warm vertical wood-slat NE corner planter box"
     },
     "roof_deck_and_skylights": {
       "hex": "#B5B3AE",
@@ -159,87 +204,161 @@
     "provenance": "VISUAL_CANON_LOCK",
     "customizable_by_homeowner": true,
     "sofa_living": {
-      "dimensions_mm": {"depth": 900, "height": 780},
+      "dimensions_mm": {
+        "depth": 900,
+        "height": 780
+      },
       "frozen_descriptor": "low-profile contemporary light warm-grey woven fabric sofa (#C8C3BA) with four neutral cream-taupe throw cushions and slim dark oak base legs"
     },
     "coffee_table": {
-      "dimensions_mm": {"diameter": 800, "height": 420},
+      "dimensions_mm": {
+        "diameter": 800,
+        "height": 420
+      },
       "frozen_descriptor": "round warm natural oak top coffee table (800mm diameter, 420mm height) on slim matte-black steel legs"
     },
     "tv_console_and_tv": {
-      "dimensions_mm": {"depth": 380, "height": 400},
+      "dimensions_mm": {
+        "depth": 380,
+        "height": 400
+      },
       "frozen_descriptor": "floating slim natural oak media shelf (400mm height) beneath a 55-inch ultra-thin matte-black framed wall-mounted LED TV"
     },
     "dining_set_6_person": {
-      "dimensions_mm": {"table_l": 1600, "table_w": 850, "table_h": 750},
+      "dimensions_mm": {
+        "table_l": 1600,
+        "table_w": 850,
+        "table_h": 750
+      },
       "frozen_descriptor": "rectangular warm natural oak dining table (1600x850x750mm) paired with six matching natural oak chairs with light warm-grey fabric seats (three on north side, three on south side)"
     },
     "bed_2000x1800": {
-      "dimensions_mm": {"length": 2050, "width": 1850, "headboard_h": 1050, "mattress_h": 520},
+      "dimensions_mm": {
+        "length": 2050,
+        "width": 1850,
+        "headboard_h": 1050,
+        "mattress_h": 520
+      },
       "frozen_descriptor": "king-size (2000x1800mm) natural warm oak platform bed with upholstered oatmeal-beige headboard, crisp white cotton sheets, neutral warm-taupe duvet, flanked by two matching oak tab nightstands with warm linen drum lamps"
     },
     "wardrobe_builtin": {
-      "dimensions_mm": {"depth": 580, "height": 2700},
+      "dimensions_mm": {
+        "depth": 580,
+        "height": 2700
+      },
       "frozen_descriptor": "built-in matte warm off-white (#F0EDE6) and natural warm oak trimmed floor-to-ceiling wardrobe with flush vertical pulls"
     },
     "study_desk_chair": {
-      "dimensions_mm": {"depth": 600, "height": 750},
+      "dimensions_mm": {
+        "depth": 600,
+        "height": 750
+      },
       "frozen_descriptor": "compact natural warm oak writing desk (750mm height) with a minimalist light-grey fabric task chair"
     },
     "altar_tu_tho": {
-      "dimensions_mm": {"width": 1270, "depth": 610, "height": 1270},
+      "dimensions_mm": {
+        "width": 1270,
+        "depth": 610,
+        "height": 1270
+      },
       "frozen_descriptor": "refined contemporary-traditional Vietnamese dark walnut-oak upright altar cabinet (1270mm height) with understated brass incense burner, twin porcelain vases, and soft warm indirect amber backlight (no excessive gold gilding)"
     },
     "laundry_giat_say": {
-      "dimensions_mm": {"width": 600, "depth": 620, "height": 850},
+      "dimensions_mm": {
+        "width": 600,
+        "depth": 620,
+        "height": 850
+      },
       "frozen_descriptor": "clean matte-white front-loading washer-dryer unit (600x620mm footprint) with dark tinted glass door"
     },
     "fridge_double_door": {
-      "dimensions_mm": {"width": 900, "depth": 700, "height": 1780},
+      "dimensions_mm": {
+        "width": 900,
+        "depth": 700,
+        "height": 1780
+      },
       "frozen_descriptor": "matte brushed-silver side-by-side double-door refrigerator (900x700x1780mm)"
     },
     "water_purifier": {
-      "dimensions_mm": {"width": 320, "depth": 400, "height": 1050},
+      "dimensions_mm": {
+        "width": 320,
+        "depth": 400,
+        "height": 1050
+      },
       "frozen_descriptor": "slim white-and-silver upright RO drinking water purifier (320x400x1050mm)"
     },
     "ceiling_fan_4blade": {
-      "dimensions_mm": {"diameter": 1320, "drop_height": 320},
+      "dimensions_mm": {
+        "diameter": 1320,
+        "drop_height": 320
+      },
       "frozen_descriptor": "4-blade modern matte-white and light-oak ceiling fan mounted flush-drop to ceiling"
     },
     "pergola_ban_tra": {
-      "dimensions_mm": {"table_diam": 900, "table_h": 730, "pergola_h": 2600},
+      "dimensions_mm": {
+        "table_diam": 900,
+        "table_h": 730,
+        "pergola_h": 2600
+      },
       "frozen_descriptor": "slim matte-charcoal powder-coated steel pergola (2600mm clear height) with clear laminated glass canopy and spaced aluminum louvers shading a round outdoor teak-and-metal tea table with four woven dark-grey armchairs"
     },
     "sedan_car": {
-      "dimensions_mm": {"length": 4500, "width": 1800, "height": 1500},
-      "frozen_descriptor": "neutral metallic-silver 5-seat compact sedan (4500x1800x1500mm) parked facing west (-X, nose toward Hien) in the Axis A front yard lane"
+      "dimensions_mm": {
+        "length": 4800,
+        "width": 1850,
+        "height": 1460
+      },
+      "frozen_descriptor": "sleek metallic obsidian-black luxury executive sedan (4800x1850x1460mm, modern Mercedes-Benz E-Class / Lexus ES proportions, multi-spoke alloy wheels, blank white license plate) parked facing west (-X, nose toward Hien) in the Axis A front yard lane"
     },
     "motorbikes_2x": {
-      "dimensions_mm": {"length": 1850, "width": 700, "height": 1100},
+      "dimensions_mm": {
+        "length": 1850,
+        "width": 700,
+        "height": 1100
+      },
       "frozen_descriptor": "two neutral dark-grey and silver modern scooters parked diagonally along the Axis B side yard wall"
     },
     "courtyard_tree_san_truoc": {
-      "dimensions_mm": {"canopy_diam": 2600, "height": 4800},
+      "dimensions_mm": {
+        "canopy_diam": 2600,
+        "height": 4800
+      },
       "frozen_descriptor": "single lush broadleaf tropical courtyard tree (~4.8m tall) planted in the square masonry pit at the Axis B (North) front gate corner per CAD"
     },
     "roof_tank_1000l": {
-      "dimensions_mm": {"length": 1600, "diameter": 950, "total_height": 1350},
+      "dimensions_mm": {
+        "length": 1600,
+        "diameter": 950,
+        "total_height": 1350
+      },
       "frozen_descriptor": "1000L horizontal cylindrical SUS 304 brushed stainless steel water tank mounted on a galvanized steel cradle frame"
     },
     "solar_water_heater_nlmt": {
-      "dimensions_mm": {"width": 1400, "length": 1900, "total_height": 1350},
+      "dimensions_mm": {
+        "width": 1400,
+        "length": 1900,
+        "total_height": 1350
+      },
       "frozen_descriptor": "rooftop vacuum-tube solar water heater (NLMT) with horizontal insulated stainless cylinder on west end and dark glass collector tubes angled toward the east-southeast sun"
     },
     "outdoor_tea_set_san_sau": {
-      "dimensions_mm": {"table_diam": 700, "table_h": 680},
+      "dimensions_mm": {
+        "table_diam": 700,
+        "table_h": 680
+      },
       "frozen_descriptor": "compact round matte-charcoal outdoor bistro tea table with two curved woven chairs on San Sau"
     },
     "kitchen_counter_appliances": {
-      "dimensions_mm": {"counter_depth": 620, "counter_height": 860},
+      "dimensions_mm": {
+        "counter_depth": 620,
+        "counter_height": 860
+      },
       "frozen_descriptor": "built-in black glass 2-zone induction cooktop, brushed stainless integrated under-counter dishwasher, and single-bowl stainless undermount sink with matte-black gooseneck tap set flush into white quartz countertop"
     },
     "curtains_sheer_taupe": {
-      "dimensions_mm": {"drop_height": 2600},
+      "dimensions_mm": {
+        "drop_height": 2600
+      },
       "frozen_descriptor": "ceiling-recessed two-layer floor-length curtains pairing translucent white sheer voile with matte warm-taupe linen blackout drapery"
     }
   },

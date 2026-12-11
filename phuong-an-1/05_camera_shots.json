@@ -126,18 +126,20 @@
         "sunken or downward-sloping front yard",
         "wooden pallets or corrugated shed from unbuilt site photo",
         "existing tree in middle-south driveway",
-        "windows on Axis A or Axis B party walls"
+        "windows on Axis A or Axis B party walls",
+        "raised city granite sidewalk curb or tiled red-brick left footpath"
       ],
       "reference_inputs": {
         "camera_map_overlay": "references/camera_map_tret.png",
         "anchor_image_refs": [],
         "site_photo_refs": [
-          "references/site_streetview_80nct.jpg",
+          "references/site_sv_80nct_front_wsw.jpg",
+          "references/site_sv_80nct_road_north.jpg",
           "references/site_satellite_80nct.jpg"
         ]
       },
-      "caption_vi": "Góc nhìn từ đường Nguyễn Chí Thanh vào mặt tiền PA1: sân trước đã san lấp cao bằng nhà màu đỏ bên trái, ô tô đỗ làn Nam, bàn trà có mái che và cây xanh góc Đông Bắc.",
-      "prompt_en": "Clean photorealistic contemporary Vietnamese residential architectural photography, natural daylight editorial aesthetic (NOT glossy CGI, NOT ultra-luxury showroom). Strictly plumb vertical edges, 3:2 aspect ratio. Camera at 24mm rectilinear lens, eye-level across Nguyen Chi Thanh street looking WSW toward front gate, leveled San Truoc yard, and 2-story PA1 facade. Lighting: 09:45 AM local time, clear bright coastal morning in Nghia Lo, Quang Ngai; Recessed round matte-white LED downlights (3000K) + subtle warm linear ceiling cove accents; clean balanced daylight-interior exposure with crisp natural shadows and zero dark moody filters or orange/teal color grading.. Screen-left party wall: AXIS_A_SOUTH. Screen-right party wall: AXIS_B_NORTH. Screen-left neighbor: RED_HOUSE_AXIS_A. Screen-right neighbor: GREEN_HOUSE_AXIS_B. EARTHWORK DIRECTIVE: BACKFILL_TO_RED_HOUSE_GRADE — lot and yards completely level with adjacent South red house and Nguyen Chi Thanh street curb (never sunken or sloping). LEFT FRAME: none. CENTER FRAME: PA1-TRET-SYARD-CAR-01: neutral metallic-silver 5-seat compact sedan (4500x1800x1500mm) parked facing west (-X, nose toward Hien) in the Axis A front yard lane; PA1-TRET-SYARD-PERGOLA-01: slim matte-charcoal powder-coated steel pergola (2600mm clear height) with clear laminated glass canopy and spaced aluminum louvers shading a round outdoor teak-and-metal tea table with four woven dark-grey armchairs; PA1-TRET-SYARD-MOTO-01: two neutral dark-grey and silver modern scooters parked diagonally along the Axis B side yard wall; PA1-TRET-HIEN-PLANTER-01: rectangular masonry porch planter at the Axis B north side of Hien filled with dark pebbles and lush low tropical shrubs. RIGHT FRAME: PA1-TRET-SYARD-TREE-01: single lush broadleaf tropical courtyard tree (~4.8m tall) planted in the square masonry pit at the Axis B (North) front gate corner per CAD. Background/Openings: Open 4-panel folding gate reveals parked sedan on Axis A and shaded pergola tea table on Axis B. Maintain authentic 5050mm lot width (4650mm clear interior) and zero windows on blind Axis A & Axis B party walls.",
+      "caption_vi": "Góc nhìn từ đường Nguyễn Chí Thanh: nền sân san lấp phẳng ngang nhà màu đỏ bên trái, lề bê tông vuốt phẳng mép nhựa đường đúng hiện trạng Street View, cổng gập 4 cánh mở rộng, ô tô đỗ làn Nam, bàn trà có mái che và cây xanh góc Đông Bắc.",
+      "prompt_en": "Clean photorealistic contemporary Vietnamese residential architectural photography, natural daylight editorial aesthetic (NOT glossy CGI, NOT ultra-luxury showroom). Strictly plumb vertical edges, 3:2 aspect ratio. Camera at 24mm rectilinear lens, eye-level across Nguyen Chi Thanh street looking WSW toward front gate, leveled San Truoc yard, and 2-story PA1 facade. Lighting: 09:45 AM local time, clear bright coastal morning in Nghia Lo, Quang Ngai; Recessed round matte-white LED downlights (3000K) + subtle warm linear ceiling cove accents; clean balanced daylight-interior exposure with crisp natural shadows and zero dark moody filters or orange/teal color grading.. Screen-left party wall: AXIS_A_SOUTH. Screen-right party wall: AXIS_B_NORTH. Screen-left neighbor: RED_HOUSE_AXIS_A. Screen-right neighbor: GREEN_HOUSE_AXIS_B. EARTHWORK DIRECTIVE: BACKFILL_TO_RED_HOUSE_GRADE — lot and yards completely level with adjacent South red house and Nguyen Chi Thanh street curb (never sunken or sloping). LEFT FRAME: none. CENTER FRAME: PA1-TRET-SYARD-CAR-01: sleek metallic obsidian-black luxury executive sedan (4800x1850x1460mm, modern Mercedes-Benz E-Class / Lexus ES proportions, multi-spoke alloy wheels, blank white license plate) parked facing west (-X, nose toward Hien) in the Axis A front yard lane; PA1-TRET-SYARD-PERGOLA-01: slim matte-charcoal powder-coated steel pergola (2600mm clear height) with clear laminated glass canopy and spaced aluminum louvers shading a round outdoor teak-and-metal tea table with four woven dark-grey armchairs; PA1-TRET-SYARD-MOTO-01: two neutral dark-grey and silver modern scooters parked diagonally along the Axis B side yard wall; PA1-TRET-HIEN-PLANTER-01: rectangular masonry porch planter at the Axis B north side of Hien filled with dark pebbles and lush low tropical shrubs. RIGHT FRAME: PA1-TRET-SYARD-TREE-01: single lush broadleaf tropical courtyard tree (~4.8m tall) planted in the square masonry pit at the Axis B (North) front gate corner per CAD. Background/Openings: Open 4-panel folding gate reveals parked sedan on Axis A and shaded pergola tea table on Axis B. Maintain authentic 5050mm lot width (4650mm clear interior) and zero windows on blind Axis A & Axis B party walls. Street & apron matching Google Street View (panoid 8YvA9Z7-bOQB61ImGQGRsg): ~6.5m wide weathered light-grey two-lane asphalt Duong Nguyen Chi Thanh meeting a FLUSH raw poured-concrete street apron across the lot frontage (thin flat concrete gutter seam ONLY — ZERO raised granite street curb, ZERO tiled city sidewalk, ZERO red-brick apron on the left); on left (82 NCT red house) include its vertical terracotta gate pier with 4 circular cutouts plus red slatted fence and bougainvillea; on right (78 NCT) keep pale-green townhouse with vine canopy and white perforated sliding gate; overhead dark utility cables. Street & apron matching Google Street View (panoid 8YvA9Z7-bOQB61ImGQGRsg): ~6.5m wide weathered light-grey two-lane asphalt Duong Nguyen Chi Thanh meeting a FLUSH raw poured-concrete street apron across the lot frontage (thin flat concrete gutter seam ONLY — ZERO raised granite street curb, ZERO tiled city sidewalk, ZERO red-brick apron on the left); on left (82 NCT red house) include its vertical terracotta gate pier with 4 circular cutouts plus red slatted fence and bougainvillea; on right (78 NCT) keep pale-green townhouse with vine canopy and white perforated sliding gate; overhead dark utility cables.",
       "site_photo_edit_directives": [
         "BACKFILL_TO_RED_HOUSE_GRADE",
         "REPLACE_SLOPING_LOT_AND_PALLETS",
@@ -539,7 +541,9 @@
       "must_not_appear": [
         "reversed left/right sofa vs TV placement",
         "sunken front yard",
-        "windows on blind side walls"
+        "windows on blind side walls",
+        "mirrored pale-green or terracotta-red neighbor houses directly across Nguyen Chi Thanh street",
+        "enclosed dark urban shopfront canyon across street"
       ],
       "reference_inputs": {
         "camera_map_overlay": "references/camera_map_tret.png",
@@ -548,11 +552,12 @@
           "PA1-S01-TRET-ANCHOR-EXTERIOR.png"
         ],
         "site_photo_refs": [
-          "references/site_streetview_80nct.jpg"
+          "references/site_sv_80nct_opposite_ene.jpg",
+          "references/site_sv_80nct_road_north.jpg"
         ]
       },
       "caption_vi": "Góc nhìn ngược từ lối hành lang Bếp - Ăn hướng ra cửa chính 4 cánh, Hiên và Sân Trước (mái hiên, ô tô và cây xanh phía trước).",
-      "prompt_en": "Clean photorealistic contemporary Vietnamese residential architectural photography, natural daylight editorial aesthetic (NOT glossy CGI, NOT ultra-luxury showroom). Strictly plumb vertical edges, 3:2 aspect ratio. Camera at 24mm rectilinear lens, reverse angle from NW kitchen aisle (north of fridge and dining table) looking ESE across dining-living toward open 4-panel folding door, Hien, and San Truoc. Lighting: 09:45 AM local time, clear bright coastal morning in Nghia Lo, Quang Ngai; Recessed round matte-white LED downlights (3000K) + subtle warm linear ceiling cove accents; clean balanced daylight-interior exposure with crisp natural shadows and zero dark moody filters or orange/teal color grading.. Screen-left party wall: AXIS_B_NORTH. Screen-right party wall: AXIS_A_SOUTH. Screen-left neighbor: GREEN_HOUSE_AXIS_B. Screen-right neighbor: RED_HOUSE_AXIS_A. EARTHWORK DIRECTIVE: BACKFILL_TO_RED_HOUSE_GRADE — lot and yards completely level with adjacent South red house and Nguyen Chi Thanh street curb (never sunken or sloping). LEFT FRAME: PA1-TRET-LIVING-TV-01: floating slim natural oak media shelf (400mm height) beneath a 55-inch ultra-thin matte-black framed wall-mounted LED TV; PA1-TRET-LIVING-CURTAIN-N: ceiling-recessed two-layer floor-length curtains pairing translucent white sheer voile with matte warm-taupe linen blackout drapery; PA1-TRET-SYARD-PERGOLA-01: slim matte-charcoal powder-coated steel pergola (2600mm clear height) with clear laminated glass canopy and spaced aluminum louvers shading a round outdoor teak-and-metal tea table with four woven dark-grey armchairs; PA1-TRET-SYARD-TREE-01: single lush broadleaf tropical courtyard tree (~4.8m tall) planted in the square masonry pit at the Axis B (North) front gate corner per CAD. CENTER FRAME: PA1-TRET-LIVING-TABLE-01: round warm natural oak top coffee table (800mm diameter, 420mm height) on slim matte-black steel legs; PA1-TRET-LIVING-FAN-01: 4-blade modern matte-white and light-oak ceiling fan mounted flush-drop to ceiling; PA1-TRET-SYARD-CAR-01: neutral metallic-silver 5-seat compact sedan (4500x1800x1500mm) parked facing west (-X, nose toward Hien) in the Axis A front yard lane. RIGHT FRAME: PA1-TRET-DINING-01: rectangular warm natural oak dining table (1600x850x750mm) paired with six matching natural oak chairs with light warm-grey fabric seats (three on north side, three on south side); PA1-TRET-KITCHEN-COOK-01: built-in black glass 2-zone induction cooktop, brushed stainless integrated under-counter dishwasher, and single-bowl stainless undermount sink with matte-black gooseneck tap set flush into white quartz countertop; PA1-TRET-LIVING-SOFA-01: low-profile contemporary light warm-grey woven fabric sofa (#C8C3BA) with four neutral cream-taupe throw cushions and slim dark oak base legs; PA1-TRET-LIVING-CURTAIN-S: ceiling-recessed two-layer floor-length curtains pairing translucent white sheer voile with matte warm-taupe linen blackout drapery. Background/Openings: Open 2700mm 4-panel front door frames Hien and leveled San Truoc with Axis B green neighbor left and Axis A red neighbor right. Maintain authentic 5050mm lot width (4650mm clear interior) and zero windows on blind Axis A & Axis B party walls.",
+      "prompt_en": "Clean photorealistic contemporary Vietnamese residential architectural photography, natural daylight editorial aesthetic (NOT glossy CGI, NOT ultra-luxury showroom). Strictly plumb vertical edges, 3:2 aspect ratio. Camera at 24mm rectilinear lens, reverse angle from NW kitchen aisle (north of fridge and dining table) looking ESE across dining-living toward open 4-panel folding door, Hien, and San Truoc. Lighting: 09:45 AM local time, clear bright coastal morning in Nghia Lo, Quang Ngai; Recessed round matte-white LED downlights (3000K) + subtle warm linear ceiling cove accents; clean balanced daylight-interior exposure with crisp natural shadows and zero dark moody filters or orange/teal color grading.. Screen-left party wall: AXIS_B_NORTH. Screen-right party wall: AXIS_A_SOUTH. Screen-left neighbor: GREEN_HOUSE_AXIS_B. Screen-right neighbor: RED_HOUSE_AXIS_A. EARTHWORK DIRECTIVE: BACKFILL_TO_RED_HOUSE_GRADE — lot and yards completely level with adjacent South red house and Nguyen Chi Thanh street curb (never sunken or sloping). LEFT FRAME: PA1-TRET-LIVING-TV-01: floating slim natural oak media shelf (400mm height) beneath a 55-inch ultra-thin matte-black framed wall-mounted LED TV; PA1-TRET-LIVING-CURTAIN-N: ceiling-recessed two-layer floor-length curtains pairing translucent white sheer voile with matte warm-taupe linen blackout drapery; PA1-TRET-SYARD-PERGOLA-01: slim matte-charcoal powder-coated steel pergola (2600mm clear height) with clear laminated glass canopy and spaced aluminum louvers shading a round outdoor teak-and-metal tea table with four woven dark-grey armchairs; PA1-TRET-SYARD-TREE-01: single lush broadleaf tropical courtyard tree (~4.8m tall) planted in the square masonry pit at the Axis B (North) front gate corner per CAD. CENTER FRAME: PA1-TRET-LIVING-TABLE-01: round warm natural oak top coffee table (800mm diameter, 420mm height) on slim matte-black steel legs; PA1-TRET-LIVING-FAN-01: 4-blade modern matte-white and light-oak ceiling fan mounted flush-drop to ceiling; PA1-TRET-SYARD-CAR-01: sleek metallic obsidian-black luxury executive sedan (4800x1850x1460mm, modern Mercedes-Benz E-Class / Lexus ES proportions, multi-spoke alloy wheels, blank white license plate) parked facing west (-X, nose toward Hien) in the Axis A front yard lane. RIGHT FRAME: PA1-TRET-DINING-01: rectangular warm natural oak dining table (1600x850x750mm) paired with six matching natural oak chairs with light warm-grey fabric seats (three on north side, three on south side); PA1-TRET-KITCHEN-COOK-01: built-in black glass 2-zone induction cooktop, brushed stainless integrated under-counter dishwasher, and single-bowl stainless undermount sink with matte-black gooseneck tap set flush into white quartz countertop; PA1-TRET-LIVING-SOFA-01: low-profile contemporary light warm-grey woven fabric sofa (#C8C3BA) with four neutral cream-taupe throw cushions and slim dark oak base legs; PA1-TRET-LIVING-CURTAIN-S: ceiling-recessed two-layer floor-length curtains pairing translucent white sheer voile with matte warm-taupe linen blackout drapery. Background/Openings: Open 2700mm 4-panel front door frames Hien and leveled San Truoc with Axis B green neighbor left and Axis A red neighbor right. Maintain authentic 5050mm lot width (4650mm clear interior) and zero windows on blind Axis A & Axis B party walls. Across Nguyen Chi Thanh street seen OUTSIDE the open front gate (strictly matching site_sv_80nct_opposite_ene.jpg facing ENE): weathered light-grey asphalt road, concrete utility pole with overhead cables, low-fenced sandy open setback/alley, modern white 2-story house (with 5 vertical upper parapet slots), pale-blue/white house beside it, cream 2.5-story house roof on left, and tall green broadleaf trees on right — NEVER mirror our left/right neighbor houses across the street. Across Nguyen Chi Thanh street seen OUTSIDE the open front gate (strictly matching site_sv_80nct_opposite_ene.jpg facing ENE): weathered light-grey asphalt road, concrete utility pole with overhead cables, low-fenced sandy open setback/alley, modern white 2-story house (with 5 vertical upper parapet slots), pale-blue/white house beside it, cream 2.5-story house roof on left, and tall green broadleaf trees on right — NEVER mirror our left/right neighbor houses across the street.",
       "site_photo_edit_directives": [
         "BACKFILL_TO_RED_HOUSE_GRADE",
         "REPLACE_SLOPING_LOT_AND_PALLETS",
@@ -730,7 +735,7 @@
         ]
       },
       "caption_vi": "Góc từ trong cổng Sân Trước nhìn vào Hiên sâu 1,5m: bên trái là ô tô, bên phải là bàn trà có mái che, 2 xe máy và bồn cây trước Hiên.",
-      "prompt_en": "Clean photorealistic contemporary Vietnamese residential architectural photography, natural daylight editorial aesthetic (NOT glossy CGI, NOT ultra-luxury showroom). Strictly plumb vertical edges, 3:2 aspect ratio. Camera at 24mm rectilinear lens, standing inside San Truoc just inside front gate looking West past sedan, pergola, scooters, and Hien into Phong Khach. Lighting: 09:45 AM local time, clear bright coastal morning in Nghia Lo, Quang Ngai; Recessed round matte-white LED downlights (3000K) + subtle warm linear ceiling cove accents; clean balanced daylight-interior exposure with crisp natural shadows and zero dark moody filters or orange/teal color grading.. Screen-left party wall: AXIS_A_SOUTH. Screen-right party wall: AXIS_B_NORTH. Screen-left neighbor: RED_HOUSE_AXIS_A. Screen-right neighbor: GREEN_HOUSE_AXIS_B. EARTHWORK DIRECTIVE: BACKFILL_TO_RED_HOUSE_GRADE — lot and yards completely level with adjacent South red house and Nguyen Chi Thanh street curb (never sunken or sloping). LEFT FRAME: PA1-TRET-SYARD-CAR-01: neutral metallic-silver 5-seat compact sedan (4500x1800x1500mm) parked facing west (-X, nose toward Hien) in the Axis A front yard lane. CENTER FRAME: PA1-TRET-LIVING-SOFA-01: low-profile contemporary light warm-grey woven fabric sofa (#C8C3BA) with four neutral cream-taupe throw cushions and slim dark oak base legs; PA1-TRET-LIVING-TABLE-01: round warm natural oak top coffee table (800mm diameter, 420mm height) on slim matte-black steel legs; PA1-TRET-LIVING-TV-01: floating slim natural oak media shelf (400mm height) beneath a 55-inch ultra-thin matte-black framed wall-mounted LED TV. RIGHT FRAME: PA1-TRET-SYARD-PERGOLA-01: slim matte-charcoal powder-coated steel pergola (2600mm clear height) with clear laminated glass canopy and spaced aluminum louvers shading a round outdoor teak-and-metal tea table with four woven dark-grey armchairs; PA1-TRET-SYARD-MOTO-01: two neutral dark-grey and silver modern scooters parked diagonally along the Axis B side yard wall; PA1-TRET-HIEN-PLANTER-01: rectangular masonry porch planter at the Axis B north side of Hien filled with dark pebbles and lush low tropical shrubs. Background/Openings: Open front folding door exposes Phong Khach sofa on south and TV shelf on north. Maintain authentic 5050mm lot width (4650mm clear interior) and zero windows on blind Axis A & Axis B party walls.",
+      "prompt_en": "Clean photorealistic contemporary Vietnamese residential architectural photography, natural daylight editorial aesthetic (NOT glossy CGI, NOT ultra-luxury showroom). Strictly plumb vertical edges, 3:2 aspect ratio. Camera at 24mm rectilinear lens, standing inside San Truoc just inside front gate looking West past sedan, pergola, scooters, and Hien into Phong Khach. Lighting: 09:45 AM local time, clear bright coastal morning in Nghia Lo, Quang Ngai; Recessed round matte-white LED downlights (3000K) + subtle warm linear ceiling cove accents; clean balanced daylight-interior exposure with crisp natural shadows and zero dark moody filters or orange/teal color grading.. Screen-left party wall: AXIS_A_SOUTH. Screen-right party wall: AXIS_B_NORTH. Screen-left neighbor: RED_HOUSE_AXIS_A. Screen-right neighbor: GREEN_HOUSE_AXIS_B. EARTHWORK DIRECTIVE: BACKFILL_TO_RED_HOUSE_GRADE — lot and yards completely level with adjacent South red house and Nguyen Chi Thanh street curb (never sunken or sloping). LEFT FRAME: PA1-TRET-SYARD-CAR-01: sleek metallic obsidian-black luxury executive sedan (4800x1850x1460mm, modern Mercedes-Benz E-Class / Lexus ES proportions, multi-spoke alloy wheels, blank white license plate) parked facing west (-X, nose toward Hien) in the Axis A front yard lane. CENTER FRAME: PA1-TRET-LIVING-SOFA-01: low-profile contemporary light warm-grey woven fabric sofa (#C8C3BA) with four neutral cream-taupe throw cushions and slim dark oak base legs; PA1-TRET-LIVING-TABLE-01: round warm natural oak top coffee table (800mm diameter, 420mm height) on slim matte-black steel legs; PA1-TRET-LIVING-TV-01: floating slim natural oak media shelf (400mm height) beneath a 55-inch ultra-thin matte-black framed wall-mounted LED TV. RIGHT FRAME: PA1-TRET-SYARD-PERGOLA-01: slim matte-charcoal powder-coated steel pergola (2600mm clear height) with clear laminated glass canopy and spaced aluminum louvers shading a round outdoor teak-and-metal tea table with four woven dark-grey armchairs; PA1-TRET-SYARD-MOTO-01: two neutral dark-grey and silver modern scooters parked diagonally along the Axis B side yard wall; PA1-TRET-HIEN-PLANTER-01: rectangular masonry porch planter at the Axis B north side of Hien filled with dark pebbles and lush low tropical shrubs. Background/Openings: Open front folding door exposes Phong Khach sofa on south and TV shelf on north. Maintain authentic 5050mm lot width (4650mm clear interior) and zero windows on blind Axis A & Axis B party walls.",
       "site_photo_edit_directives": [
         "BACKFILL_TO_RED_HOUSE_GRADE",
         "REPLACE_SLOPING_LOT_AND_PALLETS",
@@ -1110,14 +1115,14 @@
       ],
       "target_pos_mm": [
         11900,
-        1750,
+        2600,
         5200
       ],
       "lens_mm_equiv": 24.0,
       "aspect_ratio": "3:2",
       "hfov_deg": 73.74,
       "vfov_deg": 53.13,
-      "pitch_deg": -6.77,
+      "pitch_deg": -7.02,
       "screen_left_party_wall": "AXIS_A_SOUTH",
       "screen_right_party_wall": "AXIS_B_NORTH",
       "screen_left_neighbor": "RED_HOUSE_AXIS_A",
@@ -1132,45 +1137,45 @@
         "PA1-LAU1-GT-CURTAIN-N",
         "PA1-LAU1-STAIR-RAIL-01"
       ],
-      "left_frame": [],
-      "center_frame": [
+      "left_frame": [
         {
           "ref_id": "PA1-LAU1-ALTAR-01",
           "kind": "ASSET",
           "depth_layer": "MIDGROUND",
-          "center_bearing_deg": 0.37,
+          "center_bearing_deg": 11.98,
           "corner_bearing_range_deg": [
-            -9.48,
-            10.78
+            2.14,
+            22.4
           ],
           "distance_mm": 3885,
-          "spatial_note": "PA1-R-LAU1-GIAN-THO (midground, bearing +0.4 deg)"
+          "spatial_note": "lau_1 (bearing +12.0 deg)"
         }
       ],
+      "center_frame": [],
       "right_frame": [
         {
           "ref_id": "PA1-LAU1-GT-CURTAIN-N",
           "kind": "ASSET",
           "depth_layer": "FOREGROUND",
-          "center_bearing_deg": -42.78,
+          "center_bearing_deg": -31.16,
           "corner_bearing_range_deg": [
-            -54.33,
-            -30.57
+            -42.72,
+            -18.96
           ],
           "distance_mm": 1424,
-          "spatial_note": "PA1-R-LAU1-GIAN-THO (foreground, bearing -42.8 deg)"
+          "spatial_note": "lau_1 (bearing -31.2 deg)"
         },
         {
           "ref_id": "PA1-LAU1-STAIR-RAIL-01",
           "kind": "ASSET",
           "depth_layer": "MIDGROUND",
-          "center_bearing_deg": -32.62,
+          "center_bearing_deg": -21.01,
           "corner_bearing_range_deg": [
-            -60.11,
-            -25.66
+            -48.49,
+            -14.05
           ],
           "distance_mm": 3812,
-          "spatial_note": "PA1-R-LAU1-STAIRWELL (midground, bearing -32.6 deg)"
+          "spatial_note": "lau_1 (bearing -21.0 deg)"
         }
       ],
       "background_through_openings": [
@@ -1181,12 +1186,15 @@
             "PA1-LAU1-ALTAR-01",
             "PA1-LAU1-STAIR-RAIL-01"
           ],
-          "occlusion_note": "Open 2700mm balcony door shows Gian Tho altar cabinet on west wall and glass stair railing on north."
+          "occlusion_note": "Altar against PN3 east wall on left; directly right of the altar wall, an unobstructed 900mm corridor runs straight West past Step 21 into the sunlit rear hall; straight glass rail on Axis B encloses upper stair treads rising UPWARD toward West."
         }
       ],
       "must_not_appear": [
-        "excessive gold gilding on altar",
-        "stair going up to Tang Mai",
+        "dead-end solid back wall blocking the 900mm corridor right of the altar cabinet",
+        "glass balustrade wrapping perpendicular across the corridor entrance",
+        "staircase treads descending downward away from the camera",
+        "square structural pillar protruding inside the corridor",
+        "stair rising to Tang Mai",
         "windows on Axis A or Axis B party walls"
       ],
       "reference_inputs": {
@@ -1196,8 +1204,8 @@
           "references/site_streetview_80nct.jpg"
         ]
       },
-      "caption_vi": "Góc từ Ban Công trước Lầu 1 nhìn vào Gian Thờ trang nghiêm (tủ thờ tựa vách Tây) và lan can kính cầu thang.",
-      "prompt_en": "Clean photorealistic contemporary Vietnamese residential architectural photography, natural daylight editorial aesthetic (NOT glossy CGI, NOT ultra-luxury showroom). Strictly plumb vertical edges, 3:2 aspect ratio. Camera at 24mm rectilinear lens, standing on front B.Cong looking WSW through open 4-panel folding door into Gian Tho altar room, curtains, and upper stair balustrade. Lighting: 09:45 AM local time, clear bright coastal morning in Nghia Lo, Quang Ngai; Recessed round matte-white LED downlights (3000K) + subtle warm linear ceiling cove accents; clean balanced daylight-interior exposure with crisp natural shadows and zero dark moody filters or orange/teal color grading.. Screen-left party wall: AXIS_A_SOUTH. Screen-right party wall: AXIS_B_NORTH. Screen-left neighbor: RED_HOUSE_AXIS_A. Screen-right neighbor: GREEN_HOUSE_AXIS_B. EARTHWORK DIRECTIVE: BACKFILL_TO_RED_HOUSE_GRADE — lot and yards completely level with adjacent South red house and Nguyen Chi Thanh street curb (never sunken or sloping). LEFT FRAME: none. CENTER FRAME: PA1-LAU1-ALTAR-01: refined contemporary-traditional Vietnamese dark walnut-oak upright altar cabinet (1270mm height) with understated brass incense burner, twin porcelain vases, and soft warm indirect amber backlight (no excessive gold gilding). RIGHT FRAME: PA1-LAU1-GT-CURTAIN-N: ceiling-recessed two-layer floor-length curtains pairing translucent white sheer voile with matte warm-taupe linen blackout drapery; PA1-LAU1-STAIR-RAIL-01: 12mm clear tempered glass balustrade panels with slim matte-black powder-coated steel posts and handrail (#232527). Background/Openings: Open 2700mm balcony door shows Gian Tho altar cabinet on west wall and glass stair railing on north. Maintain authentic 5050mm lot width (4650mm clear interior) and zero windows on blind Axis A & Axis B party walls.",
+      "caption_vi": "Góc từ Ban công trước Lầu 1 nhìn thẳng vào Gian Thờ bên trái và hành lang 900mm thông suốt về phía hậu ở giữa-phải (không bị tường bít); ngoài cùng bên phải là vế thang có lan can kính đi lên từ tầng Trệt và kết thúc phẳng tại bậc 21.",
+      "prompt_en": "Clean photorealistic contemporary Vietnamese residential architectural photography, natural daylight editorial aesthetic (NOT glossy CGI, NOT ultra-luxury showroom). Strictly plumb vertical edges, 3:2 aspect ratio. Camera at 24mm rectilinear lens from Ban Cong Truoc (+4.200m) looking straight WSW through the open 4-panel black-aluminum folding doors into Gian Tho and its adjacent 900mm corridor & stairwell. Lighting: 09:45 AM local time, clear bright coastal morning in Nghia Lo, Quang Ngai; Recessed round matte-white LED downlights (3000K) + natural daylight; crisp natural daylight. Materials: Walls in matte warm off-white plaster (#F5F3EE); interior floors in 600x600mm matte light warm greige porcelain tile (#DCD8D0); solid natural warm oak wood accents (#B88B58, matte satin PU finish); doors/windows in slim matte-charcoal powder-coated aluminum (#2B2E31) with clear tempered glass; flush wooden doors in matte oak veneer with brushed stainless lever handles. LEFT FRAME (Axis A South, Y=200..2850mm): Smooth matte off-white wall and the back wall of Gian Tho (X=11900mm) holding refined contemporary-traditional Vietnamese dark walnut-oak upright altar cabinet (1270mm height) with understated brass incense burner, twin porcelain vases, and soft warm indirect amber backlight (no excessive gold gilding). CENTER-RIGHT CORRIDOR (Y=2950..3850mm, immediately right of the altar wall): CRITICAL CAD CONTINUITY — ZERO dead-end back wall here! Instead, a completely OPEN 900mm-wide corridor tunnel continues straight WEST all the way past Bedroom 3 into the distant sunlit Thong Tang / rear hallway! Floor flows continuously straight West through this open 900mm passage with zero perpendicular cross-railing blocking the entrance. FAR RIGHT STAIRWELL (Axis B North, Y=3950..4850mm): Separated from the 900mm corridor ONLY by a straight longitudinal balustrade (12mm clear tempered glass balustrade panels with slim matte-black powder-coated steel posts and handrail (#232527)) running West along Y=3900mm, starting cleanly in line with the front wall opening (ceiling-recessed two-layer floor-length curtains pairing translucent white sheer voile with matte warm-taupe linen blackout drapery framing the right jamb). STAIR DIRECTION LOCK: Inside the stairwell behind the straight glass railing, the oak treads and white risers come UP from Tầng Trệt in the right foreground and CLIMB UPWARD AWAY FROM THE CAMERA toward the West, arriving FLUSH with the Lầu 1 tiled floor at Step 21 deep in the midground (no stair going up to roof, solid flat pure-white gypsum ceiling continuously above).",
       "site_photo_edit_directives": [
         "BACKFILL_TO_RED_HOUSE_GRADE",
         "REPLACE_SLOPING_LOT_AND_PALLETS",
@@ -1290,7 +1298,8 @@
       "must_not_appear": [
         "sunken front yard below",
         "swapped red/green neighbor houses",
-        "roof over NE balcony shrub void"
+        "roof over NE balcony shrub void",
+        "mirrored pale-green or terracotta-red neighbor houses directly across Nguyen Chi Thanh street"
       ],
       "reference_inputs": {
         "camera_map_overlay": "references/camera_map_lau_1.png",
@@ -1299,12 +1308,12 @@
           "PA1-S01-TRET-ANCHOR-EXTERIOR.png"
         ],
         "site_photo_refs": [
-          "references/site_streetview_80nct.jpg",
-          "references/site_satellite_80nct.jpg"
+          "references/site_sv_80nct_opposite_ene.jpg",
+          "references/site_sv_80nct_road_north.jpg"
         ]
       },
       "caption_vi": "Từ Gian Thờ Lầu 1 nhìn ra Ban Công trước 1,2m, bồn cây xanh góc Đông Bắc thông thiên và mặt đường Nguyễn Chí Thanh.",
-      "prompt_en": "Clean photorealistic contemporary Vietnamese residential architectural photography, natural daylight editorial aesthetic (NOT glossy CGI, NOT ultra-luxury showroom). Strictly plumb vertical edges, 3:2 aspect ratio. Camera at 24mm rectilinear lens, standing in clear floor east of altar cabinet inside Gian Tho looking ENE through open balcony folding door across B.Cong Truoc, NE shrub planter, and Nguyen Chi Thanh street. Lighting: 09:45 AM local time, clear bright coastal morning in Nghia Lo, Quang Ngai; Recessed round matte-white LED downlights (3000K) + subtle warm linear ceiling cove accents; clean balanced daylight-interior exposure with crisp natural shadows and zero dark moody filters or orange/teal color grading.. Screen-left party wall: AXIS_B_NORTH. Screen-right party wall: AXIS_A_SOUTH. Screen-left neighbor: GREEN_HOUSE_AXIS_B. Screen-right neighbor: RED_HOUSE_AXIS_A. EARTHWORK DIRECTIVE: BACKFILL_TO_RED_HOUSE_GRADE — lot and yards completely level with adjacent South red house and Nguyen Chi Thanh street curb (never sunken or sloping). LEFT FRAME: PA1-LAU1-GT-CURTAIN-N: ceiling-recessed two-layer floor-length curtains pairing translucent white sheer voile with matte warm-taupe linen blackout drapery; PA1-LAU1-BCONG-PLANTER-01: rectangular balcony masonry planter at the Axis B north-east corner holding a lush upright ornamental green shrub open to the sky. CENTER FRAME: none. RIGHT FRAME: none. Background/Openings: Open balcony door looks out onto 1200mm front balcony, NE open-sky shrub planter, green neighbor left and red neighbor right. Maintain authentic 5050mm lot width (4650mm clear interior) and zero windows on blind Axis A & Axis B party walls.",
+      "prompt_en": "Clean photorealistic contemporary Vietnamese residential architectural photography, natural daylight editorial aesthetic (NOT glossy CGI, NOT ultra-luxury showroom). Strictly plumb vertical edges, 3:2 aspect ratio. Camera at 24mm rectilinear lens, standing in clear floor east of altar cabinet inside Gian Tho looking ENE through open balcony folding door across B.Cong Truoc, NE shrub planter, and Nguyen Chi Thanh street. Lighting: 09:45 AM local time, clear bright coastal morning in Nghia Lo, Quang Ngai; Recessed round matte-white LED downlights (3000K) + subtle warm linear ceiling cove accents; clean balanced daylight-interior exposure with crisp natural shadows and zero dark moody filters or orange/teal color grading.. Screen-left party wall: AXIS_B_NORTH. Screen-right party wall: AXIS_A_SOUTH. Screen-left neighbor: GREEN_HOUSE_AXIS_B. Screen-right neighbor: RED_HOUSE_AXIS_A. EARTHWORK DIRECTIVE: BACKFILL_TO_RED_HOUSE_GRADE — lot and yards completely level with adjacent South red house and Nguyen Chi Thanh street curb (never sunken or sloping). LEFT FRAME: PA1-LAU1-GT-CURTAIN-N: ceiling-recessed two-layer floor-length curtains pairing translucent white sheer voile with matte warm-taupe linen blackout drapery; PA1-LAU1-BCONG-PLANTER-01: rectangular balcony masonry planter at the Axis B north-east corner holding a lush upright ornamental green shrub open to the sky. CENTER FRAME: none. RIGHT FRAME: none. Background/Openings: Open balcony door looks out onto 1200mm front balcony, NE open-sky shrub planter, green neighbor left and red neighbor right. Maintain authentic 5050mm lot width (4650mm clear interior) and zero windows on blind Axis A & Axis B party walls. Across Nguyen Chi Thanh street visible straight ahead beyond B.Cong Truoc (matching site_sv_80nct_opposite_ene.jpg facing 77 deg ENE from 4.2m elevation): two-lane weathered grey asphalt road below with dark utility cables, tall concrete utility pole, open low-fenced setback beside a clean white 2-story modern house with 5 vertical upper parapet slots, pale-blue/white neighboring house, cream 2.5-story house behind left, and tall green broadleaf tree canopies on right — NEVER mirror the adjacent red or green townhouses across the road. Across Nguyen Chi Thanh street visible straight ahead beyond B.Cong Truoc (matching site_sv_80nct_opposite_ene.jpg facing 77 deg ENE from 4.2m elevation): two-lane weathered grey asphalt road below with dark utility cables, tall concrete utility pole, open low-fenced setback beside a clean white 2-story modern house with 5 vertical upper parapet slots, pale-blue/white neighboring house, cream 2.5-story house behind left, and tall green broadleaf tree canopies on right — NEVER mirror the adjacent red or green townhouses across the road.",
       "site_photo_edit_directives": [
         "BACKFILL_TO_RED_HOUSE_GRADE",
         "REPLACE_SLOPING_LOT_AND_PALLETS",
@@ -1325,20 +1334,20 @@
       "camera_room_id": "PA1-R-LAU1-HALL-UPPER",
       "local_floor_z_mm": 4200,
       "camera_pos_mm": [
-        11700,
+        12200,
         3400,
         5700
       ],
       "target_pos_mm": [
-        7200,
-        3250,
-        5150
+        6500,
+        3850,
+        5300
       ],
       "lens_mm_equiv": 24.0,
       "aspect_ratio": "3:2",
       "hfov_deg": 73.74,
       "vfov_deg": 53.13,
-      "pitch_deg": -6.96,
+      "pitch_deg": -4.0,
       "screen_left_party_wall": "AXIS_A_SOUTH",
       "screen_right_party_wall": "AXIS_B_NORTH",
       "screen_left_neighbor": "NONE",
@@ -1349,22 +1358,36 @@
         "PA1-R-LAU1-GIAT-SAY"
       ],
       "visible_asset_ids": [
-        "PA1-LAU1-STAIR-RAIL-01"
+        "PA1-LAU1-STAIR-RAIL-01",
+        "PA1-LAU1-HALL-LAUNDRY-01"
       ],
-      "left_frame": [],
+      "left_frame": [
+        {
+          "ref_id": "PA1-LAU1-HALL-LAUNDRY-01",
+          "kind": "ASSET",
+          "depth_layer": "MIDGROUND",
+          "center_bearing_deg": 10.99,
+          "corner_bearing_range_deg": [
+            7.74,
+            14.58
+          ],
+          "distance_mm": 5586,
+          "spatial_note": "lau_1 (bearing +11.0 deg)"
+        }
+      ],
       "center_frame": [],
       "right_frame": [
         {
           "ref_id": "PA1-LAU1-STAIR-RAIL-01",
           "kind": "ASSET",
           "depth_layer": "FOREGROUND",
-          "center_bearing_deg": -32.87,
+          "center_bearing_deg": -21.74,
           "corner_bearing_range_deg": [
-            -81.17,
-            -18.5
+            -81.04,
+            -8.73
           ],
-          "distance_mm": 849,
-          "spatial_note": "PA1-R-LAU1-STAIRWELL (foreground, bearing -32.9 deg)"
+          "distance_mm": 608,
+          "spatial_note": "lau_1 (bearing -21.7 deg)"
         }
       ],
       "background_through_openings": [
@@ -1372,20 +1395,22 @@
           "via_id": "PA1-OP-LAU1-PN3-WINDOW",
           "target_room_or_floor_id": "PA1-R-LAU1-PN3",
           "visible_ref_ids": [],
-          "occlusion_note": "900mm clear hallway flanked by glass stair balustrade on Axis B side and PN 3 interior sliding window on Axis A side."
+          "occlusion_note": "900mm foreground corridor beside straight rising stair balustrade widens cleanly to 1900mm past Step 21 (zero pillar), revealing PN3 2-panel sliding window + open oak door on left and Giat Say / Thong Tang ahead."
         }
       ],
       "must_not_appear": [
+        "freestanding square column standing inside the corridor at Step 21",
+        "dead-end stair alcove wall or step-down trench beyond Step 21",
         "stair rising to Tang Mai",
-        "corridor artificially widened beyond 900mm",
+        "L-turn foreground glass balustrade cutting across the corridor",
         "windows on Axis B party wall"
       ],
       "reference_inputs": {
         "camera_map_overlay": "references/camera_map_lau_1.png",
         "anchor_image_refs": []
       },
-      "caption_vi": "Hành lang Lầu 1 rộng 900mm nhìn từ sảnh thang về phía Giặt Sấy, bên phải là lan can kính cầu thang, bên trái là cửa sổ lùa Phòng Ngủ 3.",
-      "prompt_en": "Clean photorealistic contemporary Vietnamese residential architectural photography, natural daylight editorial aesthetic (NOT glossy CGI, NOT ultra-luxury showroom). Strictly plumb vertical edges, 3:2 aspect ratio. Camera at 24mm rectilinear lens, standing in 900mm Lau 1 upper corridor looking West along glass stair balustrade and PN 3 interior sliding window. Lighting: 09:45 AM local time, clear bright coastal morning in Nghia Lo, Quang Ngai; Recessed round matte-white LED downlights (3000K) + subtle warm linear ceiling cove accents; clean balanced daylight-interior exposure with crisp natural shadows and zero dark moody filters or orange/teal color grading.. Screen-left party wall: AXIS_A_SOUTH. Screen-right party wall: AXIS_B_NORTH. LEFT FRAME: none. CENTER FRAME: none. RIGHT FRAME: PA1-LAU1-STAIR-RAIL-01: 12mm clear tempered glass balustrade panels with slim matte-black powder-coated steel posts and handrail (#232527). Background/Openings: 900mm clear hallway flanked by glass stair balustrade on Axis B side and PN 3 interior sliding window on Axis A side. Maintain authentic 5050mm lot width (4650mm clear interior) and zero windows on blind Axis A & Axis B party walls."
+      "caption_vi": "Hành lang Lầu 1 rộng 900mm nhìn từ sảnh thang về Tây: lan can kính bên phải đi theo vế thang lên bằng mặt sàn tại bậc 21 (không có cột chắn giữa lối đi) rồi mở rộng thoáng 1.9m thông suốt sang Giặt Sấy – Thông Tầng; bên trái là cửa sổ lùa và cửa đi mở vào Phòng Ngủ 3.",
+      "prompt_en": "Clean photorealistic contemporary Vietnamese residential architectural photography, natural daylight editorial aesthetic (NOT glossy CGI, NOT ultra-luxury showroom). Strictly plumb vertical edges, 3:2 aspect ratio. Camera at 24mm rectilinear lens, standing inside the 900mm Lau 1 upper corridor (X=12200, Y=3400, eye Z=5700) looking straight WEST along the glass stair balustrade toward Step 21 landing, PN3 sliding window & door, and Giat Say rear corridor. Lighting: 09:45 AM local time, clear bright coastal morning in Nghia Lo, Quang Ngai; Recessed round matte-white LED downlights (3000K) + natural daylight; crisp natural daylight. Materials: Walls in matte warm off-white plaster (#F5F3EE); interior floors in 600x600mm matte light warm greige porcelain tile (#DCD8D0); solid natural warm oak wood accents (#B88B58, matte satin PU finish); doors/windows in slim matte-charcoal powder-coated aluminum (#2B2E31) with clear tempered glass; flush wooden doors in matte oak veneer with brushed stainless lever handles. RIGHT FOREGROUND (X=12000->9800, Y=3900..4850 along Axis B North wall): Continuous straight 12mm clear tempered glass balustrade panels with slim matte-black powder-coated steel posts and handrail (#232527) bordering the stairwell opening; inside the stairwell on the right, warm oak treads over white risers CLIMB UPWARD away from the camera (Steps 14->21) until Step 21 arrives completely FLUSH with the Lau 1 porcelain floor at X=9800! CRITICAL STRUCTURAL FIX AT STEP 21 (X=9800): The straight glass balustrade simply ENDS cleanly at Step 21 — NO freestanding square pillar, NO blocking half-wall, NO step-down chasm! Immediately past Step 21 (X=9800->7000), the hallway opens and WIDENS seamlessly from 900mm rightwards to a full 1900mm landing clear across to the smooth, windowless Axis B North party wall! LEFT WALL (Y=2950, PN3 North wall): Short solid off-white section near camera, then ONE 2-panel matte-black aluminum interior sliding window (PA1-OP-LAU1-PN3-WINDOW) giving a subtle glimpse of PN3's bed/wall inside, followed further west at X=7050 by ONE open flush matte-oak wooden entry door into PN3 (consistent with PA1-S11). CENTER BACKGROUND: Ahead past X=7000 sits the bright Giat Say laundry nook (clean matte-white front-loading washer-dryer unit (600x620mm footprint) with dark tinted glass door and wall-hung vanity mirror on Axis 3/4), soft natural daylight flooding from the open Thong Tang shaft, and the continuous straight 1050mm rear corridor running along Axis B straight toward the sunlit glass door at Ban Cong Sau! Solid continuous flat matte pure-white ceiling overhead (no roof cutout above stairs)."
     },
     {
       "shot_id": "PA1-S11-LAU1-DETAIL-PN3",
@@ -2366,6 +2391,443 @@
         "POSITION_TREE_AXIS_B_PER_CAD",
         "PRESERVE_SOUTH_RED_HOUSE_AND_NORTH_GREEN_HOUSE"
       ]
+    },
+    {
+      "shot_id": "PA1-S20-TRET-CORRIDOR-FRONT-TO-BACK",
+      "floor_id": "tret",
+      "shot_scope": "INTERIOR",
+      "generation_order": 20,
+      "dag_depth": 1,
+      "generation_role": "TRANSITION_CORRIDOR",
+      "anchor_shot_id": "PA1-S02-TRET-ANCHOR-LIVING-KITCHEN",
+      "depends_on_shots": [
+        "PA1-S02-TRET-ANCHOR-LIVING-KITCHEN",
+        "PA1-S05-TRET-TRANSITION-HALL-LIGHTWELL-WC1"
+      ],
+      "shared_landmarks_with_parent": [
+        "PA1-TRET-KITCHEN-PURIFIER-01"
+      ],
+      "camera_room_id": "PA1-R-TRET-BEP-AN",
+      "local_floor_z_mm": 400,
+      "camera_pos_mm": [
+        8600,
+        4250,
+        1900
+      ],
+      "target_pos_mm": [
+        -200,
+        4250,
+        1550
+      ],
+      "lens_mm_equiv": 24.0,
+      "aspect_ratio": "3:2",
+      "hfov_deg": 73.74,
+      "vfov_deg": 53.13,
+      "pitch_deg": -2.28,
+      "screen_left_party_wall": "AXIS_A_SOUTH",
+      "screen_right_party_wall": "AXIS_B_NORTH",
+      "screen_left_neighbor": "NONE",
+      "screen_right_neighbor": "NONE",
+      "visible_room_ids": [
+        "PA1-R-TRET-BEP-AN",
+        "PA1-R-TRET-HALL-LAUNDRY",
+        "PA1-R-TRET-LIGHTWELL",
+        "PA1-R-TRET-PN1",
+        "PA1-R-TRET-SAN-SAU"
+      ],
+      "visible_asset_ids": [
+        "PA1-TRET-KITCHEN-PURIFIER-01",
+        "PA1-TRET-KITCHEN-FRIDGE-01"
+      ],
+      "left_frame": [
+        {
+          "ref_id": "PA1-TRET-KITCHEN-PURIFIER-01",
+          "kind": "ASSET",
+          "depth_layer": "FOREGROUND",
+          "center_bearing_deg": 31.61,
+          "corner_bearing_range_deg": [
+            21.06,
+            42.6
+          ],
+          "distance_mm": 1526,
+          "spatial_note": "tret (bearing +31.6 deg)"
+        },
+        {
+          "ref_id": "PA1-TRET-KITCHEN-FRIDGE-01",
+          "kind": "ASSET",
+          "depth_layer": "FOREGROUND",
+          "center_bearing_deg": 53.31,
+          "corner_bearing_range_deg": [
+            36.87,
+            67.04
+          ],
+          "distance_mm": 1958,
+          "spatial_note": "tret (bearing +53.3 deg)"
+        }
+      ],
+      "center_frame": [],
+      "right_frame": [],
+      "background_through_openings": [
+        {
+          "via_id": "PA1-OP-TRET-CORRIDOR-REAR-DOOR",
+          "target_room_or_floor_id": "PA1-R-TRET-SAN-SAU",
+          "visible_ref_ids": [],
+          "occlusion_note": "800mm open glass rear corridor door at Axis 5 reveals daylight San Sau patio and tropical foliage."
+        }
+      ],
+      "must_not_appear": [
+        "vanity sink or lavabo blocking walkway",
+        "missing Gieng Troi indoor garden glow",
+        "bedroom door closed hiding PN1 threshold",
+        "dense urban buildings outside back door"
+      ],
+      "reference_inputs": {
+        "camera_map_overlay": "references/camera_map_tret.png",
+        "anchor_image_refs": [
+          "PA1-S02-TRET-ANCHOR-LIVING-KITCHEN.png",
+          "PA1-S05-TRET-TRANSITION-HALL-LIGHTWELL-WC1.png"
+        ]
+      },
+      "caption_vi": "Góc nhìn xuyên suốt đường luồng Tầng Trệt từ cửa ngõ Bếp – Ăn đi thẳng xuống Sân Sau: bên phải là vách kín Trục B phẳng liền mạch, bên trái là máy lọc nước, hốc Giặt sấy – Giếng trời đầy nắng và cửa gỗ Phòng Ngủ 1.",
+      "prompt_en": "Clean photorealistic contemporary Vietnamese residential architectural photography, natural daylight editorial aesthetic (NOT glossy CGI, NOT ultra-luxury showroom). Strictly plumb vertical edges, 3:2 aspect ratio. Camera at 24mm rectilinear lens on Tret (+0.400m) standing at the corridor mouth in Bep-An (X=8600, Y=4250, eye Z=1900) looking straight WEST along the full Axis B circulation spine all the way down the 1050mm corridor out to San Sau. Lighting: 09:45 AM local time, clear bright coastal morning in Nghia Lo, Quang Ngai; Recessed round matte-white LED downlights (3000K) + natural daylight; crisp natural daylight. Materials: Walls in matte warm off-white plaster (#F5F3EE); interior floors in 600x600mm matte light warm greige porcelain tile (#DCD8D0); solid natural warm oak wood accents (#B88B58, matte satin PU finish); doors/windows in slim matte-charcoal powder-coated aluminum (#2B2E31) with clear tempered glass; flush wooden doors in matte oak veneer with brushed stainless lever handles. RIGHT WALL (Axis B North party wall): Continuous smooth blank matte off-white wall running straight from right foreground all the way to the rear wall at Axis 5 (ZERO windows or glass blocks!). LEFT FOREGROUND & AXIS 3 PASSAGE: Just left of the Axis 3 doorway edge sits slim white-and-silver upright RO drinking water purifier (320x400x1050mm) and a glimpse of matte brushed-silver side-by-side double-door refrigerator (900x700x1780mm). Passing through the Axis 3 doorway (X=7000) enters the bright Giat Say / Lavabo & Lightwell zone (left midground wall-hung porcelain vanity mirror & front-loading washer tucked behind the short wing wall, open-top Gieng Troi tropical garden casting soft morning daylight onto the corridor floor, and flush oak door opening on the left past Axis 4 into Bedroom 1). FAR BACKGROUND (X=0): Narrowing cleanly to the 1050mm corridor between PN1's north wall (left) and Axis B wall (right), ending at the open single-leaf black-aluminum clear-glass door onto sunlit San Sau patio and green tropical foliage beyond.",
+      "site_photo_edit_directives": []
+    },
+    {
+      "shot_id": "PA1-S21-TRET-CORRIDOR-BACK-TO-FRONT",
+      "floor_id": "tret",
+      "shot_scope": "INTERIOR",
+      "generation_order": 21,
+      "dag_depth": 2,
+      "generation_role": "TRANSITION_CORRIDOR",
+      "anchor_shot_id": "PA1-S05-TRET-TRANSITION-HALL-LIGHTWELL-WC1",
+      "depends_on_shots": [
+        "PA1-S02-TRET-ANCHOR-LIVING-KITCHEN",
+        "PA1-S03-TRET-REVERSE-KITCHEN-TO-YARD",
+        "PA1-S05-TRET-TRANSITION-HALL-LIGHTWELL-WC1"
+      ],
+      "shared_landmarks_with_parent": [
+        "PA1-TRET-HALL-LAVABO-01"
+      ],
+      "camera_room_id": "PA1-R-TRET-HALL-LAUNDRY",
+      "local_floor_z_mm": 400,
+      "camera_pos_mm": [
+        650,
+        4325,
+        1900
+      ],
+      "target_pos_mm": [
+        14800,
+        3500,
+        1650
+      ],
+      "lens_mm_equiv": 24.0,
+      "aspect_ratio": "3:2",
+      "hfov_deg": 73.74,
+      "vfov_deg": 53.13,
+      "pitch_deg": -1.01,
+      "screen_left_party_wall": "AXIS_B_NORTH",
+      "screen_right_party_wall": "AXIS_A_SOUTH",
+      "screen_left_neighbor": "NONE",
+      "screen_right_neighbor": "NONE",
+      "visible_room_ids": [
+        "PA1-R-TRET-HALL-LAUNDRY",
+        "PA1-R-TRET-BEP-AN",
+        "PA1-R-TRET-PHONG-KHACH",
+        "PA1-R-TRET-STAIRWELL",
+        "PA1-R-TRET-SAN-TRUOC"
+      ],
+      "visible_asset_ids": [
+        "PA1-TRET-HALL-LAVABO-01",
+        "PA1-TRET-LIVING-TV-01",
+        "PA1-TRET-STAIR-01",
+        "PA1-TRET-LIVING-CURTAIN-N"
+      ],
+      "left_frame": [],
+      "center_frame": [
+        {
+          "ref_id": "PA1-TRET-HALL-LAVABO-01",
+          "kind": "ASSET",
+          "depth_layer": "MIDGROUND",
+          "center_bearing_deg": -5.09,
+          "corner_bearing_range_deg": [
+            -8.91,
+            -1.58
+          ],
+          "distance_mm": 6076,
+          "spatial_note": "tret (bearing -5.1 deg)"
+        },
+        {
+          "ref_id": "PA1-TRET-LIVING-TV-01",
+          "kind": "ASSET",
+          "depth_layer": "BACKGROUND",
+          "center_bearing_deg": 0.08,
+          "corner_bearing_range_deg": [
+            -1.3,
+            1.18
+          ],
+          "distance_mm": 11869,
+          "spatial_note": "tret (bearing +0.1 deg)"
+        },
+        {
+          "ref_id": "PA1-TRET-STAIR-01",
+          "kind": "ASSET",
+          "depth_layer": "BACKGROUND",
+          "center_bearing_deg": 3.71,
+          "corner_bearing_range_deg": [
+            1.06,
+            6.55
+          ],
+          "distance_mm": 11650,
+          "spatial_note": "tret (bearing +3.7 deg)"
+        },
+        {
+          "ref_id": "PA1-TRET-LIVING-CURTAIN-N",
+          "kind": "ASSET",
+          "depth_layer": "BACKGROUND",
+          "center_bearing_deg": 0.15,
+          "corner_bearing_range_deg": [
+            -1.04,
+            1.33
+          ],
+          "distance_mm": 14052,
+          "spatial_note": "tret (bearing +0.1 deg)"
+        }
+      ],
+      "right_frame": [],
+      "background_through_openings": [
+        {
+          "via_id": "PA1-OP-TRET-FRONT-DOOR",
+          "target_room_or_floor_id": "PA1-R-TRET-HIEN",
+          "visible_ref_ids": [],
+          "occlusion_note": "Reverse corridor view through Axis 3 into open Bep-An and Phong Khach out to bright Hien & San Truoc."
+        }
+      ],
+      "must_not_appear": [
+        "windows on left Axis B party wall",
+        "solid wall closing off Bep-An corridor opening",
+        "living room TV on wrong south wall"
+      ],
+      "reference_inputs": {
+        "camera_map_overlay": "references/camera_map_tret.png",
+        "anchor_image_refs": [
+          "PA1-S05-TRET-TRANSITION-HALL-LIGHTWELL-WC1.png",
+          "PA1-S03-TRET-REVERSE-KITCHEN-TO-YARD.png",
+          "PA1-S02-TRET-ANCHOR-LIVING-KITCHEN.png"
+        ]
+      },
+      "caption_vi": "Chiều nhìn ngược từ cửa Sân Sau hướng ra mặt tiền: hành lang 1,05m dọc Trục B đi qua khu Giặt sấy – Lavabo và Giếng Trời bên phải, xuyên thẳng qua Bếp – Ăn, vách lam gỗ TV và chân cầu thang tới cửa kính mở ra Sân Trước.",
+      "prompt_en": "Clean photorealistic contemporary Vietnamese residential architectural photography, natural daylight editorial aesthetic (NOT glossy CGI, NOT ultra-luxury showroom). Strictly plumb vertical edges, 3:2 aspect ratio. Camera at 24mm rectilinear lens on Tret (+0.400m) standing inside the rear corridor beside the San Sau exit (X=650, Y=4325, eye Z=1900) looking straight EAST along the Axis B corridor all the way forward through Bep-An and Phong Khach toward Hien. Lighting: 09:45 AM local time, clear bright coastal morning in Nghia Lo, Quang Ngai; Recessed round matte-white LED downlights (3000K) + natural daylight; crisp natural daylight. Materials: Walls in matte warm off-white plaster (#F5F3EE); interior floors in 600x600mm matte light warm greige porcelain tile (#DCD8D0); solid natural warm oak wood accents (#B88B58, matte satin PU finish); doors/windows in slim matte-charcoal powder-coated aluminum (#2B2E31) with clear tempered glass; flush wooden doors in matte oak veneer with brushed stainless lever handles. LEFT WALL (Axis B North party wall): Continuous smooth blank matte off-white party wall running straight East along the entire left side with ZERO windows! RIGHT FOREGROUND (X=650..4200): Solid white north wall of PN1 with light-oak wardrobe cabinet edge and open oak entry door at Axis 4. CENTER-RIGHT MIDGROUND (X=4200..7000): Natural sunlight glowing from the Gieng Troi tropical garden on the right, passing the service zone where wall-hung matte-white porcelain vanity lavabo basin with mirror and matte-black mixer faucet sits cleanly against the Axis 3 return pier! CENTER BACKGROUND BEYOND AXIS 3 (X=7000..14800): Wide open sightline straight through Bep-An and Phong Khach, clearly showing the vertical oak-slat feature wall with floating slim natural oak media shelf (400mm height) beneath a 55-inch ultra-thin matte-black framed wall-mounted LED TV and behind/above it along Axis B solid natural warm oak wood stair treads (#B88B58, 28mm nosing) over crisp matte off-white vertical risers (#F4F2ED) — identical across PA1 and PA2 ascending Westward, ending at ceiling-recessed two-layer floor-length curtains pairing translucent white sheer voile with matte warm-taupe linen blackout drapery beside the bright open front glass doorway out onto Hien and San Truoc.",
+      "site_photo_edit_directives": []
+    },
+    {
+      "shot_id": "PA1-S22-LAU1-CORRIDOR-FRONT-TO-BACK",
+      "floor_id": "lau_1",
+      "shot_scope": "INTERIOR",
+      "generation_order": 22,
+      "dag_depth": 1,
+      "generation_role": "TRANSITION_CORRIDOR",
+      "anchor_shot_id": "PA1-S10-LAU1-TRANSITION-STAIR-HALL-PN3",
+      "depends_on_shots": [
+        "PA1-S10-LAU1-TRANSITION-STAIR-HALL-PN3",
+        "PA1-S12-LAU1-TRANSITION-GIATSAY-THONGTANG-WC2"
+      ],
+      "shared_landmarks_with_parent": [
+        "PA1-OP-LAU1-PN3-WINDOW"
+      ],
+      "camera_room_id": "PA1-R-LAU1-HALL-UPPER",
+      "local_floor_z_mm": 4200,
+      "camera_pos_mm": [
+        9400,
+        4100,
+        5700
+      ],
+      "target_pos_mm": [
+        -200,
+        4200,
+        5350
+      ],
+      "lens_mm_equiv": 24.0,
+      "aspect_ratio": "3:2",
+      "hfov_deg": 73.74,
+      "vfov_deg": 53.13,
+      "pitch_deg": -2.09,
+      "screen_left_party_wall": "AXIS_A_SOUTH",
+      "screen_right_party_wall": "AXIS_B_NORTH",
+      "screen_left_neighbor": "NONE",
+      "screen_right_neighbor": "NONE",
+      "visible_room_ids": [
+        "PA1-R-LAU1-HALL-UPPER",
+        "PA1-R-LAU1-GIAT-SAY",
+        "PA1-R-LAU1-THONG-TANG",
+        "PA1-R-LAU1-PN2",
+        "PA1-R-LAU1-BCONG-SAU"
+      ],
+      "visible_asset_ids": [],
+      "left_frame": [],
+      "center_frame": [],
+      "right_frame": [],
+      "background_through_openings": [
+        {
+          "via_id": "PA1-OP-LAU1-PN3-WINDOW",
+          "target_room_or_floor_id": "PA1-R-LAU1-PN3",
+          "visible_ref_ids": [],
+          "occlusion_note": "PN3 sliding window and open door frame the left foreground of the widened 1900mm landing looking straight West past Giat Say/Thong Tang and PN2 to sunlit Ban Cong Sau."
+        },
+        {
+          "via_id": "PA1-OP-LAU1-CORRIDOR-REAR-DOOR",
+          "target_room_or_floor_id": "PA1-R-LAU1-BCONG-SAU",
+          "visible_ref_ids": [],
+          "occlusion_note": "Single glass rear balcony door at Axis 5 reveals daylight Ban Cong Sau and lush rice-field horizon."
+        }
+      ],
+      "must_not_appear": [
+        "stairwell or glass stair balustrade behind or beside the camera (camera is already west of Step 21)",
+        "freestanding column blocking the landing",
+        "windows on Axis B North party wall",
+        "dense buildings behind rear balcony"
+      ],
+      "reference_inputs": {
+        "camera_map_overlay": "references/camera_map_lau_1.png",
+        "anchor_image_refs": [
+          "PA1-S10-LAU1-TRANSITION-STAIR-HALL-PN3.png",
+          "PA1-S12-LAU1-TRANSITION-GIATSAY-THONGTANG-WC2.png",
+          "PA1-S14-LAU1-ANCHOR-PN2-BCONG-SAU.png"
+        ]
+      },
+      "caption_vi": "Góc nhìn từ sảnh thang tầng 2 (ngay sau bậc 21) đi thẳng về phía hậu: bên phải là tường kín Trục B phẳng liền mạch, bên trái là cửa sổ/cửa đi PN 3, hốc Giặt sấy – Thông Tầng ngập sáng và hành lang 1,05m ra Ban Công Sau.",
+      "prompt_en": "Clean photorealistic contemporary Vietnamese residential architectural photography, natural daylight editorial aesthetic (NOT glossy CGI, NOT ultra-luxury showroom). Strictly plumb vertical edges, 3:2 aspect ratio. Camera at 24mm rectilinear lens on Lau 1 (+4.200m) standing in the widened 1900mm upper landing just WEST of Step 21 (X=9400, Y=4100, eye Z=5700) looking straight WEST all the way down the corridor spine through Giat Say and past PN2 to Ban Cong Sau. Lighting: 09:45 AM local time, clear bright coastal morning in Nghia Lo, Quang Ngai; Recessed round matte-white LED downlights (3000K) + natural daylight; crisp natural daylight. Materials: Walls in matte warm off-white plaster (#F5F3EE); interior floors in 600x600mm matte light warm greige porcelain tile (#DCD8D0); solid natural warm oak wood accents (#B88B58, matte satin PU finish); doors/windows in slim matte-charcoal powder-coated aluminum (#2B2E31) with clear tempered glass; flush wooden doors in matte oak veneer with brushed stainless lever handles. RIGHT WALL (Axis B North party wall): Continuous smooth blank matte off-white plaster wall running unbroken along the entire right side from foreground to Axis 5 rear exit (ZERO columns protruding, ZERO glass stair railings, ZERO windows!). LEFT WALL FOREGROUND (Y=2950): Front-edge edge of the 2-panel matte-black aluminum sliding window into PN3 (PA1-OP-LAU1-PN3-WINDOW) followed by ONE open flush matte-oak wooden entry door into PN3 at X=7050. CENTER & LEFT MIDGROUND (X=7000..4200): Corridor steps past the Axis 3 Giat Say service nook (subtle edge of white wall-hung vanity lavabo & mirror and matte-white front-loading washer behind the short wing pier) bathed in crisp bright vertical daylight pouring down from the open Thong Tang skylight shaft on left, then the flush oak entry door opening into PN2 at X=4150. CENTER BACKGROUND (X=4200..0): Narrowing cleanly to the straight 1050mm rear hallway between PN2's north wall (left) and Axis B wall (right), ending at the open single-leaf glass balcony door revealing bright daylight on Ban Cong Sau and lush tropical green trees & open rice fields in the far distance.",
+      "site_photo_edit_directives": []
+    },
+    {
+      "shot_id": "PA1-S23-LAU1-CORRIDOR-BACK-TO-FRONT",
+      "floor_id": "lau_1",
+      "shot_scope": "INTERIOR",
+      "generation_order": 23,
+      "dag_depth": 1,
+      "generation_role": "TRANSITION_CORRIDOR",
+      "anchor_shot_id": "PA1-S10-LAU1-TRANSITION-STAIR-HALL-PN3",
+      "depends_on_shots": [
+        "PA1-S08-LAU1-ANCHOR-GIAN-THO-BCONG",
+        "PA1-S10-LAU1-TRANSITION-STAIR-HALL-PN3",
+        "PA1-S12-LAU1-TRANSITION-GIATSAY-THONGTANG-WC2"
+      ],
+      "shared_landmarks_with_parent": [
+        "PA1-LAU1-STAIR-RAIL-01"
+      ],
+      "camera_room_id": "PA1-R-LAU1-GIAT-SAY",
+      "local_floor_z_mm": 4200,
+      "camera_pos_mm": [
+        550,
+        4325,
+        5700
+      ],
+      "target_pos_mm": [
+        14800,
+        3500,
+        5400
+      ],
+      "lens_mm_equiv": 24.0,
+      "aspect_ratio": "3:2",
+      "hfov_deg": 73.74,
+      "vfov_deg": 53.13,
+      "pitch_deg": -1.2,
+      "screen_left_party_wall": "AXIS_B_NORTH",
+      "screen_right_party_wall": "AXIS_A_SOUTH",
+      "screen_left_neighbor": "NONE",
+      "screen_right_neighbor": "NONE",
+      "visible_room_ids": [
+        "PA1-R-LAU1-GIAT-SAY",
+        "PA1-R-LAU1-HALL-UPPER",
+        "PA1-R-LAU1-STAIRWELL",
+        "PA1-R-LAU1-GIAN-THO",
+        "PA1-R-LAU1-BCONG-TRUOC"
+      ],
+      "visible_asset_ids": [
+        "PA1-LAU1-HALL-LAVABO-01",
+        "PA1-LAU1-STAIR-RAIL-01",
+        "PA1-LAU1-GT-CURTAIN-N",
+        "PA1-LAU1-BCONG-PLANTER-01"
+      ],
+      "left_frame": [],
+      "center_frame": [
+        {
+          "ref_id": "PA1-LAU1-HALL-LAVABO-01",
+          "kind": "ASSET",
+          "depth_layer": "MIDGROUND",
+          "center_bearing_deg": -4.97,
+          "corner_bearing_range_deg": [
+            -8.73,
+            -1.53
+          ],
+          "distance_mm": 6174,
+          "spatial_note": "lau_1 (bearing -5.0 deg)"
+        },
+        {
+          "ref_id": "PA1-LAU1-STAIR-RAIL-01",
+          "kind": "ASSET",
+          "depth_layer": "BACKGROUND",
+          "center_bearing_deg": 1.73,
+          "corner_bearing_range_deg": [
+            1.06,
+            2.17
+          ],
+          "distance_mm": 11754,
+          "spatial_note": "lau_1 (bearing +1.7 deg)"
+        },
+        {
+          "ref_id": "PA1-LAU1-GT-CURTAIN-N",
+          "kind": "ASSET",
+          "depth_layer": "BACKGROUND",
+          "center_bearing_deg": 0.15,
+          "corner_bearing_range_deg": [
+            -1.03,
+            1.32
+          ],
+          "distance_mm": 14152,
+          "spatial_note": "lau_1 (bearing +0.1 deg)"
+        },
+        {
+          "ref_id": "PA1-LAU1-BCONG-PLANTER-01",
+          "kind": "ASSET",
+          "depth_layer": "BACKGROUND",
+          "center_bearing_deg": 3.41,
+          "corner_bearing_range_deg": [
+            1.51,
+            5.31
+          ],
+          "distance_mm": 15000,
+          "spatial_note": "lau_1 (bearing +3.4 deg)"
+        }
+      ],
+      "right_frame": [],
+      "background_through_openings": [
+        {
+          "via_id": "PA1-OP-LAU1-FRONT-DOOR",
+          "target_room_or_floor_id": "PA1-R-LAU1-GIAN-THO",
+          "visible_ref_ids": [
+            "PA1-LAU1-GT-CURTAIN-N",
+            "PA1-LAU1-BCONG-PLANTER-01"
+          ],
+          "occlusion_note": "Reverse Lầu 1 corridor runs straight past Step 21 descending stairs (left) through the 900mm corridor (right of glass rail) into Gian Tho and Ban Cong Truoc."
+        }
+      ],
+      "must_not_appear": [
+        "stairs rising upward in front of the camera (stairs at Step 21 must DESCEND DOWN to Trệt away from camera)",
+        "freestanding square pillar blocking the corridor at Step 21",
+        "glass rail extending straight across blocking the 900mm right-side corridor",
+        "windows on left Axis B party wall"
+      ],
+      "reference_inputs": {
+        "camera_map_overlay": "references/camera_map_lau_1.png",
+        "anchor_image_refs": [
+          "PA1-S10-LAU1-TRANSITION-STAIR-HALL-PN3.png",
+          "PA1-S08-LAU1-ANCHOR-GIAN-THO-BCONG.png",
+          "PA1-S12-LAU1-TRANSITION-GIATSAY-THONGTANG-WC2.png"
+        ]
+      },
+      "caption_vi": "Chiều nhìn ngược trên Lầu 1 từ cửa Ban Công Sau hướng ra mặt tiền: hành lang 1,05m nối qua khu Giặt sấy – Thông Tầng đến bậc 21 cầu thang đi xuống phía Trệt bên trái (có lan can kính bảo vệ) và thông tiếp qua hành lang 900mm bên phải thẳng tới Gian Thờ & Ban Công Trước.",
+      "prompt_en": "Clean photorealistic contemporary Vietnamese residential architectural photography, natural daylight editorial aesthetic (NOT glossy CGI, NOT ultra-luxury showroom). Strictly plumb vertical edges, 3:2 aspect ratio. Camera at 24mm rectilinear lens on Lau 1 (+4.200m) standing inside the rear corridor beside Ban Cong Sau (X=550, Y=4325, eye Z=5700) looking straight EAST along the Axis B corridor all the way forward past Giat Say, Step 21 stair descending down on left, and through the 900mm corridor into Gian Tho and Ban Cong Truoc. Lighting: 09:45 AM local time, clear bright coastal morning in Nghia Lo, Quang Ngai; Recessed round matte-white LED downlights (3000K) + natural daylight; crisp natural daylight. Materials: Walls in matte warm off-white plaster (#F5F3EE); interior floors in 600x600mm matte light warm greige porcelain tile (#DCD8D0); solid natural warm oak wood accents (#B88B58, matte satin PU finish); doors/windows in slim matte-charcoal powder-coated aluminum (#2B2E31) with clear tempered glass; flush wooden doors in matte oak veneer with brushed stainless lever handles. LEFT WALL (Axis B North party wall): Continuous smooth blank matte off-white wall running unbroken from foreground to Axis 1 front wall with ZERO windows! RIGHT FOREGROUND & MIDGROUND (X=550..7000): Off-white north wall & open flush oak entry door of PN2, then warm vertical daylight pouring from the Thong Tang skylight shaft on the right, passing the Giat Say niche holding wall-hung matte-white porcelain vanity lavabo basin with mirror and matte-black mixer faucet against the Axis 3 return pier! CRITICAL STAIR & CORRIDOR SYNCHRONIZATION AT X=9800 (Center-Left beyond PN3 door & sliding window on right): The 1900mm hall splits naturally into TWO parallel 900mm lanes: LEFT LANE AGAINST AXIS B WALL (Y=3950..4850): Step 21 arrives flush at X=9800 and the oak treads & white risers DESCEND DOWNWARD AWAY FROM THE CAMERA toward Tầng Trệt along the Axis B wall, guarded on its right edge by 12mm clear tempered glass balustrade panels with slim matte-black powder-coated steel posts and handrail (#232527) (NO freestanding square column at Step 21, NO stairs rising up!). RIGHT LANE BESIDE PN3 WALL (Y=2950..3850): Open flat 900mm tiled corridor to the right of the glass rail continuing straight forward into sunlit Gian Tho (with ceiling-recessed two-layer floor-length curtains pairing translucent white sheer voile with matte warm-taupe linen blackout drapery) and through the open front 4-panel folding doors onto Ban Cong Truoc where rectangular balcony masonry planter at the Axis B north-east corner holding a lush upright ornamental green shrub open to the sky is visible.",
+      "site_photo_edit_directives": []
     }
   ]
 }

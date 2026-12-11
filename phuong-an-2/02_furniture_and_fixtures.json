@@ -1018,7 +1018,12 @@
         "customizable_by_homeowner": true
       },
       "canon_material_ref": "sedan_car",
-      "frozen_visual_descriptor": "neutral metallic-silver 5-seat compact sedan (4500x1800x1500mm) parked facing west (-X, nose toward Hien) in the Axis A front yard lane"
+      "frozen_visual_descriptor": "sleek metallic obsidian-black luxury executive sedan (4800x1850x1460mm, modern Mercedes-Benz E-Class / Lexus ES proportions, multi-spoke alloy wheels, blank white license plate) parked facing west (-X, nose toward Hien) in the Axis A front yard lane",
+      "dimensions_mm": {
+        "length": 4800,
+        "width": 1850,
+        "height": 1460
+      }
     },
     {
       "asset_id": "PA2-TRET-SANT-PERGOLA-01",

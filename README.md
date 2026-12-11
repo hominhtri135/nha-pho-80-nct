@@ -1,12 +1,13 @@
 # Bộ Dữ Liệu Lõi Kiến Trúc & Trình Chiếu 3D — Nhà Ở Gia Đình 80 Nguyễn Chí Thanh, Quảng Ngãi
 
 - **Trang trình chiếu trực tuyến cho Chủ đầu tư (Tối ưu điện thoại & người lớn tuổi):**  
-  👉 **[https://hominhtri135.github.io/nha-pho-80-nct/](https://hominhtri135.github.io/nha-pho-80-nct/)** *(mở xem trực tiếp trên điện thoại / máy tính bảng / PC, hoặc xem bản ngoại tuyến tại [`phuong-an-1/PA1_TRINH_CHIEU_CHU_NHA.html`](phuong-an-1/PA1_TRINH_CHIEU_CHU_NHA.html))*
+  - **Phương án 1 (`PA1` — `25/25` góc đã kiểm duyệt QA/QC):** 👉 **[https://hominhtri135.github.io/nha-pho-80-nct/](https://hominhtri135.github.io/nha-pho-80-nct/)** *(bản ngoại tuyến: [`phuong-an-1/PA1_TRINH_CHIEU_CHU_NHA.html`](phuong-an-1/PA1_TRINH_CHIEU_CHU_NHA.html))*
+  - **Phương án 2 (`PA2` — `21/21` góc dựng nhanh chờ rà soát QA/QC):** 👉 **[https://hominhtri135.github.io/nha-pho-80-nct/phuong-an-2/](https://hominhtri135.github.io/nha-pho-80-nct/phuong-an-2/)** *(bản ngoại tuyến: [`phuong-an-2/PA2_TRINH_CHIEU_CHU_NHA.html`](phuong-an-2/PA2_TRINH_CHIEU_CHU_NHA.html))*
 - **Chủ đầu tư:** Ông Hồ Kỳ Nhân
 - **Địa điểm xây dựng:** 80 Nguyễn Chí Thanh, P. Nghĩa Lộ, Tỉnh Quảng Ngãi (`15.123530, 108.778218`)
 - **Hồ sơ nguồn:** [`122026.HSTK CO SO -  PHUONG AN - 80 NCT.pdf`](122026.HSTK%20CO%20SO%20-%20%20PHUONG%20AN%20-%2080%20NCT.pdf) (6 trang A3 — ARCHIDO DESIGN, mã `KT: 05/16`, `12/2026`)
 
-Bộ thư mục này tách bạch **2 phương án mặt bằng cơ sở** thành hai gói dữ liệu chuẩn hóa độc lập (`phuong-an-1/` và `phuong-an-2/`) nhưng dùng chung một chuẩn ánh sáng, vật liệu và quy chuẩn hình học, kèm **trọn bộ `21/21` phối cảnh minh họa Phương án 1** (đã kiểm định QA 8 điểm) và trang trình chiếu di động `docs/`:
+Bộ thư mục này tách bạch **2 phương án mặt bằng cơ sở** thành hai gói dữ liệu chuẩn hóa độc lập (`phuong-an-1/` và `phuong-an-2/`) nhưng dùng chung một chuẩn ánh sáng, vật liệu và quy chuẩn hình học, kèm **trọn bộ `25/25` phối cảnh minh họa Phương án 1** (`23` góc chuẩn CAD bao gồm **4 góc đường luồng nhìn 2 chiều Trước ↔ Sau** trên cả 2 tầng `S20–S23`, mặt tiền vòm cong trắng tinh khôi & sedan đen bóng theo sở thích chủ nhà, hiệu chuẩn bối cảnh Google Street View thực địa, đã kiểm định QA/QC) và **trọn bộ `21/21` phối cảnh dựng nhanh Phương án 2** (`19` góc chuẩn CAD + `2` ảnh cắt lớp 3D `B01`, `B02`) cùng trang trình chiếu di động `docs/`:
 1. Giúp **Chủ nhà** dễ dàng xem, phóng to và hình dung không gian thật từng tầng (kể cả trên điện thoại cho người lớn tuổi) và so sánh công bằng giữa 2 phương án.
 2. Cung cấp đầy đủ tọa độ `3D (mm)`, danh sách vật thể cố định, bản đồ góc máy hiệu chuẩn, và chuỗi prompt theo cây phụ thuộc DAG (`>= 5` góc/tầng) để một **AI Image-Generation Agent** dựng ảnh đồng nhất tuyệt đối giữa mọi góc nhìn.
 
@@ -18,8 +19,8 @@ Mở **[https://hominhtri135.github.io/nha-pho-80-nct/](https://hominhtri135.git
 - **Chỉnh cỡ chữ to/nhỏ:** Thanh công cụ ghim sẵn bộ nút **`Cỡ chữ: A- | A | A+`** (`16px` / `19px` / `23px`, tự động lưu theo thiết bị). Mọi nút bấm đều tối thiểu `48×48px`, độ tương phản cao.
 - **Phóng to từng góc ảnh & bản vẽ (`100%` – `500%` độ phân giải gốc):** Chạm vào bất kỳ phối cảnh, ảnh hiện trạng, hoặc bản vẽ mặt bằng CAD nào để mở khung xem lớn, sau đó **chụm/tách 2 ngón tay**, **chạm 2 lần** (`100% ↔ 225%`), **kéo ngón tay để di chuyển**, hoặc bấm các nút **`+ Phóng to` / `− Thu nhỏ` / `100%`**. Ảnh tự tái kết xuất trực tiếp ở độ phân giải gốc (`3200px` thẻ chú thích & `5220×1660` bản đồ CAD) nên chữ và số luôn sắc nét khi zoom. Vuốt trái/phải khi ở `100%` để chuyển góc kế tiếp.
 - **Chuyển chế độ `Có chú thích` ↔ `Ảnh gốc sạch`:** Xem thẻ trình chiếu kèm mini-map định vị + thuyết minh tiếng Việt, hoặc xem ảnh 3D gốc không chữ.
-- **So sánh Hiện trạng vs Hoàn thiện:** Chuyển giữa **`Song song`** và **`Thanh kéo so sánh`** để đối chiếu ảnh đường phố `03/2025` với mặt tiền hoàn thiện `PA1-S01` (đã tôn nền bằng nhà màu đỏ).
-- **Sơ đồ mặt bằng camera CAD 3 tầng:** Chạm vào bản vẽ `Tầng Trệt`, `Lầu 1`, `Tầng Mái` để phóng to đọc kích thước `mm`, hoặc bấm trực tiếp mã góc (`S01`–`S19`, `B01`, `B02`) để nhảy tới phối cảnh tương ứng.
+- **So sánh Hiện trạng vs Hoàn thiện:** Chuyển giữa **`Song song`** và **`Thanh kéo so sánh`** để đối chiếu ảnh đường phố `03/2025` với mặt tiền hoàn thiện `PA1-S01` (đã tôn nền phẳng bằng nhà màu đỏ & mép sân bê tông tiếp giáp mặt đường nhựa Nguyễn Chí Thanh, mặt tiền vòm cong trắng tinh khôi, cổng vòm nan gỗ và xe sedan đen hạng sang).
+- **Sơ đồ mặt bằng camera CAD 3 tầng:** Chạm vào bản vẽ `Tầng Trệt`, `Lầu 1`, `Tầng Mái` để phóng to đọc kích thước `mm`, hoặc bấm trực tiếp mã góc (`S01`–`S23`, `B01`, `B02` ở PA1; `S01`–`S19`, `B01`, `B02` ở PA2) để nhảy tới phối cảnh tương ứng.
 
 ---
 
@@ -35,12 +36,11 @@ nha-pho-80-nct/
 ├── validate_data.py                         # Script kiểm định toán học tự động (Python 3 chuẩn)
 ├── docs/                                    # Gói web tĩnh nhẹ cho GitHub Pages (WebP tối ưu di động)
 │   ├── .nojekyll
-│   ├── index.html                           # Lookbook di động tương tác đầy đủ 21/21 góc PA1
-│   └── assets/
-│       ├── raw/*.webp                       # 21 ảnh phối cảnh gốc nén WebP (quality=90)
-│       ├── annotated/*.webp                 # 21 thẻ trình chiếu Ultra-HD 3200px nén WebP (quality=97)
-│       ├── maps/camera_map_*.webp           # 3 bản đồ vị trí camera CAD gốc 5220×1660 (WebP lossless)
-│       └── site_{streetview,satellite}_80nct.jpg
+│   ├── index.html                           # Lookbook di động tương tác 25/25 góc PA1 (có nút chuyển PA2)
+│   ├── assets/                              # WebP 25 ảnh gốc, 25 thẻ 3200px, 3 bản đồ CAD PA1
+│   └── phuong-an-2/                         # Lookbook di động 21/21 góc PA2 (bản dựng nhanh chờ QA/QC)
+│       ├── index.html
+│       └── assets/{raw,annotated,maps}/*.webp
 ├── phuong-an-1/                             # Dữ liệu & bộ ảnh đầy đủ Phương án 1 (nhà 15,0m — Gian Thờ Lầu 1)
 │   ├── PA1_TRINH_CHIEU_CHU_NHA.html         # Trình chiếu ngoại tuyến dùng ảnh PNG full-res
 │   ├── 00_TONG_QUAN_CHO_CHU_NHA.md          # Diễn giải tiếng Việt 3 phần (Cố định CAD / Tùy chỉnh / Thiếu sót)
@@ -57,19 +57,27 @@ nha-pho-80-nct/
 │   │   ├── site_satellite_80nct.jpg               # Ảnh vệ tinh Google thực tế
 │   │   └── site_streetview_80nct.jpg              # Ảnh đường phố Nguyễn Chí Thanh (03/2025)
 │   └── renders/
-│       ├── DANH_MUC_ANH_PA1.md              # Bảng danh mục 21 góc ảnh PA1 (liên kết raw & annotated)
-│       ├── qa_audit_report.json             # Báo cáo kiểm toán QA 21/21 góc (COMPLETED_21_OF_21)
-│       ├── raw/*.png                        # 21 ảnh phối cảnh 3D gốc (1248x832 PNG)
-│       └── annotated/*.png                  # 21 thẻ trình chiếu phòng thu Ultra-HD có chú thích & mini-map (3200px)
-└── phuong-an-2/                             # Dữ liệu chuẩn cho Phương án 2 (nhà 14,0m — Tủ thờ Trệt, PN Lầu 1 rộng)
-    └── (cùng cấu trúc 18 file như phuong-an-1/)
+│       ├── DANH_MUC_ANH_PA1.md              # Bảng danh mục 25 góc ảnh PA1 (liên kết raw & annotated)
+│       ├── qa_audit_report.json             # Báo cáo kiểm toán QA 25/25 góc (COMPLETED_25_OF_25)
+│       ├── raw/*.png                        # 25 ảnh phối cảnh 3D gốc (PNG tỷ lệ 3:2)
+│       └── annotated/*.png                  # 25 thẻ trình chiếu phòng thu Ultra-HD có chú thích & mini-map (3200px)
+└── phuong-an-2/                             # Dữ liệu & bộ ảnh dựng nhanh Phương án 2 (nhà 14,0m — PN 4,65m)
+    ├── PA2_TRINH_CHIEU_CHU_NHA.html         # Trình chiếu ngoại tuyến dùng ảnh PNG full-res
+    ├── 00..07, references/                  # Cùng cấu trúc dữ liệu CAD & ảnh thực địa như PA1
+    └── renders/
+        ├── DANH_MUC_ANH_PA2.md              # Bảng danh mục 21 góc ảnh PA2
+        ├── qa_audit_report.json             # Trạng thái bản dựng nhanh (FAST_DRAFT_21_OF_21_PENDING_QA_QC)
+        ├── raw/*.png                        # 21 ảnh phối cảnh 3D gốc (PNG tỷ lệ 3:2)
+        └── annotated/*.png                  # 21 thẻ trình chiếu phòng thu Ultra-HD có chú thích & mini-map (3200px)
 ```
 
 ---
 
 ## 3. Tài Liệu Kiến Trúc Dành Cho Chủ Nhà
 
-1. **Xem trực tiếp bộ ảnh hoàn thiện PA1:** Mở [`https://hominhtri135.github.io/nha-pho-80-nct/`](https://hominhtri135.github.io/nha-pho-80-nct/) hoặc đọc [`phuong-an-1/renders/DANH_MUC_ANH_PA1.md`](phuong-an-1/renders/DANH_MUC_ANH_PA1.md).
+1. **Xem trực tiếp bộ ảnh hoàn thiện PA1 & dựng nhanh PA2:**  
+   - PA1: [`https://hominhtri135.github.io/nha-pho-80-nct/`](https://hominhtri135.github.io/nha-pho-80-nct/) · [`phuong-an-1/renders/DANH_MUC_ANH_PA1.md`](phuong-an-1/renders/DANH_MUC_ANH_PA1.md)  
+   - PA2 (Bản dựng nhanh): [`https://hominhtri135.github.io/nha-pho-80-nct/phuong-an-2/`](https://hominhtri135.github.io/nha-pho-80-nct/phuong-an-2/) · [`phuong-an-2/renders/DANH_MUC_ANH_PA2.md`](phuong-an-2/renders/DANH_MUC_ANH_PA2.md)
 2. **So sánh 2 phương án:** Xem [`SO_SANH_2_PHUONG_AN.md`](SO_SANH_2_PHUONG_AN.md) để đối chiếu nhanh từng tầng, điểm mạnh/đánh đổi thực tế giữa PA1 và PA2.
 3. **Đọc chi tiết từng phương án:** [`phuong-an-1/00_TONG_QUAN_CHO_CHU_NHA.md`](phuong-an-1/00_TONG_QUAN_CHO_CHU_NHA.md) và [`phuong-an-2/00_TONG_QUAN_CHO_CHU_NHA.md`](phuong-an-2/00_TONG_QUAN_CHO_CHU_NHA.md). Mỗi tài liệu tách rõ:
    - **Phần 1:** Kích thước và bố cục cố định theo bản vẽ kiến trúc CAD.
