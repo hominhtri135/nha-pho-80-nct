@@ -7,23 +7,25 @@
   <style>
     :root {
       --slate: #1E242B;
-      --slate-deep: #151A20;
-      --slate-mid: #2B333D;
+      --slate-2: #2A323C;
       --gold: #C29B6C;
-      --gold-soft: #E8D5BA;
+      --gold-dark: #8C6432;
+      --gold-soft: #F3E8D8;
       --cream: #FAF9F6;
       --card: #FFFFFF;
-      --ink: #1F242B;
-      --muted: #5A626E;
-      --border: #E5E1D8;
+      --border: #DCD5C7;
+      --text: #1A1F26;
+      --muted: #4B535D;
+      --teal: #1E5449;
+      --bronze: #7A542E;
       --ok-bg: #EAF6EF;
       --ok-ink: #1A6B3C;
       --ok-bd: #B6DEC6;
       --draft-bg: #FFF5E6;
       --draft-ink: #8C5200;
       --draft-bd: #EFCF9B;
-      --font-scale: 1;
-      --radius: 16px;
+      --text-scale: 1;
+      --shadow: 0 6px 20px rgba(20, 26, 33, 0.06);
     }
 
     *, *::before, *::after {
@@ -31,21 +33,26 @@
     }
 
     html {
-      font-size: calc(16px * var(--font-scale));
-      -webkit-text-size-adjust: 100%;
+      font-size: 16px;
       scroll-behavior: smooth;
+      -webkit-text-size-adjust: 100%;
+      max-width: 100%;
+      overflow-x: clip;
     }
 
     body {
       margin: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      max-width: 100%;
+      overflow-x: clip;
+      font-family: 'Noto Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
       background: var(--cream);
-      color: var(--ink);
-      line-height: 1.55;
-      overflow-x: hidden;
+      color: var(--text);
+      font-size: 15px;
+      line-height: 1.58;
+      overflow-wrap: break-word;
     }
 
-    img {
+    img, svg {
       display: block;
       max-width: 100%;
       height: auto;
@@ -55,19 +62,32 @@
       color: inherit;
     }
 
-    .wrap {
-      width: 100%;
-      max-width: 1180px;
-      margin: 0 auto;
-      padding: 0 14px;
+    button {
+      font-family: inherit;
+      touch-action: manipulation;
     }
 
-    /* Top Hero Banner */
+    section, header, footer, .container,
+    .kpi-grid > *, .plan-grid > *, .plan-card, .plan-body,
+    .cad-sheet-card, .cad-sheet-head > *, .cmp-mcard-grid > *,
+    .site-card > *, .cad-lb-title-wrap {
+      min-width: 0;
+      max-width: 100%;
+    }
+
+    /* Mobile-First Base Container (0px+ / 320px+) */
+    .container {
+      width: 100%;
+      margin: 0 auto;
+      padding: 0 12px;
+    }
+
+    /* Hero */
     .hero {
-      background: linear-gradient(155deg, var(--slate-deep) 0%, var(--slate) 58%, #29323D 100%);
-      color: #F7F5F0;
-      padding: 14px 0 20px;
+      background: linear-gradient(135deg, #171C22 0%, #242C36 100%);
+      color: #FFFFFF;
       border-bottom: 3px solid var(--gold);
+      padding: 14px 0 12px;
     }
 
     .hero-top {
@@ -75,38 +95,38 @@
       flex-wrap: wrap;
       align-items: center;
       justify-content: space-between;
-      gap: 10px;
-      margin-bottom: 12px;
+      gap: 8px;
+      margin-bottom: 8px;
     }
 
     .brand-tag {
       display: inline-flex;
       align-items: center;
       gap: 6px;
-      font-size: 0.75rem;
+      font-size: 10.5px;
       font-weight: 700;
-      letter-spacing: 0.04em;
+      letter-spacing: 0.3px;
       text-transform: uppercase;
-      color: var(--gold-soft);
-      background: rgba(194, 155, 108, 0.14);
-      border: 1px solid rgba(194, 155, 108, 0.45);
-      padding: 5px 10px;
+      line-height: 1.35;
+      color: #F7DFBC;
+      background: rgba(194, 155, 108, 0.2);
+      border: 1px solid rgba(194, 155, 108, 0.55);
+      padding: 4px 10px;
       border-radius: 999px;
-      max-width: 100%;
     }
 
     .text-scale-bar {
       display: inline-flex;
       align-items: center;
-      gap: 4px;
+      gap: 3px;
       background: rgba(255, 255, 255, 0.08);
-      border: 1px solid rgba(255, 255, 255, 0.18);
-      padding: 4px 6px;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      padding: 3px 5px;
       border-radius: 999px;
     }
 
     .scale-label {
-      font-size: 0.72rem;
+      font-size: 11px;
       color: #D7DCE2;
       padding: 0 4px;
       font-weight: 600;
@@ -117,10 +137,11 @@
       border: 1px solid transparent;
       background: transparent;
       color: #FFFFFF;
-      font-size: 0.8rem;
+      font-size: 12px;
       font-weight: 800;
-      min-width: 34px;
-      min-height: 32px;
+      min-width: 30px;
+      height: 28px;
+      padding: 0 7px;
       border-radius: 999px;
       cursor: pointer;
       transition: background 0.15s ease, color 0.15s ease;
@@ -133,17 +154,18 @@
     }
 
     .hero h1 {
-      margin: 0 0 6px;
-      font-size: 1.38rem;
-      line-height: 1.26;
+      margin: 8px 0 5px;
+      font-size: clamp(19px, 5vw, 28px);
+      line-height: 1.28;
       font-weight: 800;
       color: #FFFFFF;
     }
 
     .hero-sub {
-      margin: 0 0 14px;
-      font-size: 0.92rem;
-      color: #D5DCE4;
+      margin: 0;
+      font-size: calc(13.5px * var(--text-scale));
+      line-height: 1.48;
+      color: #DCE3EB;
       max-width: 780px;
     }
 
@@ -151,73 +173,92 @@
       display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
       gap: 8px;
+      margin-top: 12px;
     }
 
     .kpi-item {
-      background: rgba(255, 255, 255, 0.06);
-      border: 1px solid rgba(255, 255, 255, 0.12);
-      border-radius: 12px;
-      padding: 9px 11px;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: 10px;
+      padding: 8px 10px;
     }
 
     .kpi-label {
       display: block;
-      font-size: 0.72rem;
-      color: #BAC3CE;
-      margin-bottom: 2px;
+      font-size: 10px;
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
+      color: #E7C99C;
+      font-weight: 700;
     }
 
     .kpi-val {
       display: block;
-      font-size: 0.94rem;
+      margin-top: 2px;
+      font-size: calc(13px * var(--text-scale));
       font-weight: 800;
-      color: var(--gold-soft);
-      line-height: 1.25;
+      color: #FFFFFF;
+      line-height: 1.28;
     }
 
     .kpi-note {
       display: block;
-      font-size: 0.72rem;
-      color: #CFD6DF;
+      font-size: calc(11.5px * var(--text-scale));
+      color: #C9D2DC;
       margin-top: 2px;
+      line-height: 1.32;
     }
 
     /* Main Sections */
     main {
-      padding: 18px 0 36px;
+      padding: 0;
     }
 
-    .sec-head {
-      margin: 0 0 12px;
+    .section {
+      padding: 14px 0;
     }
 
-    .sec-title {
-      margin: 0 0 3px;
-      font-size: 1.15rem;
+    .section-title {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 17px;
       font-weight: 800;
+      margin: 0 0 6px;
       color: var(--slate);
+      line-height: 1.3;
     }
 
-    .sec-desc {
-      margin: 0;
-      font-size: 0.88rem;
+    .section-title::before {
+      content: "";
+      width: 4px;
+      height: 1.15em;
+      border-radius: 2px;
+      background: var(--gold);
+      display: inline-block;
+      flex-shrink: 0;
+    }
+
+    .section-desc {
+      margin: 0 0 12px;
       color: var(--muted);
+      font-size: calc(13.5px * var(--text-scale));
+      line-height: 1.48;
     }
 
     /* Option Selector Cards (entire card is a single link) */
     .plan-grid {
       display: grid;
       grid-template-columns: minmax(0, 1fr);
-      gap: 16px;
-      margin-bottom: 26px;
+      gap: 14px;
     }
 
     .plan-card {
       background: var(--card);
       border: 1.5px solid var(--border);
-      border-radius: var(--radius);
+      border-radius: 12px;
       overflow: hidden;
-      box-shadow: 0 6px 20px rgba(20, 26, 33, 0.06);
+      box-shadow: var(--shadow);
       display: flex;
       flex-direction: column;
       text-decoration: none;
@@ -229,7 +270,7 @@
     .plan-card:focus-visible {
       transform: translateY(-2px);
       border-color: var(--gold);
-      box-shadow: 0 10px 28px rgba(20, 26, 33, 0.12);
+      box-shadow: 0 10px 26px rgba(20, 26, 33, 0.11);
       outline: 2px solid rgba(194, 155, 108, 0.45);
       outline-offset: 2px;
     }
@@ -259,20 +300,20 @@
 
     .cover-pill {
       position: absolute;
-      left: 10px;
-      bottom: 10px;
+      left: 8px;
+      bottom: 8px;
       background: rgba(21, 26, 32, 0.86);
       color: #FFFFFF;
-      font-size: 0.75rem;
+      font-size: 11px;
       font-weight: 700;
-      padding: 5px 10px;
+      padding: 4px 9px;
       border-radius: 999px;
       border: 1px solid rgba(255, 255, 255, 0.22);
       backdrop-filter: blur(4px);
     }
 
     .plan-body {
-      padding: 14px 15px 16px;
+      padding: 12px 13px 14px;
       display: flex;
       flex-direction: column;
       flex: 1 1 auto;
@@ -283,11 +324,11 @@
       align-items: center;
       align-self: flex-start;
       gap: 5px;
-      font-size: 0.76rem;
+      font-size: 11px;
       font-weight: 800;
-      padding: 4px 10px;
+      padding: 3px 9px;
       border-radius: 999px;
-      margin-bottom: 8px;
+      margin-bottom: 6px;
       max-width: 100%;
     }
 
@@ -305,41 +346,43 @@
 
     .plan-title {
       margin: 0 0 4px;
-      font-size: 1.18rem;
+      font-size: calc(15.5px * var(--text-scale));
       font-weight: 800;
       color: var(--slate);
-      line-height: 1.3;
+      line-height: 1.32;
     }
 
     .plan-subtitle {
-      margin: 0 0 11px;
-      font-size: 0.86rem;
+      margin: 0 0 9px;
+      font-size: calc(12.5px * var(--text-scale));
       color: var(--muted);
       font-weight: 600;
+      line-height: 1.4;
     }
 
     .plan-bullets {
-      margin: 0 0 15px;
-      padding-left: 18px;
-      font-size: 0.9rem;
+      margin: 0 0 12px;
+      padding-left: 17px;
+      font-size: calc(13px * var(--text-scale));
+      line-height: 1.48;
       color: #2B333C;
       flex: 1 1 auto;
     }
 
     .plan-bullets li {
-      margin-bottom: 6px;
+      margin-bottom: 5px;
     }
 
     .plan-cta {
       display: flex;
       align-items: center;
       justify-content: center;
-      gap: 8px;
+      gap: 6px;
       width: 100%;
-      min-height: 48px;
-      padding: 11px 16px;
-      border-radius: 12px;
-      font-size: 0.96rem;
+      height: 40px;
+      padding: 0 14px;
+      border-radius: 10px;
+      font-size: 13.5px;
       font-weight: 800;
       text-align: center;
       transition: filter 0.15s ease;
@@ -369,26 +412,44 @@
     .cad-section {
       background: var(--card);
       border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 15px;
-      margin-bottom: 24px;
-      box-shadow: 0 4px 14px rgba(20, 26, 33, 0.04);
+      border-radius: 12px;
+      padding: 12px;
+      box-shadow: var(--shadow);
     }
 
     .cad-controls {
       display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin: 0 0 12px;
+      padding: 8px 10px;
+      background: #F6F4EE;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+    }
+
+    .cad-tabs {
+      display: flex;
+      flex-wrap: nowrap;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      scrollbar-width: none;
+      gap: 6px;
+      max-width: 100%;
+    }
+
+    .cad-tabs::-webkit-scrollbar {
+      display: none;
+    }
+
+    .cad-sub-controls {
+      display: flex;
       flex-wrap: wrap;
       align-items: center;
       justify-content: space-between;
-      gap: 10px;
-      margin: 12px 0 14px;
-      padding: 10px 11px;
-      background: #F6F4EE;
-      border: 1px solid var(--border);
-      border-radius: 12px;
+      gap: 6px;
     }
 
-    .cad-tabs,
     .cad-mode-group {
       display: flex;
       flex-wrap: wrap;
@@ -396,16 +457,32 @@
       align-items: center;
     }
 
-    .cad-tab,
-    .cad-mode-btn {
+    .cad-tab {
       appearance: none;
+      flex: 0 0 auto;
+      white-space: nowrap;
       border: 1px solid #D3CEC2;
       background: #FFFFFF;
       color: var(--slate);
-      font-size: 0.84rem;
+      font-size: 12.5px;
       font-weight: 800;
-      min-height: 40px;
-      padding: 7px 13px;
+      height: 34px;
+      padding: 0 11px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+    }
+
+    .cad-mode-btn {
+      appearance: none;
+      white-space: nowrap;
+      border: 1px solid #D3CEC2;
+      background: #FFFFFF;
+      color: var(--slate);
+      font-size: 12px;
+      font-weight: 800;
+      height: 32px;
+      padding: 0 10px;
       border-radius: 999px;
       cursor: pointer;
       transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
@@ -427,16 +504,17 @@
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      gap: 6px;
-      min-height: 40px;
-      padding: 7px 13px;
-      border-radius: 10px;
+      gap: 5px;
+      height: 32px;
+      padding: 0 10px;
+      border-radius: 8px;
       background: #FFFFFF;
       border: 1px solid #C9C1B2;
       color: var(--slate);
-      font-size: 0.82rem;
+      font-size: 12px;
       font-weight: 800;
       text-decoration: none;
+      white-space: nowrap;
       transition: border-color 0.15s ease, background 0.15s ease;
     }
 
@@ -448,13 +526,13 @@
     .cad-sheets-stack {
       display: flex;
       flex-direction: column;
-      gap: 14px;
+      gap: 12px;
     }
 
     .cad-sheet-card {
       border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 12px;
+      border-radius: 10px;
+      padding: 10px 11px;
       background: #FDFCF9;
     }
 
@@ -463,8 +541,8 @@
       flex-wrap: wrap;
       align-items: flex-start;
       justify-content: space-between;
-      gap: 10px;
-      margin-bottom: 10px;
+      gap: 8px;
+      margin-bottom: 8px;
     }
 
     .cad-sheet-meta {
@@ -474,11 +552,11 @@
 
     .cad-plan-badge {
       display: inline-block;
-      font-size: 0.72rem;
+      font-size: 10.5px;
       font-weight: 800;
       text-transform: uppercase;
-      letter-spacing: 0.03em;
-      padding: 3px 9px;
+      letter-spacing: 0.3px;
+      padding: 2px 8px;
       border-radius: 999px;
       margin-bottom: 4px;
     }
@@ -497,35 +575,36 @@
 
     .cad-sheet-title {
       margin: 0 0 3px;
-      font-size: 1rem;
+      font-size: calc(14.5px * var(--text-scale));
       font-weight: 800;
       color: var(--slate);
-      line-height: 1.3;
+      line-height: 1.32;
     }
 
     .cad-sheet-spec {
       margin: 0;
-      font-size: 0.82rem;
+      font-size: calc(12.5px * var(--text-scale));
+      line-height: 1.42;
       color: var(--muted);
     }
 
     .cad-sheet-actions {
       display: flex;
       flex-wrap: wrap;
-      gap: 8px;
+      gap: 6px;
       align-items: center;
     }
 
     .cad-zoom-trigger {
       appearance: none;
-      border: 1.5px solid var(--slate);
+      border: 1px solid var(--slate);
       background: var(--slate);
       color: #FFFFFF;
-      font-size: 0.82rem;
+      font-size: 12px;
       font-weight: 800;
-      min-height: 40px;
-      padding: 7px 13px;
-      border-radius: 10px;
+      height: 34px;
+      padding: 0 11px;
+      border-radius: 8px;
       cursor: pointer;
     }
 
@@ -536,13 +615,13 @@
     .cad-goto-link {
       display: inline-flex;
       align-items: center;
-      min-height: 40px;
-      padding: 7px 12px;
-      border-radius: 10px;
+      height: 34px;
+      padding: 0 11px;
+      border-radius: 8px;
       border: 1px solid #CFC8B8;
       background: #FFFFFF;
       color: var(--slate);
-      font-size: 0.82rem;
+      font-size: 12px;
       font-weight: 800;
       text-decoration: none;
     }
@@ -558,7 +637,7 @@
       appearance: none;
       padding: 6px;
       border: 1px solid #DCD7CC;
-      border-radius: 10px;
+      border-radius: 8px;
       background: #FFFFFF;
       cursor: zoom-in;
       text-align: center;
@@ -573,13 +652,13 @@
     .cad-preview-btn img {
       width: 100%;
       height: auto;
-      border-radius: 6px;
+      border-radius: 5px;
     }
 
     .cad-tap-hint {
       display: inline-block;
-      margin-top: 6px;
-      font-size: 0.76rem;
+      margin-top: 5px;
+      font-size: 11.5px;
       font-weight: 700;
       color: #49525E;
     }
@@ -658,6 +737,7 @@
       min-height: 0;
       overflow: auto;
       -webkit-overflow-scrolling: touch;
+      touch-action: pan-x pan-y;
       background: #1B2027;
       display: flex;
       padding: 10px;
@@ -736,18 +816,15 @@
     .cmp-box {
       background: var(--card);
       border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 15px;
-      margin-bottom: 22px;
-      box-shadow: 0 4px 14px rgba(20, 26, 33, 0.04);
+      border-radius: 12px;
+      padding: 12px;
+      box-shadow: var(--shadow);
     }
 
     .cmp-toolbar {
       display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
+      flex-direction: column;
+      gap: 8px;
       margin-bottom: 12px;
     }
 
@@ -762,11 +839,11 @@
       border: 1px solid var(--border);
       background: var(--cream);
       color: var(--slate);
-      font-size: 0.8rem;
+      font-size: 12px;
       font-weight: 700;
-      padding: 7px 12px;
+      height: 32px;
+      padding: 0 11px;
       border-radius: 999px;
-      min-height: 36px;
       cursor: pointer;
     }
 
@@ -780,23 +857,24 @@
     .cmp-mobile-list {
       display: flex;
       flex-direction: column;
-      gap: 10px;
+      gap: 9px;
     }
 
     .cmp-mcard {
       border: 1px solid var(--border);
-      border-radius: 12px;
+      border-radius: 10px;
       padding: 10px 11px;
       background: #FCFBFA;
     }
 
     .cmp-mcard-head {
-      font-size: 0.92rem;
+      font-size: calc(13.5px * var(--text-scale));
       font-weight: 800;
       color: var(--slate);
-      margin-bottom: 8px;
+      margin-bottom: 7px;
       padding-bottom: 5px;
       border-bottom: 1px solid #ECE8DF;
+      line-height: 1.32;
     }
 
     .cmp-mcard-grid {
@@ -808,8 +886,9 @@
 
     .cmp-mcell {
       padding: 7px 9px;
-      border-radius: 9px;
-      font-size: 0.85rem;
+      border-radius: 8px;
+      font-size: calc(12.5px * var(--text-scale));
+      line-height: 1.42;
     }
 
     .cmp-mcell p {
@@ -828,18 +907,20 @@
 
     .cmp-mlabel {
       display: block;
-      font-size: 0.72rem;
+      font-size: 10.5px;
       font-weight: 800;
       text-transform: uppercase;
+      letter-spacing: 0.3px;
       color: var(--muted);
     }
 
     .cmp-mcard-note {
-      font-size: 0.82rem;
+      font-size: calc(12px * var(--text-scale));
+      line-height: 1.4;
       color: #3D454F;
       background: #F4F1EA;
       padding: 6px 8px;
-      border-radius: 8px;
+      border-radius: 7px;
     }
 
     /* Desktop Comparison Table (hidden < 768px) */
@@ -853,7 +934,8 @@
     .cmp-table {
       width: 100%;
       border-collapse: collapse;
-      font-size: 0.88rem;
+      font-size: calc(13px * var(--text-scale));
+      line-height: 1.48;
     }
 
     .cmp-table th,
@@ -868,15 +950,15 @@
       background: var(--slate);
       color: #FFFFFF;
       font-weight: 800;
-      font-size: 0.84rem;
+      font-size: 13px;
     }
 
     .cmp-table thead th:first-child {
-      border-top-left-radius: 10px;
+      border-top-left-radius: 8px;
     }
 
     .cmp-table thead th:last-child {
-      border-top-right-radius: 10px;
+      border-top-right-radius: 8px;
     }
 
     .cmp-table tbody th {
@@ -903,10 +985,9 @@
     .site-card {
       background: var(--card);
       border: 1px solid var(--border);
-      border-radius: var(--radius);
+      border-radius: 12px;
       overflow: hidden;
-      box-shadow: 0 4px 14px rgba(20, 26, 33, 0.04);
-      margin-bottom: 22px;
+      box-shadow: var(--shadow);
       display: grid;
       grid-template-columns: minmax(0, 1fr);
     }
@@ -934,28 +1015,23 @@
       position: absolute;
       left: 8px;
       bottom: 8px;
-      background: rgba(18, 22, 27, 0.82);
+      background: rgba(18, 22, 27, 0.84);
       color: #FFFFFF;
-      font-size: 0.72rem;
+      font-size: 11px;
       font-weight: 700;
       padding: 3px 8px;
-      border-radius: 6px;
+      border-radius: 5px;
     }
 
     .site-info {
-      padding: 14px 15px 16px;
-    }
-
-    .site-info h2 {
-      margin: 0 0 6px;
-      font-size: 1.06rem;
-      color: var(--slate);
+      padding: 12px 13px 14px;
     }
 
     .site-info ul {
       margin: 8px 0 0;
-      padding-left: 18px;
-      font-size: 0.88rem;
+      padding-left: 17px;
+      font-size: calc(13px * var(--text-scale));
+      line-height: 1.48;
       color: #2E3640;
     }
 
@@ -963,23 +1039,25 @@
       margin-bottom: 5px;
     }
 
-    /* Tip Footer */
+    /* Footer matching PA1 & PA2 */
     .portal-footer {
-      border-top: 1px solid var(--border);
-      padding-top: 14px;
-      font-size: 0.82rem;
-      color: var(--muted);
+      background: var(--slate);
+      color: #C7D0DA;
+      padding: 18px 0;
+      font-size: 12.5px;
+      margin-top: 16px;
+      border-top: 3px solid var(--gold);
+    }
+
+    .portal-footer-inner {
       display: flex;
       flex-wrap: wrap;
       justify-content: space-between;
-      gap: 8px;
+      gap: 6px;
     }
 
-    /* Responsive Breakpoints */
+    /* === PROGRESSIVE MOBILE-FIRST BREAKPOINTS (matching PA1 & PA2) === */
     @media (min-width: 480px) {
-      .wrap {
-        padding: 0 18px;
-      }
       .cmp-mcard-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
       }
@@ -988,20 +1066,44 @@
       }
     }
 
-    @media (min-width: 768px) {
-      .hero {
-        padding: 18px 0 24px;
+    @media (min-width: 640px) {
+      .container {
+        padding: 0 16px;
       }
-      .hero h1 {
-        font-size: 1.72rem;
+      .section {
+        padding: 18px 0;
+      }
+      .section-title {
+        font-size: 18.5px;
+      }
+      .cad-section,
+      .cmp-box {
+        padding: 16px;
+      }
+    }
+
+    @media (min-width: 768px) {
+      .container {
+        max-width: 960px;
+        padding: 0 20px;
+      }
+      .hero {
+        padding: 22px 0 20px;
       }
       .kpi-grid {
         grid-template-columns: repeat(4, minmax(0, 1fr));
         gap: 10px;
       }
+      .kpi-item {
+        padding: 10px 12px;
+      }
       .plan-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 20px;
+        gap: 16px;
+      }
+      .cad-tabs {
+        flex-wrap: wrap;
+        overflow-x: visible;
       }
       .cmp-mobile-list {
         display: none;
@@ -1022,11 +1124,27 @@
     }
 
     @media (min-width: 1024px) {
-      .wrap {
+      .container {
+        max-width: 1180px;
         padding: 0 24px;
       }
-      .hero h1 {
-        font-size: 1.92rem;
+      .section {
+        padding: 24px 0;
+      }
+      .section-title {
+        font-size: 20px;
+      }
+      .cad-controls {
+        flex-direction: row;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+      }
+      .cmp-toolbar {
+        flex-direction: row;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
       }
       .site-photos {
         grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -1037,57 +1155,87 @@
       }
     }
 
-    /* Mobile Landscape Guard (avoid cramped viewport overflow) */
+    @media (min-width: 1280px) {
+      .container {
+        max-width: 1340px;
+      }
+    }
+
+    /* === MOBILE LANDSCAPE OVERRIDES (<= 520px HEIGHT — LAST IN CASCADE) === */
     @media (max-height: 520px) and (orientation: landscape) {
+      .container {
+        max-width: 100%;
+        padding: 0 max(12px, env(safe-area-inset-right)) 0 max(12px, env(safe-area-inset-left));
+      }
       .hero {
-        padding: 10px 0 12px;
+        padding: 10px 0;
       }
       .hero h1 {
-        font-size: 1.24rem;
+        font-size: 18px;
+        margin: 6px 0 4px;
       }
-      .hero-sub {
-        margin-bottom: 10px;
-        font-size: 0.84rem;
+      .kpi-grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 6px;
+        margin-top: 8px;
+      }
+      .kpi-item {
+        padding: 6px 8px;
       }
       .plan-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+      }
+      .plan-body {
+        padding: 9px 10px 10px;
+      }
+      .plan-bullets {
+        font-size: calc(12px * var(--text-scale));
+        margin-bottom: 8px;
+      }
+      .plan-cta {
+        height: 34px;
+        font-size: 12px;
       }
       .cad-lb-top {
-        min-height: 38px;
-        padding: 4px 8px;
+        min-height: 34px;
+        padding: 3px max(10px, env(safe-area-inset-right)) 3px max(10px, env(safe-area-inset-left));
       }
       .cad-lb-bar {
-        min-height: 38px;
-        padding: 4px 8px;
+        min-height: 34px;
+        padding: 3px max(10px, env(safe-area-inset-right)) 3px max(10px, env(safe-area-inset-left));
       }
       .cad-lb-btn,
       .cad-lb-pill {
-        min-height: 30px;
-        padding: 4px 8px;
-        font-size: 0.74rem;
+        min-height: 28px;
+        padding: 0 8px;
+        font-size: 11.5px;
+      }
+      .cad-lb-stage {
+        padding: 6px max(10px, env(safe-area-inset-right)) 6px max(10px, env(safe-area-inset-left));
       }
       .cad-lb-title-wrap {
-        font-size: 0.78rem;
+        font-size: 12px;
       }
     }
   </style>
 </head>
 <body>
   <header class="hero">
-    <div class="wrap">
+    <div class="container">
       <div class="hero-top">
-        <span class="brand-tag">80 Nguyễn Chí Thanh · ARCHIDO 12/2026 · Bản trực tuyến (Tối ưu di động)</span>
+        <span class="brand-tag">80 Nguyễn Chí Thanh · Hồ Sơ Thiết Kế Cơ Sở · 12/2026</span>
         <div class="text-scale-bar" role="group" aria-label="Điều chỉnh cỡ chữ">
           <span class="scale-label">Cỡ chữ</span>
           <button type="button" class="scale-btn" data-scale="0.92" aria-label="Chữ nhỏ hơn">A-</button>
           <button type="button" class="scale-btn active" data-scale="1" aria-label="Chữ mặc định">A</button>
-          <button type="button" class="scale-btn" data-scale="1.15" aria-label="Chữ lớn dễ đọc">A+</button>
+          <button type="button" class="scale-btn" data-scale="1.16" aria-label="Chữ lớn dễ đọc">A+</button>
         </div>
       </div>
 
       <h1>Hồ Sơ Phối Cảnh 3D Nhà Phố — Ông Hồ Kỳ Nhân</h1>
       <p class="hero-sub">
-        Một địa chỉ duy nhất để gia đình mở xem trọn bộ ảnh mô phỏng, bản vẽ kỹ thuật CAD chi tiết từng tầng và so sánh trực quan giữa <strong>Phương án 1</strong> &amp; <strong>Phương án 2</strong>.
+        Xem trọn bộ ảnh phối cảnh từng phòng, bản vẽ mặt bằng chi tiết từng tầng và so sánh trực quan giữa <strong>Phương án 1</strong> &amp; <strong>Phương án 2</strong>.
       </p>
 
       <div class="kpi-grid">
@@ -1115,12 +1263,11 @@
     </div>
   </header>
 
-  <main class="wrap">
-    <section aria-labelledby="choose-plan-heading">
-      <div class="sec-head">
-        <h2 class="sec-title" id="choose-plan-heading">1. Chọn Phương Án Để Xem Trọn Bộ Ảnh 3D</h2>
-        <p class="sec-desc">Nhấn vào bất kỳ thẻ Phương án 1 hoặc Phương án 2 để chuyển ngay sang trang xem chi tiết phối cảnh 3D từng phòng.</p>
-      </div>
+  <main>
+    <section class="section" aria-labelledby="choose-plan-heading">
+      <div class="container">
+        <h2 class="section-title" id="choose-plan-heading">1. Chọn Phương Án Để Xem Trọn Bộ Ảnh 3D</h2>
+        <p class="section-desc">Nhấn vào bất kỳ thẻ Phương án 1 hoặc Phương án 2 để chuyển ngay sang trang xem chi tiết phối cảnh 3D từng phòng.</p>
 
       <div class="plan-grid">
         <!-- Phuong An 1 -->
@@ -1130,7 +1277,7 @@
             <span class="cover-pill">PA1 · Nhà 15,0m · 25 góc ảnh</span>
           </div>
           <div class="plan-body">
-            <span class="status-badge badge-ok">✓ Đã kiểm duyệt QA/QC đồng bộ CAD &amp; Street View</span>
+            <span class="status-badge badge-ok">✓ Bộ ảnh hoàn thiện · Đúng bản vẽ &amp; bối cảnh thực tế</span>
             <h3 class="plan-title">Phương Án 1 (PA1) — Gian Thờ Lầu 1 &amp; Sân Sau Trọn Vẹn</h3>
             <p class="plan-subtitle">Chiều dài nhà 15,0 m (5 trục) · Giữ khu WC 1 &amp; giặt sấy trong lõi nhà</p>
             <ul class="plan-bullets">
@@ -1150,7 +1297,7 @@
             <span class="cover-pill">PA2 · Nhà 14,0m · 21 góc ảnh</span>
           </div>
           <div class="plan-body">
-            <span class="status-badge badge-draft">⚡ Bản dựng nhanh 21 góc (chờ rà soát QA/QC chi tiết)</span>
+            <span class="status-badge badge-draft">⚡ Bản xem trước 21 góc · Đang tiếp tục hoàn thiện chi tiết</span>
             <h3 class="plan-title">Phương Án 2 (PA2) — Phòng Ngủ &amp; Phòng Khách Rộng Trọn 4,65 m</h3>
             <p class="plan-subtitle">Chiều dài nhà 14,0 m (4 trục) · Nhường +1 m cho Sân Trước đậu ô tô</p>
             <ul class="plan-bullets">
@@ -1163,28 +1310,29 @@
           </div>
         </a>
       </div>
+      </div>
     </section>
 
-    <section class="cad-section" id="cad-drawings" aria-labelledby="cad-heading">
-      <div class="sec-head">
-        <h2 class="sec-title" id="cad-heading">2. Xem Bản Vẽ Kỹ Thuật Chi Tiết 2 Phương Án (Tỉ lệ 1/100)</h2>
-        <p class="sec-desc">Đối chiếu thẳng mặt bằng kích thước mm của PA1 &amp; PA2 theo từng tầng, hoặc bật lớp ký hiệu góc chụp 3D. Chạm vào bản vẽ để phóng to sắc nét.</p>
-      </div>
+    <section class="section" id="cad-drawings" aria-labelledby="cad-heading">
+      <div class="container">
+        <h2 class="section-title" id="cad-heading">2. Xem Bản Vẽ Kỹ Thuật Chi Tiết 2 Phương Án (Tỉ lệ 1/100)</h2>
+        <p class="section-desc">Đối chiếu trực tiếp mặt bằng kích thước từng tầng của Phương án 1 &amp; Phương án 2, hoặc bật ký hiệu vị trí góc nhìn. Chạm vào bản vẽ để phóng to đọc rõ số đo.</p>
+        <div class="cad-section">
+          <div class="cad-controls">
+            <div class="cad-tabs" role="tablist" aria-label="Chọn tầng bản vẽ kỹ thuật">
+              <button type="button" role="tab" aria-selected="true" class="cad-tab active" data-cad-floor="tret">Tầng Trệt (+0.400)</button>
+              <button type="button" role="tab" aria-selected="false" class="cad-tab" data-cad-floor="lau_1">Lầu 1 (+4.200)</button>
+              <button type="button" role="tab" aria-selected="false" class="cad-tab" data-cad-floor="tang_mai">Tầng Mái (+7.800)</button>
+            </div>
 
-      <div class="cad-controls">
-        <div class="cad-tabs" role="tablist" aria-label="Chọn tầng bản vẽ kỹ thuật">
-          <button type="button" role="tab" aria-selected="true" class="cad-tab active" data-cad-floor="tret">Tầng Trệt (+0.400)</button>
-          <button type="button" role="tab" aria-selected="false" class="cad-tab" data-cad-floor="lau_1">Lầu 1 (+4.200)</button>
-          <button type="button" role="tab" aria-selected="false" class="cad-tab" data-cad-floor="tang_mai">Tầng Mái (+7.800)</button>
-        </div>
-
-        <div class="cad-mode-group" role="group" aria-label="Chế độ hiển thị bản vẽ">
-          <button type="button" class="cad-mode-btn active" data-cad-mode="clean">Bản vẽ CAD sạch</button>
-          <button type="button" class="cad-mode-btn" data-cad-mode="cam">Kèm vị trí góc chụp</button>
-        </div>
-
-        <a class="cad-pdf-btn" href="assets/HSTK_CO_SO_80_NCT.pdf" target="_blank" rel="noopener">📄 Mở file PDF bản vẽ gốc (6 trang A3)</a>
-      </div>
+            <div class="cad-sub-controls">
+              <div class="cad-mode-group" role="group" aria-label="Chế độ hiển thị bản vẽ">
+                <button type="button" class="cad-mode-btn active" data-cad-mode="clean">Bản vẽ gốc</button>
+                <button type="button" class="cad-mode-btn" data-cad-mode="cam">Kèm vị trí góc nhìn</button>
+              </div>
+              <a class="cad-pdf-btn" href="assets/HSTK_CO_SO_80_NCT.pdf" target="_blank" rel="noopener">📄 Xem trọn bộ bản vẽ gốc (6 trang A3)</a>
+            </div>
+          </div>
 
       <div class="cad-sheets-stack">
         <!-- PA1 CAD Sheet -->
@@ -1202,7 +1350,7 @@
           </div>
           <button type="button" class="cad-preview-btn" data-cad-open="pa1" aria-label="Phóng to bản vẽ kỹ thuật Phương án 1">
             <img id="cad-img-pa1" src="assets/plans/plan_tret.webp" alt="Bản vẽ mặt bằng tầng Trệt Phương án 1 tỉ lệ 1/100" loading="lazy">
-            <span class="cad-tap-hint">Chạm vào bản vẽ PA1 để phóng to đọc chi tiết kích thước mm</span>
+            <span class="cad-tap-hint">Chạm vào bản vẽ PA1 để phóng to (hỗ trợ cuộn chuột / chạm 2 lần)</span>
           </button>
         </article>
 
@@ -1221,23 +1369,24 @@
           </div>
           <button type="button" class="cad-preview-btn" data-cad-open="pa2" aria-label="Phóng to bản vẽ kỹ thuật Phương án 2">
             <img id="cad-img-pa2" src="phuong-an-2/assets/plans/plan_tret.webp" alt="Bản vẽ mặt bằng tầng Trệt Phương án 2 tỉ lệ 1/100" loading="lazy">
-            <span class="cad-tap-hint">Chạm vào bản vẽ PA2 để phóng to đọc chi tiết kích thước mm</span>
+            <span class="cad-tap-hint">Chạm vào bản vẽ PA2 để phóng to (hỗ trợ cuộn chuột / chạm 2 lần)</span>
           </button>
         </article>
       </div>
+      </div>
     </section>
 
-    <section class="cmp-box" aria-labelledby="compare-heading">
-      <div class="cmp-toolbar">
-        <div>
-          <h2 class="sec-title" id="compare-heading">3. So Sánh Nhanh Khác Biệt Giữa 2 Phương Án</h2>
-          <p class="sec-desc">Tổng hợp theo hồ sơ bản vẽ cơ sở (Archido 12/2026) — hai bên dùng cùng vật liệu &amp; ánh sáng 09:45 AM để dễ đối chiếu.</p>
-        </div>
-        <div class="cmp-filter-group" role="group" aria-label="Lọc bảng so sánh">
-          <button type="button" class="filter-pill active" data-cmp-filter="all">Hiện tất cả (8 mục)</button>
-          <button type="button" class="filter-pill" data-cmp-filter="diff">Chỉ điểm khác biệt lớn (6 mục)</button>
-        </div>
-      </div>
+    <section class="section" aria-labelledby="compare-heading">
+      <div class="container">
+        <h2 class="section-title" id="compare-heading">3. So Sánh Nhanh Khác Biệt Giữa 2 Phương Án</h2>
+        <div class="cmp-box">
+          <div class="cmp-toolbar">
+            <p class="section-desc" style="margin-bottom:0;">Tổng hợp theo bản vẽ thiết kế cơ sở (12/2026) — hai phương án dùng chung vật liệu và ánh sáng buổi sáng để gia đình dễ so sánh.</p>
+            <div class="cmp-filter-group" role="group" aria-label="Lọc bảng so sánh">
+              <button type="button" class="filter-pill active" data-cmp-filter="all">Hiện tất cả (8 mục)</button>
+              <button type="button" class="filter-pill" data-cmp-filter="diff">Chỉ điểm khác biệt lớn (6 mục)</button>
+            </div>
+          </div>
 
       <div class="cmp-mobile-list" id="cmp-mobile-list">
           <article class="cmp-mcard diff-row">
@@ -1416,35 +1565,42 @@
           </tbody>
         </table>
       </div>
-    </section>
-
-    <section class="site-card" aria-labelledby="site-heading">
-      <div class="site-photos">
-        <div class="site-photo-item">
-          <img src="assets/site_streetview_80nct.jpg" alt="Hiện trạng mặt đường Nguyễn Chí Thanh nhìn vào khu đất số 80" loading="lazy">
-          <span class="site-photo-cap">Đường Nguyễn Chí Thanh (03/2025)</span>
-        </div>
-        <div class="site-photo-item">
-          <img src="assets/site_satellite_80nct.jpg" alt="Ảnh vệ tinh vị trí khu đất 80 Nguyễn Chí Thanh, Quảng Ngãi" loading="lazy">
-          <span class="site-photo-cap">Vị trí lô đất &amp; vùng cây xanh phía sau</span>
-        </div>
-      </div>
-      <div class="site-info">
-        <h2 id="site-heading">4. Bối Cảnh Thực Tế Tại 80 Nguyễn Chí Thanh</h2>
-        <p class="sec-desc">Toàn bộ phối cảnh ngoại thất và sân vườn của cả PA1 &amp; PA2 đều bám sát hiện trạng thực địa này:</p>
-        <ul>
-          <li><strong>San nền bằng nhà màu đỏ bên cạnh (số 82 NCT):</strong> Hiện trạng vườn có độ dốc xuống, khi thi công sẽ đổ đất nâng nền phẳng ngang cốt mặt bằng nhà màu đỏ và vỉa hè.</li>
-          <li><strong>Hai nhà lân cận:</strong> Bên trái nhìn từ đường vào (Trục A phía Nam) là nhà màu đỏ 2 tầng; bên phải (Trục B phía Bắc) là nhà màu xanh nhạt 2 tầng — hai vách hông xây kín 200mm.</li>
-          <li><strong>Mẹo xem trên điện thoại:</strong> Trong mỗi trang phương án luôn có nút <strong>⌂ Trang tổng hợp</strong> và nút chuyển nhanh qua lại giữa <strong>PA1 ⇄ PA2</strong> ở góc trên cùng.</li>
-        </ul>
       </div>
     </section>
 
-    <footer class="portal-footer">
-      <span>Hồ sơ trình chiếu chủ đầu tư · 80 Nguyễn Chí Thanh, P. Nghĩa Lộ, Quảng Ngãi</span>
-      <span>Chạm vào ảnh hoặc bản vẽ kỹ thuật để phóng to đọc chi tiết</span>
-    </footer>
+    <section class="section" aria-labelledby="site-heading">
+      <div class="container">
+        <h2 class="section-title" id="site-heading">4. Bối Cảnh Thực Tế Tại 80 Nguyễn Chí Thanh</h2>
+        <p class="section-desc">Toàn bộ phối cảnh ngoại thất và sân vườn của cả hai phương án đều bám sát hiện trạng thực địa này:</p>
+        <div class="site-card">
+          <div class="site-photos">
+            <div class="site-photo-item">
+              <img src="assets/site_streetview_80nct.jpg" alt="Hiện trạng mặt đường Nguyễn Chí Thanh nhìn vào khu đất số 80" loading="lazy">
+              <span class="site-photo-cap">Đường Nguyễn Chí Thanh (03/2025)</span>
+            </div>
+            <div class="site-photo-item">
+              <img src="assets/site_satellite_80nct.jpg" alt="Ảnh vệ tinh vị trí khu đất 80 Nguyễn Chí Thanh, Quảng Ngãi" loading="lazy">
+              <span class="site-photo-cap">Vị trí lô đất &amp; vùng cây xanh phía sau</span>
+            </div>
+          </div>
+          <div class="site-info">
+            <ul>
+              <li><strong>San nền bằng nhà màu đỏ bên cạnh (số 82 NCT):</strong> Hiện trạng vườn có độ dốc xuống, khi thi công sẽ đổ đất nâng nền phẳng ngang cốt mặt bằng nhà màu đỏ và vỉa hè.</li>
+              <li><strong>Hai nhà lân cận:</strong> Bên trái nhìn từ đường vào (Trục A phía Nam) là nhà màu đỏ 2 tầng; bên phải (Trục B phía Bắc) là nhà màu xanh nhạt 2 tầng — hai vách hông xây kín 200mm.</li>
+              <li><strong>Xem nhanh qua lại:</strong> Trong mỗi trang phương án luôn có nút <strong>⌂ Trang tổng hợp</strong> và nút chuyển trực tiếp giữa <strong>PA1 ⇄ PA2</strong> ở phía trên cùng.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
+
+  <footer class="portal-footer">
+    <div class="container portal-footer-inner">
+      <span><strong>80 Nguyễn Chí Thanh, P. Nghĩa Lộ, Quảng Ngãi</strong> · Hồ sơ trình chiếu chủ đầu tư (Ông Hồ Kỳ Nhân)</span>
+      <span>Chạm vào ảnh hoặc bản vẽ kỹ thuật để phóng to đọc chi tiết</span>
+    </div>
+  </footer>
 
   <!-- CAD Fullscreen Lightbox Modal -->
   <div id="cad-lightbox" class="cad-lightbox is-hidden" role="dialog" aria-modal="true" aria-labelledby="cad-lb-title">
@@ -1470,8 +1626,8 @@
       </div>
 
       <div class="cad-lb-bar-group" role="group" aria-label="Chế độ bản vẽ trong khung phóng to">
-        <button type="button" class="cad-lb-pill active" data-lb-mode="clean">CAD sạch</button>
-        <button type="button" class="cad-lb-pill" data-lb-mode="cam">Góc máy</button>
+        <button type="button" class="cad-lb-pill active" data-lb-mode="clean">Bản vẽ gốc</button>
+        <button type="button" class="cad-lb-pill" data-lb-mode="cam">Vị trí góc nhìn</button>
       </div>
 
       <div class="cad-lb-bar-group" role="group" aria-label="Phóng to thu nhỏ">
@@ -1495,7 +1651,7 @@
         if (isNaN(val) || val < 0.85 || val > 1.25) {
           val = 1;
         }
-        document.documentElement.style.setProperty("--font-scale", String(val));
+        document.documentElement.style.setProperty("--text-scale", String(val));
         scaleButtons.forEach(function (btn) {
           var btnVal = parseFloat(btn.getAttribute("data-scale"));
           btn.classList.toggle("active", Math.abs(btnVal - val) < 0.01);
@@ -1613,7 +1769,7 @@
       }
 
       function setLightboxZoom(nextZoom, resetScroll) {
-        lbZoom = Math.min(4.5, Math.max(1, nextZoom));
+        lbZoom = Math.min(5, Math.max(1, nextZoom));
         applyLightboxZoom();
         if (resetScroll || lbZoom <= 1.01) {
           lbStage.scrollLeft = 0;
@@ -1621,11 +1777,41 @@
         }
       }
 
+      function setLightboxZoomAtPoint(nextZoom, clientX, clientY) {
+        var clamped = Math.min(5, Math.max(1, nextZoom));
+        var stageRect = lbStage.getBoundingClientRect();
+        var imgRect = lbImg.getBoundingClientRect();
+        var rx = imgRect.width > 0 ? (clientX - imgRect.left) / imgRect.width : 0.5;
+        var ry = imgRect.height > 0 ? (clientY - imgRect.top) / imgRect.height : 0.5;
+        var offsetX = clientX - stageRect.left;
+        var offsetY = clientY - stageRect.top;
+
+        lbZoom = clamped;
+        applyLightboxZoom();
+
+        if (lbZoom <= 1.01) {
+          lbStage.scrollLeft = 0;
+          lbStage.scrollTop = 0;
+          return;
+        }
+
+        var newRect = lbImg.getBoundingClientRect();
+        var imgLeftInContent = newRect.left - stageRect.left + lbStage.scrollLeft;
+        var imgTopInContent = newRect.top - stageRect.top + lbStage.scrollTop;
+        lbStage.scrollLeft = Math.max(0, imgLeftInContent + rx * newRect.width - offsetX);
+        lbStage.scrollTop = Math.max(0, imgTopInContent + ry * newRect.height - offsetY);
+      }
+
+      function zoomAtStageCenter(nextZoom) {
+        var rect = lbStage.getBoundingClientRect();
+        setLightboxZoomAtPoint(nextZoom, rect.left + rect.width / 2, rect.top + rect.height / 2);
+      }
+
       function renderLightboxContent() {
         var meta = CAD_DATA[lbPlan].floors[cadFloor];
         var nextSrc = CAD_DATA[lbPlan][cadMode][cadFloor];
         var otherLabel = lbPlan === "pa1" ? "PA2" : "PA1";
-        lbTitle.textContent = meta.title + (cadMode === "cam" ? " · Kèm góc máy" : " · CAD sạch");
+        lbTitle.textContent = meta.title + (cadMode === "cam" ? " · Kèm vị trí góc nhìn" : " · Bản vẽ gốc");
         lbSwapBtn.textContent = "⇄ Đổi sang " + otherLabel + " (cùng tầng)";
         if (lbImg.getAttribute("src") !== nextSrc) {
           lbImg.setAttribute("src", nextSrc);
@@ -1687,28 +1873,71 @@
       });
 
       lbZoomIn.addEventListener("click", function () {
-        setLightboxZoom(lbZoom + 0.5, false);
+        zoomAtStageCenter(lbZoom + 0.5);
       });
       lbZoomOut.addEventListener("click", function () {
-        setLightboxZoom(lbZoom - 0.5, false);
+        zoomAtStageCenter(lbZoom - 0.5);
       });
       lbZoomReset.addEventListener("click", function () {
         setLightboxZoom(1, true);
       });
 
-      lbPaper.addEventListener("dblclick", function () {
-        setLightboxZoom(lbZoom > 1.25 ? 1 : 2.5, lbZoom > 1.25);
+      lbPaper.addEventListener("dblclick", function (ev) {
+        setLightboxZoomAtPoint(lbZoom > 1.25 ? 1 : 2.5, ev.clientX, ev.clientY);
       });
 
+      lbStage.addEventListener("wheel", function (ev) {
+        ev.preventDefault();
+        var factor = ev.deltaY < 0 ? 1.18 : (1 / 1.18);
+        setLightboxZoomAtPoint(lbZoom * factor, ev.clientX, ev.clientY);
+      }, { passive: false });
+
+      /* 2-finger pinch zoom & double-tap on touch devices */
+      var isPinching = false;
+      var pinchStartDist = 0;
+      var pinchStartZoom = 1;
       var lastTapTs = 0;
-      lbPaper.addEventListener("touchend", function (ev) {
-        var now = Date.now();
-        if (now - lastTapTs < 300) {
+
+      lbStage.addEventListener("touchstart", function (ev) {
+        if (ev.touches.length === 2) {
+          isPinching = true;
+          var t0 = ev.touches[0];
+          var t1 = ev.touches[1];
+          pinchStartDist = Math.hypot(t0.clientX - t1.clientX, t0.clientY - t1.clientY);
+          pinchStartZoom = lbZoom;
+        }
+      }, { passive: true });
+
+      lbStage.addEventListener("touchmove", function (ev) {
+        if (isPinching && ev.touches.length === 2) {
           ev.preventDefault();
-          setLightboxZoom(lbZoom > 1.25 ? 1 : 2.5, lbZoom > 1.25);
-          lastTapTs = 0;
-        } else {
-          lastTapTs = now;
+          var t0 = ev.touches[0];
+          var t1 = ev.touches[1];
+          var dist = Math.hypot(t0.clientX - t1.clientX, t0.clientY - t1.clientY);
+          var mx = (t0.clientX + t1.clientX) / 2;
+          var my = (t0.clientY + t1.clientY) / 2;
+          setLightboxZoomAtPoint(pinchStartZoom * (dist / Math.max(10, pinchStartDist)), mx, my);
+        }
+      }, { passive: false });
+
+      lbStage.addEventListener("touchend", function (ev) {
+        if (isPinching) {
+          if (ev.touches.length === 0) {
+            isPinching = false;
+            lastTapTs = 0;
+          }
+          return;
+        }
+        if (ev.touches.length === 0 && ev.changedTouches.length === 1 && ev.target.closest("#cad-lb-paper")) {
+          var now = Date.now();
+          if (now - lastTapTs < 300) {
+            ev.preventDefault();
+            var ct = ev.changedTouches[0];
+            setLightboxZoomAtPoint(lbZoom > 1.25 ? 1 : 2.5, ct.clientX, ct.clientY);
+            lastTapTs = 0;
+          } else {
+            lastTapTs = now;
+          }
         }
       }, { passive: false });
 
